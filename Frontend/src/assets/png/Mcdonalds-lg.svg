@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="70" height="70" viewBox="0 0 70 70">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_181899" data-name="Rectangle 181899" width="70" height="70" transform="translate(8444 -3212)" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_1065034" data-name="Mask Group 1065034" transform="translate(-8444 3212)" clip-path="url(#clip-path)">
+    <path id="McDonald_s_Golden_Arches" data-name="McDonald&apos;s_Golden_Arches" d="M51.6,5.477c6.025,0,10.912,25.419,10.912,56.812H71.3c0-33.8-8.869-61.156-19.73-61.156-6.2,0-11.688,8.2-15.309,21.075C32.641,9.331,27.159,1.133,21,1.133c-10.861,0-19.7,27.333-19.7,61.13h8.792c0-31.392,4.836-56.785,10.861-56.785S31.865,28.958,31.865,57.92h8.74c0-28.962,4.913-52.442,10.938-52.442" transform="translate(8442.7 -3209.133)" fill="#ffba0b"/>
+  </g>
+</svg>
