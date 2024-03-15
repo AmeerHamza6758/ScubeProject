@@ -64,9 +64,7 @@ const NftMarketPlace = () => {
                     </div>
                 </div>
             </div>
-            {isEngagementModelOpen && (
-                <EngagementModel onClose={() => setEngagementModelOpen()} />
-            )}
+            
             <div className='bg-blueGreyBg'>
                 <div className='container mx-auto py-[100px]  flex flex-col gap-4'>
                     <div>
@@ -101,7 +99,7 @@ const NftMarketPlace = () => {
                 <div className='container mx-auto '>
                     <div className='flex items-center w-full md:py-[90px] sm:py-6'>
                         <div className='md:w-1/2 flex flex-col space-y-5'>
-                            <h2 className='md:text-5xl sm:text-2xl leading-tight font-bold'>Are you looking for a white label NFT marketplace solution?</h2>
+                            <h2 className='md:text-5xl sm:text-2xl leading-tight font-bold'style={{lineHeight: '1.4'}}>Are you looking for a white label NFT marketplace solution?</h2>
                             <div>
                                 <button class='bg-gradiBg btn' onClick={() => setEngagementModelOpen(true)}>
                                     Get a Free Consultaion! <EastSharpIcon /></button>
@@ -117,8 +115,8 @@ const NftMarketPlace = () => {
 
             <div className='bg-transparent'>
                 <div className='container mx-auto md:py-[100px] sm:py-10'>
-                    <div>
-                        <h3 className='md:text-5xl sm:text-2xl font-bold leading-tight'>Use Cases where NFT <span className='block'>Marketplaces Excel </span></h3>
+                    <div className='flex flex-col gap-y-4'>
+                        <h3 className='md:text-5xl sm:text-2xl font-bold'>Use Cases where NFT <span className='block'>Marketplaces Excel </span></h3>
                         <p className='text-text md:text-xl leading-10'>Get to know various sectors where you can taste revenue with our NFT marketplace platforms</p>
                     </div>
                     <ul className='grid md:grid-cols-3 gap-y-10 pt-5'>
@@ -301,9 +299,11 @@ const NftMarketPlace = () => {
             <div className='bg-blackBg'>
                 <div className='flex items-center md:py-[90px] sm:py-10 container w-full'>
                     <div className='md:w-[55%] sm:flex md:block flex-col items-center justify-center'>
-                        <h1 className='text-white md:text-5xl sm:text-center md:text-start sm:text-2xl font-bold mb-4'>Launch Your Highly Secured NFT Marketplace With Experts TODAY!</h1>
+                        <h1 className='text-white md:text-5xl sm:text-center md:text-start sm:text-2xl font-bold mb-4' style={{ lineHeight: 1.4}}>Launch Your Highly Secured NFT Marketplace With Experts TODAY!</h1>
                         <div>
-                            <Link to='#!' className='btn bg-gradiBg '>Let's Connect <span><EastSharpIcon /></span></Link>
+                           <button class='bg-gradiBg btn' onClick={() => setEngagementModelOpen(true)}>
+                                Let's Connect &nbsp;<span><EastSharpIcon /></span>
+                            </button>
                         </div>
                     </div>
                     <div className='sm:hidden md:block w-[45%]'>
@@ -348,6 +348,10 @@ const NftMarketPlace = () => {
             <ImageCarasoul />
             {/* Form */}
             <ContactForm />
+
+            {isEngagementModelOpen && (
+                <EngagementModel onClose={() => setEngagementModelOpen()} />
+            )}
         </div>
     );
 }

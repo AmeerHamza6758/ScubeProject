@@ -21,8 +21,8 @@ export default function ModernTechnologies() {
         <>
             <section className='pt-16'>
                 <div className='text-white text-center'>
-                    <h2 className='font-black text-5xl'>Modern Technologies For New-Age Apps</h2>
-                    <p className='text-xl leading-10'>Leverage tried-and-trusted custom mobile application development technologies to transform
+                    <h2 className='font-black md:text-5xl tablet:text-3xl sm:text-2xl'>Modern Technologies For New-Age Apps</h2>
+                    <p className='md:text-xl leading-10'>Leverage tried-and-trusted custom mobile application development technologies to transform
                         <span className='block'>your business idea the best way.</span>
                     </p>
                 </div>
