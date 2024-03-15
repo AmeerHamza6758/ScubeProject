@@ -41,7 +41,7 @@ export default function Navbar() {
     }, []);
     return (
         <>
-            <header className='relative bg-red-500 w-full'>
+            <header className='relative bg-red-500 w-full'style={{outline: '4px solid red'}}>
                 <div className='sticky top-0  z-50'>
                     <div className=' bg-[var(--navbg-contact-color)] pr-16 flex items-center justify-end'>
                         <ul className='flex items-center space-x-2 text-white p-1 '>

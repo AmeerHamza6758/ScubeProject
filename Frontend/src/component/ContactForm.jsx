@@ -7,23 +7,23 @@ import { Link } from 'react-router-dom';
 import { useContactFormContext } from '../service/ContactFormContext';
 
 const ContactForm = () => {
-    const {
-      name,
-      setName,
-      email,
-      setEmail,
-      phone,
-      setPhone,
-      subject,
-      setSubject,
-      description,
-      setDescription,
-      error,
-      loading,
-      handleSubmit,
-    } = useContactFormContext();
+  const {
+    name,
+    setName,
+    email,
+    setEmail,
+    phone,
+    setPhone,
+    subject,
+    setSubject,
+    description,
+    setDescription,
+    error,
+    valid,
+    loading,
+    handleSubmit,
+  } = useContactFormContext();
 
-  { error && (<h1 className='Text-danger text-3xl font-bold'>Something Went Wrong..!</h1>) }
   return (
     <>
       <div className='container py-5 flex justify-between space-y-8 md:flex-row sm:flex-col'>
@@ -71,12 +71,22 @@ const ContactForm = () => {
             <p className='md:text-4xl sm:text-xl md:font-semibold sm:font-bold md:mb-4 sm:text-center md:text-left'>Let’s Get to know you</p>
 
             <form onSubmit={handleSubmit}>
-              <input type='text' name='name' value={name} onChange={(e) => setName(e.target.value)} placeholder='Full Name' required title='Please Enter Your Full Name Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
-              <input type='email' name='email' value={email} onChange={(e) => setEmail(e.target.value)} placeholder='Email' required title='Please Enter Your Email Address Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
-              <input type='tel' name='phone' value={phone} onChange={(e) => setPhone(e.target.value)} pattern='^\+?[0-9\-]*' required  placeholder='Phone Number' autoComplete='off' title='Please enter a valid phone number (only digits allowed)' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
-              <input type='text' name='subject' value={subject} onChange={(e) => setSubject(e.target.value)} placeholder='Subject...' required title='Please Enter Subject Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
+              <input type='text' name='name' value={name} onChange={(e) => setName(e.target.value)} placeholder='Full Name' title='Please Enter Your Full Name Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
+              {error.name && <h1 className='text-danger text-xs mb-2'>{error.name}</h1>}
 
-              <textarea rows={5} name='description' onChange={(e) => setDescription(e.target.value)} value={description} placeholder='About Project text' required title='Please Enter Complete Details..!' className='border-[1px] border-solid border-text p-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
+              <input type='email' name='email' value={email} onChange={(e) => setEmail(e.target.value)} placeholder='Email'  title='Please Enter Your Email Address Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
+              {error.email && <h1 className='text-danger text-xs mb-2'>{error.email}</h1>}
+
+              <input type='tel' name='phone' value={phone} onChange={(e) => setPhone(e.target.value)} pattern='^\+?[0-9\-]*' placeholder='Phone Number' autoComplete='off' title='Please enter a valid phone number (only digits allowed)' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
+              {error.phone && <h1 className='text-danger text-xs mb-2'>{error.phone}</h1>}
+
+              <input type='text' name='subject' value={subject} onChange={(e) => setSubject(e.target.value)} placeholder='Subject...' title='Please Enter Subject Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none'/>
+              {error.subject && <h1 className='text-danger text-xs mb-2'>{error.subject}</h1>}
+
+
+              <textarea rows={5} name='description' onChange={(e) => setDescription(e.target.value)} value={description} placeholder='About Project text' title='Please Enter Complete Details..!' className='border-[1px] border-solid border-text p-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
+              {error.description && <h1 className='text-danger text-xs mb-2'>{error.description}</h1>}
+                            
               <button className='bg-gradiBg bg-primaryBg hover:bg-none rounded-lg px-3 py-[10px] text-white font-semibold text-xl'>
                 {loading ?
                   <span className='flex items-center justify-center p-0 m-0'>
@@ -84,7 +94,7 @@ const ContactForm = () => {
                     <img className='h-8 w-10' src={spinner} alt="Loading...." />
                   </span>
                   :
-                  <span>Submit <EastSharpIcon/></span>
+                  <span>Submit <EastSharpIcon /></span>
                 }
               </button>
             </form>

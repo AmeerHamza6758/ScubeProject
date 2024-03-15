@@ -14,23 +14,64 @@ export const ContactFormProvider = ({ children }) => {
   const [phone, setPhone] = useState('');
   const [subject, setSubject] = useState('');
   const [description, setDescription] = useState('');
-  const [error, setError] = useState(false);
+  const [error, setError] = useState({});
   const [loading, setLoading] = useState(false);
+  const [Valid, setValid] = useState(true);
 
   const handleSubmit = async (event) => {
     event.preventDefault();
+    let isValid = true;
+    let validationError = {};
+
+    if( name === '' || name === null){
+      isValid = false;
+      validationError.name = "This Field is Required"
+    }
+    else if(name <= 3){
+      isValid = false;
+      validationError.name = "Please Enter At Least 4 Characters."
+    }
+
+    else if(email === '' || email === null)
+    {
+      isValid = false;
+      validationError.email = "Please Enter a Valid Email Address"
+    }
+    else if(phone === '' || phone === null)
+    {
+      isValid = false;
+      validationError.phone = "This Field is Required"
+    }
+
+    else if(subject === '' || subject === null)
+    {
+      isValid = false;
+      validationError.subject = "This Field is Required"
+    }
+    else if(subject < 10)
+    {
+      isValid = false;
+      validationError.subject = "Please Enter At Least 10 Characters"
+    }
+    else if(description === '' || description === null)
+    {
+      isValid = false;
+      validationError.description = "Please Enter At Least 20 Characters"
+    }
+
     try {
       setError(false);
       setLoading(true);
 
       await new Promise(resolve => setTimeout(resolve, 800));
-      await axios.post('http://localhost:3000/ContactUs', {
+      const response = await axios.post('http://localhost:3000/ContactUs', {
         full_name: name,
         email: email,
         phone_no: phone,
         subject: subject,
         description: description
       })
+      console.log(response);
       alert('HEllo')
 
       setName('');
@@ -45,6 +86,8 @@ export const ContactFormProvider = ({ children }) => {
       setError(true);
       setLoading(false);
     }
+    setError(validationError);
+    setValid(isValid);
   };
 
   const contextValue = {
@@ -59,6 +102,8 @@ export const ContactFormProvider = ({ children }) => {
     description,
     setDescription,
     error,
+    Valid,
+    setValid,
     loading,
     handleSubmit,
   };
