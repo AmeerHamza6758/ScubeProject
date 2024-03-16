@@ -20,6 +20,7 @@ import Portfolio from './Pages/Portfolio'
 import MobileAppDevelopment from './Pages/MobileAppDevelopment';
 import PageNotFound from './Pages/PageNotFound';
 import DedicatedTeam from './Pages/DedicatedTeam'
+import BlockChainDevelopmentService from 'Pages/BlockChainDevelopmentService';
 function App() {
   return (
     <>
@@ -45,6 +46,8 @@ function App() {
           <Route path='termsandconditions' element={<TermsAndConditions />} />
           <Route path='privacypolicy' element={<PrivacyPolicy />} />
           <Route path='termsofservices' element={<TermsOfServices />} />
+          <Route path='blockchainDevelopment-service' element={<BlockChainDevelopmentService />} />
+          
           <Route path='*' element={<PageNotFound/>}/>
         </Route>
       </Routes>
