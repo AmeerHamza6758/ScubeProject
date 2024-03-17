@@ -21,13 +21,13 @@ import MobileAppDevelopment from './Pages/MobileAppDevelopment';
 import PageNotFound from './Pages/PageNotFound';
 import DedicatedTeam from './Pages/DedicatedTeam'
 import BlockChainDevelopmentService from 'Pages/BlockChainDevelopmentService';
+import Entrepreneurs from 'Pages/entrepreneurs';
 function App() {
   return (
     <>
       <Routes>
         <Route path='/' element={<Navbar />}>
           <Route index element={<Dashboard/>} />
-          <Route path='dedicatedTeam' element={<DedicatedTeam/>} />
           <Route path='makemoneyfromapp' element={<MakeMoneyFromAppFooter />} />
           <Route path='electric-vehicle' element={<ElectricVehicleFooter />} />
           <Route path='enhance-theuk' element={<EnhanceTheUkFooter />} />
@@ -40,14 +40,18 @@ function App() {
           <Route path='privacypolicy' element={<PrivacyPolicy />} />
           <Route path='termsofservices' element={<TermsOfServices />} />
           <Route path='portfolio' element={<Portfolio />} />
-          <Route path='services/mobile-app' element={<MobileAppDevelopment />} />
           <Route path='engagement-model' element={<EngagementModel />} />
           <Route path='nftmarketplace' element={<NftMarketPlace />} />
           <Route path='termsandconditions' element={<TermsAndConditions />} />
           <Route path='privacypolicy' element={<PrivacyPolicy />} />
           <Route path='termsofservices' element={<TermsOfServices />} />
+          <Route path='entrepreneurs' element={<Entrepreneurs/>}/>
+          {/* Services Dropdown */}
           <Route path='blockchainDevelopment-service' element={<BlockChainDevelopmentService />} />
-          
+          <Route path='dedicatedTeam' element={<DedicatedTeam/>} />
+          <Route path='mobile-appDevelopment' element={<MobileAppDevelopment />} />
+
+
           <Route path='*' element={<PageNotFound/>}/>
         </Route>
       </Routes>

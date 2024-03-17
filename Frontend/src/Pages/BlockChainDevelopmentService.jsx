@@ -1,6 +1,8 @@
 import React from 'react'
 import EastOutlinedIcon from '@mui/icons-material/EastOutlined';
 import Blockchain from '../assets/png/blockchain development/blkchn_cta1.jpg'
+import BlockchainServiceCards from 'component/blockchainServiceCards';
+import BlockchainNetworkSupport from 'component/blockchainNetworkSupport';
 export default function BlockChainDevelopmentService() {
     const handleClick = () => {
         // Add your button click logic here
@@ -15,7 +17,7 @@ export default function BlockChainDevelopmentService() {
                             <span className='text-primaryText'>
                                 Decentralized Ecosystem
                             </span>
-                            <span>                            with Secured Blockchain App Development services
+                            <span>with Secured Blockchain App Development services
                             </span>
                         </h1>
                         <p className='text-xl font-normal pt-2 w-[80%]'>
@@ -32,29 +34,41 @@ export default function BlockChainDevelopmentService() {
                     </div>
                 </div>
             </section>
-            <section>
-                <div className='rounded'>
-                    <div className='border-white text-white mt-6 mx-14 rounded-3xl relaive'>
+            <section className='conatiner'>
+                <div className=''>
+                    <div className='border-white text-white mt-6 mx-14 rounded-3xl relative border-white border-[12px]'>
                         <div className='absolute z-10 p-4'>
                             <h2 className='text-5xl relative font-black'>
-                            Boost Your ROI with Apptunix                    
-                                    <p className='font-normal text-xl'>
+                                Boost Your ROI with Apptunix
+                                <p className='font-normal text-xl'>
                                     Our Blockchain App Development Company Curate Applications
                                     <span className='block'>
-                                    For Industries Across The World
+                                        For Industries Across The World
                                     </span>
-                                    </p>
-                                
+                                </p>
+
                             </h2>
                             <div className='flex flex-row justify-between mt-6'>
                                 <button className='btn bg-gradiBg' onClick={handleClick}>Schedule a Call! <span><EastOutlinedIcon /></span></button>
                             </div>
                         </div>
                         <figure className='object-contain'>
-                            <img src={Blockchain} alt="CustomMobile" style={{ height: "280px", width: "100%" }} />
+                            <img src={Blockchain} alt="CustomMobile" className='rounded-3xl h-[280px] w-[100%]' />
                         </figure>
                     </div>
+                    <div className='mt-[-120px] pt-[200px] bg-[#002033]'>
+                        <div className='text-center text-white'>
+                            <h2 className='text-5xl font-black'>Embark Success with Scalable &amp; Secure <span className="block">Blockchain Development Services</span></h2>
+                            <p className='text-xl font-normal leading-8 pt-3'>Get the best consultation and solutions to achieve your vision with transparent &amp; decentralized technology. <span className="block">Apptunix strives to bring you innovative applications that are accessible, appealing, and functional.</span></p>
+                        </div>
+                        <div>
+                            <BlockchainServiceCards />
+                        </div>
+                    </div>
                 </div>
+            </section>
+            <section className='container'>
+            <BlockchainNetworkSupport />
             </section>
         </>
     )

@@ -86,30 +86,30 @@ export default function Navbar() {
                             </div>
                         </div>
                         <ul className={`md:flex md:items-center z-[-1] md:z-auto md:static absolute bg-white w-full left-0 md:w-auto md:py-4 md:pl-0 pl-7 md:opacity-100 ${isMenuOpen ? 'opacity-100 top-auto' : 'opacity-100 top-[-400px]'} transition-all ease-in duration-500`}>
-                            <li className="mx-2 my-6 md:my-0 relative">
+                            <li className="mx-2 my-6 md:my-0 relative hidden md:block">
                                 <a
                                     href="##"
                                     id="dropdownHoverButton"
                                     onMouseEnter={() => setIsDropdownOpen(true)}
                                     onMouseLeave={() => setIsDropdownOpen(false)}
-                                    className="text-dark focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm py-2.5 text-center inline-flex items-center dark:bg-blue-600 dark:hover:bg-blue-700 "
+                                    className="text-dark focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm py-2.5 text-center inline-flex items-center dark:bg-blue-600 dark:hover:bg-blue-700"
                                 >
                                     Services
                                 </a>
                                 {isDropdownOpen && (
                                     <div
                                         id="dropdownHover"
-                                        className={`absolute z-10 bg-white divide-y divide-gray-100 rounded-lg shadow w-[20rem] md:w-full dark:bg-gray-700 block top-[60px] left-[-220px] md:left-0 md:right-0 ${!isMenuOpen ? 'md:hidden' : ''}`}
+                                        className={`absolute z-10 bg-white divide-y divide-gray-100 rounded-lg shadow w-[500px] dark:bg-gray-700 block top-[40px] left-[120px] md:left-0 md:right-0`}
                                         onMouseEnter={() => setIsDropdownOpen(true)}
                                         onMouseLeave={() => setIsDropdownOpen(false)}
                                     >
                                         <ul className="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdownHoverButton">
                                             <div className='flex flex-row block'>
                                                 <li>
-                                                    <a href="#$" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Mobile App Development</a>
+                                                    <Link to="mobile-appDevelopment" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Mobile App Development</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#^" className="block pl-16 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Blockchain Development Services</a>
+                                                    <Link to="blockchainDevelopment-service" className="block pl-16 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Blockchain Development Services</Link>
                                                 </li>
                                             </div>
                                             <div className='flex flex-row block'>
@@ -117,114 +117,71 @@ export default function Navbar() {
                                                     <a href="##" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</a>
                                                 </li>
                                                 <li>
-                                                    <a href="##" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dedicated Development Team</a>
+                                                    <Link to="dedicatedTeam" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dedicated Development Team</Link>
                                                 </li>
                                             </div>
                                         </ul>
                                     </div>
                                 )}
                             </li>
+                            <div className="lg:hidden"> {/* Hide on large screens */}
+                                <li className='mx-2 my-6 md:my-0'>
+                                    <div className="relative">
+                                        <button
+                                            id="dropdownDefaultButton"
+                                            data-dropdown-toggle="dropdown"
+                                            className="font-medium rounded-lg text-center inline-flex items-center"
+                                            type="button"
+                                            onClick={() => {
+                                                const dropdown = document.getElementById('dropdown');
+                                                const engagementModal = document.getElementById('engagementModal');
 
-                            {/* <li className="mx-2 my-6 md:my-0 relative">
-                                <a
-                                    href="##"
-                                    id="dropdownHoverButton"
-                                    onMouseEnter={() => setIsDropdownOpen(true)}
-                                    onMouseLeave={() => setIsDropdownOpen(false)}
-                                    className="text-dark focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm py-2.5 text-center inline-flex items-center dark:bg-blue-600 dark:hover:bg-blue-700 "
-                                >
-                                    Services
-                                </a>
-                                {isDropdownOpen && (
-                                    <div
-                                        id="dropdownHover"
-                                        className={`absolute z-10 bg-white divide-y divide-gray-100 rounded-lg shadow w-[560px] dark:bg-gray-700 block top-[60px] left-[-220px] md:left-0 md:right:0`}
-                                        onMouseEnter={() => setIsDropdownOpen(true)}
-                                        onMouseLeave={() => setIsDropdownOpen(false)}
-                                    >
-                                        <ul className="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdownHoverButton">
-                                            <div className='flex flex-row block'>
+                                                if (dropdown.classList.contains('hidden')) {
+                                                    // Dropdown is closed, open it
+                                                    dropdown.classList.remove('hidden');
+                                                    engagementModal.style.marginTop = dropdown.offsetHeight + 'px';
+                                                } else {
+                                                    // Dropdown is open, close it and reset positions
+                                                    dropdown.classList.add('hidden');
+                                                    engagementModal.style.marginTop = '';
+                                                }
+                                            }}
+                                        >
+                                            Services
+                                            <svg className="w-2.5 h-2.5 right-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                                                <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="m1 1 4 4 4-4" />
+                                            </svg>
+                                        </button>
+                                        <div id="dropdown" className="z-[-10] hidden absolute left-0 mt-2 divide-y divide-gray-100 rounded-lg w-full">
+                                            <ul className="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdownDefaultButton">
                                                 <li>
-                                                    <a href="#$" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Mobile App Development</a>
+                                                    <Link to="mobile-appDevelopment" className="block px-3 py-1 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Mobile App Development</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#^" className="block pl-16 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Blockchain Development Services</a>
+                                                    <Link to="blockchainDevelopment-service" className="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Blockchain Development Services</Link>
                                                 </li>
-                                            </div>
-                                         <div className='flex flex-row block'>
-                                         <li>
-                                                <a href="##" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</a>
-                                            </li>
-                                            <li>
-                                                <a href="##" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dedicated Development Team</a>
-                                            </li>
-                                         </div>
-                                        </ul>
-                                    </div>
-                                )}
-                            </li> */}
-                            <li className='mx-2 my-6 md:my-0'>
-                                {/* <a href="##" id="dropdownHoverButton" data-dropdown-toggle="dropdownHover" data-dropdown-trigger="hover" className="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center inline-flex items-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Services</a>
-                                <div id="dropdownHover" className="z-10 hidden bg-white divide-y divide-gray-100 rounded-lg shadow w-44 dark:bg-gray-700">
-                                    <ul class="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdownHoverButton">
-                                        <li>
-                                            <a href="#$" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dashboard</a>
-                                        </li>
-                                        <li>
-                                            <a href="#^" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Settings</a>
-                                        </li>
-                                        <li>
-                                            <a href="##" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Earnings</a>
-                                        </li>
-                                        <li>
-                                            <a href="##" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Sign out</a>
-                                        </li>
-                                    </ul>
-                                </div> */}
-                                {/* <ul className='absolute rounded-4 top-5 hidden z-10 border-2 bg-white text-black group-hover:block mt-2 p-2 space-y-2' style={{ left: "-280px" }}>
-                                    <div className='flex justify-between w-100'>
-                                        <div className='w-100'>
-                                            <li className='flex items-center'>
-                                                <figure>
-                                                    <img src={Mobiledevelopment} alt='Mobile App development' style={{ width: "50px" }} />
-                                                </figure>
-                                                <Link to="services/mobile-app" className='pl-2'>Mobile App Development</Link>
-                                            </li>
-                                            <li className='flex items-center'>
-                                                <figure>
-                                                    <img src={Enterprisedevelopment} alt='Mobile App development' style={{ width: "50px" }} />
-                                                </figure>
-                                                <Link to="##" className='pl-2'>Enterprise Software Development</Link>
-                                            </li>
-                                        </div>
-                                        <div className='ps-2 w-100'>
-                                            <li className='flex justify-between'>
-                                                <figure>
-                                                    <img src={Blockchain} alt='Mobile App development' style={{ width: "50px" }} />
-                                                </figure>
-                                                <Link to="blockchainDevelopment-service" className='pl-2'>Blockchain Development Services</Link>
-                                            </li>
-                                            <li className='flex items-center'>
-                                                <figure>
-                                                    <img src={Developmentteam} alt='Mobile App development' style={{ width: "50px" }} />
-                                                </figure>
-                                                <Link to='dedicatedTeam' className='pl-2'>Dedicated Development Team</Link>
-                                            </li>
+                                                <li>
+                                                    <Link to="##" className="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</Link>
+                                                </li>
+                                                <li>
+                                                    <Link to="dedicatedTeam" className="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dedicated Development Team</Link>
+                                                </li>
+                                            </ul>
                                         </div>
                                     </div>
-                                </ul> */}
-                            </li>
-                            <li className='hover:text-primaryText cursor-pointer mx-2 my-6 md:my-0'>
+                                </li>
+                            </div>
+                            <li id="engagementModal" className='hover:text-primaryText cursor-pointer mx-2 my-6 md:my-0'>
                                 <p onClick={openEngagementModel}>Engagement Model</p>
                             </li>
-                            <li className='hover:text-primaryText mx-2 my-6 md:my-0'>
+                            <li id="portfolio" className='hover:text-primaryText cursor-pointer mx-2 my-6 md:my-0'>
                                 <Link to="portfolio">Portfolio</Link>
                             </li>
                             <li className='md:flex md:items-center md:justify-center mx-auto my-6 md:my-0'> {/* Modified this line */}
-                                <button className='bg-gradiBg bg-primaryBg hover:bg-none rounded-lg text-white lg:w-full md:mx-2 px-3 py-2 md:my-20 md:w-[10%px] mx-[40%] my-0' onClick={openEngagementModel}>Contact Us</button>
+                                <button className='bg-gradiBg bg-primaryBg hover:bg-none rounded-lg text-white lg:w-full md:mx-2 px-3 py-2 md:my-20 md:w-[10%] mx-[40%] my-0' onClick={openEngagementModel}>Contact Us</button>
                             </li>
                             <li className='hidden md:block hover:text-primaryText text-container border-y-primaryText border-2 shadow-inner'>
-                                <a href="##" className='animated-text' style={{ transform: `translateX(${position}px)` }}>For Entrepreneurs</a>
+                                <Link to="entrepreneurs" className='animated-text' style={{ transform: `translateX(${position}px)` }}>For Entrepreneurs</Link>
                             </li>
                         </ul>
 
@@ -343,7 +300,7 @@ export default function Navbar() {
                                 <h3 className='text-2xl font-semibold text-white leading-normal mb-3'>Services</h3>
                                 <ul className='text-sm leading-normal text-white font-productsans'>
                                     <li className='mb-3'>
-                                        <Link to='services/mobile-app' className='hover:text-aPrimary'>Mobile App Development</Link>
+                                        <Link to='mobile-appDevelopment' className='hover:text-aPrimary'>Mobile App Development</Link>
                                     </li>
                                     <li className='mb-3'>
                                         <Link to='blockchainDevelopment-service' className='hover:text-aPrimary'>Blockchain Development Services</Link>
