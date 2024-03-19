@@ -4,6 +4,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { ConfigModule } from '@nestjs/config';
 import { ContactForm } from './contact-form/contact.entity';
 import { MysqlConnectionOptions } from 'typeorm/driver/mysql/MysqlConnectionOptions';
+import { AdminModule } from './admin/admin.module';
 
 @Module({
   imports: [
@@ -22,7 +23,8 @@ import { MysqlConnectionOptions } from 'typeorm/driver/mysql/MysqlConnectionOpti
         migrationsRun:true,
         migrations:[],
       } as MysqlConnectionOptions),
-    ContactFormModule
+    ContactFormModule,
+    AdminModule
   ],
   controllers: [],
   providers: [],

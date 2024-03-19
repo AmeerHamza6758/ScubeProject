@@ -52,10 +52,10 @@ const IndustriesWeCatter = () => {
                     {/* FirstImage */}
                     <div className='absolute -top-[150px] flex w-full h-[300px] sm:bg-secondaryBg rounded-3xl z-20' >
                         <figure data-aos="zoom-in-up" className='absolute -top-35 right-14 bottom-0'>
-                            <img src={CTAfirstImage} alt='First' className='h-full' />
+                            <img src={CTAfirstImage} alt='First' className='h-[420px] w-auto' />
                         </figure>
                         <div className='flex flex-col gap-4 justify-center py-5 lg:pl-10 sm:p-10 lg:p-0 text-black sm:text-center lg:text-start rounded-3xl sm:w-full lg:bg-transparent sm:bg-white w-full overflow-hidden'>
-                            <h1 data-aos="fade-left" className='lg:text-4xl sm:text-3xl font-bold w-full leading-relaxed text-white' style={{ lineHeight: '1.4' }}>Hire a<span className='lg:block'> Best Mobile App Development <span className='lg:block'>Company in Dubai</span></span></h1>
+                            <h1 data-aos="fade-left" className='lg:text-4xl sm:text-3xl font-bold w-full leading-relaxed text-white' style={{ lineHeight: '1.4' }}>Hire a<span className='lg:block'> Best Software Development <span className='lg:block'>Company in Pakistan</span></span></h1>
                             <div>
                                 <button className='text-[20px] p-[12px] font-semibold rounded-lg bg-whiteBg hover:text-white hover:bg-primaryBg transition-all duration-500 ease-in-out'
                                     onClick={() => setEngagementModelOpen(true)}>
@@ -70,7 +70,7 @@ const IndustriesWeCatter = () => {
                         <div className='flex flex-col items-center justify-center'>
                             <div data-aos="fade-up" data-aos-duration="1500" className='tablet:max-w-[65%] text-center lg:mt-[240px] sm:mt-[180px]'>
                                 <h1 className='lg:text-5xl sm:text-[25px] tablet:text-2xl font-bold mb-3'>Industries We Cater To</h1>
-                                <p className='tablet:text-lg sm:text-md'>With more than 1000 Affiliate Partners, 200+ Tech Partners, and 150+ Solution Partners, we are a house to certified native and cross-platform mobile app developers, designers, and other experts in Dubai.</p>
+                                <p className='tablet:text-lg sm:text-md'>With more than 1000 Affiliate Partners, 200+ Tech Partners, and 150+ Solution Partners, we are a house to certified native and cross-platform mobile app developers, designers, and other experts in Pakistan.</p>
                             </div>
                         </div>
                         {/* Scroling cards */}
@@ -354,7 +354,7 @@ const IndustriesWeCatter = () => {
                                                 <img src={industriesCatterLogo12} alt='Industries Catter' />
                                             </figure>
                                             <h1 className='text-3xl font-semibold'>Real Estate</h1>
-                                            <p className='text-xl'>Give convenient services to your customers to buy, sell, or rent properties in Dubai with real estate app development solutions.</p>
+                                            <p className='text-xl'>Give convenient services to your customers to buy, sell, or rent properties in Pakistan with real estate app development solutions.</p>
                                         </div>
                                         <div className='pt-5'>
                                             <figure>
@@ -369,7 +369,7 @@ const IndustriesWeCatter = () => {
                                                 <img src={industriesCatterLogo13} alt='Industries Catter' />
                                             </figure>
                                             <h1 className='text-3xl font-semibold'>Fintech</h1>
-                                            <p className='text-xl'>Accelerate digital innovation with our full-stack, resilient, and scalable fintech software development services in Dubai.</p>
+                                            <p className='text-xl'>Accelerate digital innovation with our full-stack, resilient, and scalable fintech software development services in Pakistan.</p>
                                         </div>
                                         <div className='pt-5'>
                                             <figure>
@@ -384,7 +384,7 @@ const IndustriesWeCatter = () => {
                                                 <img src={industriesCatterLogo12} alt='Industries Catter' />
                                             </figure>
                                             <h1 className='text-3xl font-semibold'>Construction</h1>
-                                            <p className='text-xl'>100% customizable and world-class construction software solutions in Dubai that fully cater to the needs of your business.</p>
+                                            <p className='text-xl'>100% customizable and world-class construction software solutions in Pakistan that fully cater to the needs of your business.</p>
                                         </div>
                                         <div className='pt-5'>
                                             <figure>
@@ -604,7 +604,7 @@ const IndustriesWeCatter = () => {
                                                 <img src={industriesCatterLogo12} alt='Industries Catter' />
                                             </figure>
                                             <h1 className='text-2xl font-bold'>Real Estate</h1>
-                                            <p className='text-xl'>Give convenient services to your customers to buy, sell, or rent properties in Dubai with real estate app development solutions.</p>
+                                            <p className='text-xl'>Give convenient services to your customers to buy, sell, or rent properties in Pakistan with real estate app development solutions.</p>
                                         </div>
                                         <div className='pt-5'>
                                             <figure>
@@ -621,7 +621,7 @@ const IndustriesWeCatter = () => {
                                                 <img src={industriesCatterLogo13} alt='Industries Catter' />
                                             </figure>
                                             <h1 className='text-2xl font-bold'>Fintech</h1>
-                                            <p className='text-xl'>Accelerate digital innovation with our full-stack, resilient, and scalable fintech software development services in Dubai.</p>
+                                            <p className='text-xl'>Accelerate digital innovation with our full-stack, resilient, and scalable fintech software development services in Pakistan.</p>
                                         </div>
                                         <div className='pt-5'>
                                             <figure>
@@ -638,7 +638,7 @@ const IndustriesWeCatter = () => {
                                                 <img src={industriesCatterLogo12} alt='Industries Catter' />
                                             </figure>
                                             <h1 className='text-2xl font-bold'>Construction</h1>
-                                            <p className='text-xl'>100% customizable and world-class construction software solutions in Dubai that fully cater to the needs of your business.</p>
+                                            <p className='text-xl'>100% customizable and world-class construction software solutions in Pakistan that fully cater to the needs of your business.</p>
                                         </div>
                                         <div className='pt-5'>
                                             <figure>

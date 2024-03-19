@@ -15,10 +15,12 @@ import Blockchain from 'assets/nav/blockchain.png'
 import Developmentteam from 'assets/nav/developmentteam.png'
 import ScubeLogo from 'assets/nav/scubelogo.png'
 import PhoneLogo from 'assets/nav/icons8-phone-80.png'
-import ArrowDropDownIcon from '@mui/icons-material/ArrowDropDown';
 import MenuIcon from '@mui/icons-material/Menu';
+import { useContactFormContext } from '../service/ContactFormContext';
+
 export default function Navbar() {
     const [isEngagementModelOpen, setEngagementModelOpen] = useState(false);
+    const { contactNumbers } = useContactFormContext();
 
     const openEngagementModel = () => {
         console.log("Opening Engagement Model");
@@ -47,77 +49,92 @@ export default function Navbar() {
     const [isDropdownOpen, setIsDropdownOpen] = useState(false);
     return (
         <>
-            <header className='relative w-full'style={{outline: '4px solid red'}}>
-                <div className='sticky top-0 z-50'>
-                    <div className=' bg-[var(--navbg-contact-color)] pr-16 flex items-center justify-end'>
+            <header className='relative sticky top-0 z-50 w-full'>
+                <div>
+                    <div className='bg-primaryBg tablet:pr-16 sm:pr-2 flex items-center justify-end'>
                         <ul className='flex items-center space-x-2 text-white p-1 '>
                             <li>
                                 <figure>
                                     <img className='w-7' src={PhoneLogo} alt="Phone Icon" />
                                 </figure>
                             </li>
-                            <li className='flex items-center gap-x-1 font-semibold'>
-                                <figure>
-                                    <img src={PakistanIcon} alt="PakistanIcon" className='w-6' />
-                                </figure>
-                                <a href="tel:+923126747241">(+92) 3126747241</a>
-                            </li>
                             <li className='border-[2px] h-6 mx-2'>
-
                             </li>
-                            <li className='flex items-center gap-x-1 font-semibold'>
-                                <figure>
-                                    <img src={PakistanIcon} alt="PakistanIcon" className='w-6' />
-                                </figure>
-                                <a href="tel:+923027655876">(+92) 3027655876</a>
-                            </li>
+                            {contactNumbers.map((phoneItems, index) => (
+                                <div key={index}>
+                                    <li className='flex items-center gap-x-1'>
+                                        <figure>
+                                            <img src={PakistanIcon} alt="PakistanIcon" className='w-6' />
+                                        </figure>
+                                        <a className='tablet:text-sm sm:text-xs font-bold' href="tel:${item.phoneNo}">{phoneItems.phoneNo}</a>
+                                    </li>
+                                </div>
+                            ))}
                         </ul>
                     </div>
-                    <nav className='px-5 bg-white shadow md:flex md:items-center md:justify-between py-2'>
+                    <nav className='md:px-5 sm:px-2 bg-white shadow md:flex md:items-center md:justify-between'>
                         <div className='flex justify-between items-center'>
-                            <span>
-                                <img src={ScubeLogo} alt="ScubeLogo" className='h-10 inline' />
-                            </span>
-                            <div className='flex flex-row md:hidden block'>
-                                <a href="##" className='bg-gradiBg bg-primaryBg hover:bg-none rounded-lg text-white px-2 py-2 mr-3'>For Entrepreneurs</a>
-                                <span className='md:text-5xl md:text-white md:h-10 md:w-10 md:flex md:items-center md:justify-center md:rounded md:bg-primaryText md:cursor-pointer' onClick={toggleMenu}>
+                            <Link to='/'>
+                                <figure>
+                                    <img src={ScubeLogo} alt="ScubeLogo" className='h-8 inline' />
+                                </figure>
+                            </Link>
+                            <div className='flex flex-row justify-center items-center md:hidden sm:block sm:py-3'>
+                                <a href="##" className='bg-gradiBg  rounded-lg text-white px-2 py-2 mr-3'>For Entrepreneurs</a>
+                                <span className='md:text-5xl bg-primaryBg p-[5px] rounded-lg text-white h-12 w-10 md:flex md:items-center md:justify-center md:rounded' onClick={toggleMenu}>
                                     <MenuIcon />
                                 </span>
                             </div>
                         </div>
-                        <ul className={`md:flex md:items-center z-[-1] md:z-auto md:static absolute bg-white w-full left-0 md:w-auto md:py-4 md:pl-0 pl-7 md:opacity-100 ${isMenuOpen ? 'opacity-100 top-auto' : 'opacity-100 top-[-400px]'} transition-all ease-in duration-500`}>
-                            <li className="mx-2 my-6 md:my-0 relative hidden md:block">
-                                <a
-                                    href="##"
+                        <ul className={`md:flex md:items-center z-[-1] md:z-auto md:static absolute bg-white w-full left-0 md:w-auto md:py-1 md:pl-0 pl-7 md:opacity-100 ${isMenuOpen ? 'opacity-100 top-auto' : 'opacity-100 top-[-400px]'} transition-all ease-in duration-500`}>
+                            <li className="mx-2 my-6 md:my-0 relative sm:hidden md:block">
+                                <button
                                     id="dropdownHoverButton"
                                     onMouseEnter={() => setIsDropdownOpen(true)}
                                     onMouseLeave={() => setIsDropdownOpen(false)}
-                                    className="text-dark focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm py-2.5 text-center inline-flex items-center dark:bg-blue-600 dark:hover:bg-blue-700"
+                                    className="text-dark hover:text-primaryText font-semibold rounded-lg py-2.5 inline-flex gap-x-5 items-center justify-between relative"
                                 >
-                                    Services
-                                </a>
+                                    <span> Services</span> &nbsp;
+                                    <span id="dropdownIcon" className={`absolute top-0 right-0 flex items-center h-full transition-transform duration-300 ${isDropdownOpen ? 'navIcon' : ''}`}>
+                                        <svg className="w-2.5 h-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                                            <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="m1 1 4 4 4-4" />
+                                        </svg>
+                                    </span>
+                                </button>
                                 {isDropdownOpen && (
                                     <div
                                         id="dropdownHover"
-                                        className={`absolute z-10 bg-white divide-y divide-gray-100 rounded-lg shadow w-[500px] dark:bg-gray-700 block top-[40px] left-[120px] md:left-0 md:right-0`}
+                                        className={`absolute z-10 bg-white divide-y divide-gray-100 rounded-lg shadow w-[500px] dark:bg-gray-700 block top-[45px] left-[120px] md:left-0 md:right-0 transition duration-300 ease-in-out`}
                                         onMouseEnter={() => setIsDropdownOpen(true)}
                                         onMouseLeave={() => setIsDropdownOpen(false)}
                                     >
-                                        <ul className="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdownHoverButton">
-                                            <div className='flex flex-row block'>
-                                                <li>
-                                                    <Link to="mobile-appDevelopment" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Mobile App Development</Link>
+                                        <ul className="p-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdownHoverButton">
+                                            <div className='flex gap-3 flex-row block'>
+                                                <li className='flex items-center gap-x-2'>
+                                                    <figure>
+                                                        <img className='h-7 w-7' src={Mobiledevelopment} alt="Mobiledevelopment" />
+                                                    </figure>
+                                                    <Link to="mobile-appDevelopment" className="py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Mobile App Development</Link>
                                                 </li>
-                                                <li>
-                                                    <Link to="blockchainDevelopment-service" className="block pl-16 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Blockchain Development Services</Link>
+                                                <li className='flex items-center gap-x-2'>
+                                                    <figure>
+                                                        <img className='h-7 w-7' src={Blockchain} alt="Mobiledevelopment" />
+                                                    </figure>
+                                                    <Link to="blockchainDevelopment-service" className=" py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Blockchain Development Services</Link>
                                                 </li>
                                             </div>
-                                            <div className='flex flex-row block'>
-                                                <li>
-                                                    <a href="##" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</a>
+                                            <div className='flex gap-3 flex-row block'>
+                                                <li className='flex items-center gap-x-2'>
+                                                    <figure>
+                                                        <img className='h-7 w-7' src={Enterprisedevelopment} alt="Enterprisedevelopment" />
+                                                    </figure>
+                                                    <Link to="##" className="py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</Link>
                                                 </li>
-                                                <li>
-                                                    <Link to="dedicatedTeam" className="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dedicated Development Team</Link>
+                                                <li className='flex items-center gap-x-2'>
+                                                    <figure>
+                                                        <img className='h-7 w-7' src={Developmentteam} alt="DedicatedTeam" />
+                                                    </figure>
+                                                    <Link to="dedicatedTeam" className="py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dedicated Development Team</Link>
                                                 </li>
                                             </div>
                                         </ul>
@@ -130,122 +147,80 @@ export default function Navbar() {
                                         <button
                                             id="dropdownDefaultButton"
                                             data-dropdown-toggle="dropdown"
-                                            className="font-medium rounded-lg text-center inline-flex items-center"
+                                            className="font-semibold rounded-lg flex flex-row items-center justify-between"
                                             type="button"
                                             onClick={() => {
                                                 const dropdown = document.getElementById('dropdown');
+                                                const dropdownIcon = document.getElementById('dropdownIcon');
                                                 const engagementModal = document.getElementById('engagementModal');
 
                                                 if (dropdown.classList.contains('hidden')) {
                                                     // Dropdown is closed, open it
                                                     dropdown.classList.remove('hidden');
                                                     engagementModal.style.marginTop = dropdown.offsetHeight + 'px';
+                                                    dropdownIcon.classList.add('rotate-180');
                                                 } else {
                                                     // Dropdown is open, close it and reset positions
                                                     dropdown.classList.add('hidden');
                                                     engagementModal.style.marginTop = '';
+                                                    dropdownIcon.classList.remove('rotate-180');
                                                 }
                                             }}
                                         >
-                                            Services
-                                            <svg className="w-2.5 h-2.5 right-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
-                                                <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="m1 1 4 4 4-4" />
-                                            </svg>
+                                            <span>Services</span>
+                                            <span id="dropdownIcon" className="absolute top-0 right-0 flex items-center h-full transition-transform duration-300">
+                                                <svg className="w-2.5 h-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                                                    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="m1 1 4 4 4-4" />
+                                                </svg>
+                                            </span>
                                         </button>
-                                        <div id="dropdown" className="z-[-10] hidden absolute left-0 mt-2 divide-y divide-gray-100 rounded-lg w-full">
-                                            <ul className="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdownDefaultButton">
-                                                <li>
-                                                    <Link to="mobile-appDevelopment" className="block px-3 py-1 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Mobile App Development</Link>
+
+                                        <div id="dropdown" className="z-[-10] hidden absolute left-0 py-2 divide-y divide-gray-100 rounded-lg w-full">
+                                            <ul className="text-xs flex justify-center flex-col sm:gap-y-3 tablet:gap-y-4 font-semibold text-gray-700 dark:text-gray-200" aria-labelledby="dropdownDefaultButton">
+                                                <li className='flex items-center gap-x-1'>
+                                                    <figure>
+                                                        <img className='h-6 w-6' src={Mobiledevelopment} alt="Mobiledevelopment" />
+                                                    </figure>
+                                                    <Link to="mobile-appDevelopment" className="block hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Mobile App Development</Link>
                                                 </li>
-                                                <li>
-                                                    <Link to="blockchainDevelopment-service" className="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Blockchain Development Services</Link>
+                                                <li className='flex items-center gap-x-1'>
+                                                    <figure>
+                                                        <img className='h-6 w-6' src={Blockchain} alt="Blockchain" />
+                                                    </figure>
+                                                    <Link to="blockchainDevelopment-service" className="blockhover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Blockchain Development Services</Link>
                                                 </li>
-                                                <li>
-                                                    <Link to="##" className="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</Link>
+                                                <li className='flex items-center gap-x-1'>
+                                                    <figure>
+                                                        <img className='h-6 w-6' src={Enterprisedevelopment} alt="Enterprisedevelopment" />
+                                                    </figure>
+                                                    <Link to="##" className="block hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</Link>
                                                 </li>
-                                                <li>
-                                                    <Link to="dedicatedTeam" className="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dedicated Development Team</Link>
+                                                <li className='flex items-center gap-x-1'>
+                                                    <figure>
+                                                        <img className='h-6 w-6' src={Developmentteam} alt="Developmentteam" />
+                                                    </figure>
+                                                    <Link to="dedicatedTeam" className="block hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Dedicated Development Team</Link>
                                                 </li>
                                             </ul>
                                         </div>
                                     </div>
                                 </li>
                             </div>
-                            <li id="engagementModal" className='hover:text-primaryText cursor-pointer mx-2 my-6 md:my-0'>
+                            <li id="engagementModal" className='hover:text-primaryText font-semibold cursor-pointer mx-2 my-6 md:my-0'>
                                 <p onClick={openEngagementModel}>Engagement Model</p>
                             </li>
-                            <li id="portfolio" className='hover:text-primaryText cursor-pointer mx-2 my-6 md:my-0'>
+                            <li id="portfolio" className='hover:text-primaryText font-semibold cursor-pointer mx-2 my-6 md:my-0'>
                                 <Link to="portfolio">Portfolio</Link>
                             </li>
-                            <li className='md:flex md:items-center md:justify-center mx-auto my-6 md:my-0'> {/* Modified this line */}
-                                <button className='bg-gradiBg bg-primaryBg hover:bg-none rounded-lg text-white lg:w-full md:mx-2 px-3 py-2 md:my-20 md:w-[10%] mx-[40%] my-0' onClick={openEngagementModel}>Contact Us</button>
+                            <li className='flex items-center justify-center mx-auto my-6 md:my-0'> {/* Modified this line */}
+                                <Link to='contactUs' className='bg-gradiBg bg-primaryBg font-semibold hover:bg-none rounded-lg text-white lg:w-full md:mx-2 px-3 py-2 md:my-20 md:w-[10%] my-0'>Contact Us</Link>
                             </li>
                             <li className='hidden md:block hover:text-primaryText text-container border-y-primaryText border-2 shadow-inner'>
-                                <Link to="entrepreneurs" className='animated-text' style={{ transform: `translateX(${position}px)` }}>For Entrepreneurs</Link>
+                                <Link to="entrepreneurs" className='animated-text font-semibold' style={{ transform: `translateX(${position}px)` }}>For Entrepreneurs</Link>
                             </li>
                         </ul>
 
                     </nav>
-
-                    {/* <nav className='px-20 py-2 flex flex-row justify-between bg-whiteBg'>
-                        <Link to={'/'}>
-                            <img src={ScubeLogo} alt="ScubeLogo" style={{ width: "140px" }} />
-                        </Link>
-                        <div className='flex flex-nowrap text-md font-semibold text-text'>
-                            <ul className='flex justify-between items-center gap-3 relative'>
-                                <li className='group'>
-                                    <a className='hover:text-[var(--navbg-contact-color)] ' href='##'>Services
-                                        <span ><ArrowDropDownIcon /></span>
-                                    </a>
-                                    <ul className='absolute rounded-4 top-5 hidden z-10 border-2 bg-white text-black group-hover:block mt-2 p-2 space-y-2' style={{ left: "-280px" }}>
-                                        <div className='flex justify-between w-100'>
-                                            <div className='w-100'>
-                                                <li className='flex items-center'>
-                                                    <figure>
-                                                        <img src={Mobiledevelopment} alt='Mobile App development' style={{ width: "50px" }} />
-                                                    </figure>
-                                                    <Link to="services/mobile-app" className='pl-2'>Mobile App Development</Link>
-                                                </li>
-                                                <li className='flex items-center'>
-                                                    <figure>
-                                                        <img src={Enterprisedevelopment} alt='Mobile App development' style={{ width: "50px" }} />
-                                                    </figure>
-                                                    <Link to="##" className='pl-2'>Enterprise Software Development</Link>
-                                                </li>
-                                            </div>
-                                            <div className='ps-2 w-100'>
-                                                <li className='flex justify-between'>
-                                                    <figure>
-                                                        <img src={Blockchain} alt='Mobile App development' style={{ width: "50px" }} />
-                                                    </figure>
-                                                    <Link to="blockchainDevelopment-service" className='pl-2'>Blockchain Development Services</Link>
-                                                </li>
-                                                <li className='flex items-center'>
-                                                    <figure>
-                                                        <img src={Developmentteam} alt='Mobile App development' style={{ width: "50px" }} />
-                                                    </figure>
-                                                    <Link to='dedicatedTeam' className='pl-2'>Dedicated Development Team</Link>
-                                                </li>
-                                            </div>
-                                        </div>
-                                    </ul>
-                                </li>
-                                <li className='hover:text-[var(--navbg-contact-color)] cursor-pointer'>
-                                    <p onClick={openEngagementModel}>Engagement Model</p>
-                                </li>
-
-                                <li className='hover:text-[var(--navbg-contact-color)]'>
-                                    <Link to="portfolio">Portfolio</Link>
-                                </li>
-                                <li className='bg-gradiBg bg-primaryBg hover:bg-none rounded-lg p-2 text-white'>
-                                    <button onClick={openEngagementModel}>Contact Us</button>
-                                </li>
-                                <li className='hover:text-[var(--navbg-contact-color)] text-container border-y-[var(--navbg-contact-color)] border-2 shadow-inner'>
-                                    <a href="##" className='animated-text' style={{ transform: `translateX(${position}px)` }}>For Entrepreneurs</a>
-                                </li>
-                            </ul>
-                        </div>
-                    </nav> */}
                 </div>
             </header >
 

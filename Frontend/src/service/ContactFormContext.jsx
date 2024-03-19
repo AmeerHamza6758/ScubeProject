@@ -1,4 +1,4 @@
-import React, { createContext, useState, useContext } from 'react';
+import React, { createContext, useState, useContext, useEffect } from 'react';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
 const ContactFormContext = createContext();
@@ -8,7 +8,6 @@ export const useContactFormContext = () => {
 };
 export const ContactFormProvider = ({ children }) => {
   const navigate = useNavigate();
-
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
@@ -17,77 +16,87 @@ export const ContactFormProvider = ({ children }) => {
   const [error, setError] = useState({});
   const [loading, setLoading] = useState(false);
   const [Valid, setValid] = useState(true);
+  const[contactNumbers, setContactNumbers]= useState([])
+  const[contactEmails, setContactEmails]= useState([])
+
+  const getPhoneNumber= async()=>{
+   try {
+     const response = await axios.get('http://localhost:3000/admin/contactNumber')
+     setContactNumbers(response.data.phonesNumber);
+     setContactEmails(response.data.emailAddress);
+   } catch (error) {
+    console.error('Error fetching contact numbers:', error);
+   }
+  }
+  useEffect(()=>{
+    getPhoneNumber()  
+  },[])
 
   const handleSubmit = async (event) => {
     event.preventDefault();
     let isValid = true;
     let validationError = {};
 
-    if( name === '' || name === null){
+    if (name === '' || name === null) {
       isValid = false;
       validationError.name = "This Field is Required"
     }
-    else if(name <= 3){
+    else if (name.length <= 3) {
       isValid = false;
       validationError.name = "Please Enter At Least 4 Characters."
     }
 
-    else if(email === '' || email === null)
-    {
+    else if (email === '' || email === null) {
       isValid = false;
       validationError.email = "Please Enter a Valid Email Address"
     }
-    else if(phone === '' || phone === null)
-    {
+    else if (phone === '' || phone === null) {
       isValid = false;
       validationError.phone = "This Field is Required"
     }
 
-    else if(subject === '' || subject === null)
-    {
+    else if (subject === '' || subject === null) {
       isValid = false;
       validationError.subject = "This Field is Required"
     }
-    else if(subject < 10)
-    {
+    else if (subject.length < 10) {
       isValid = false;
       validationError.subject = "Please Enter At Least 10 Characters"
     }
-    else if(description === '' || description === null)
-    {
+    else if (description === '' || description === null) {
       isValid = false;
       validationError.description = "Please Enter At Least 20 Characters"
     }
+    if (isValid) {
+      try {
+        setError(false);
+        setLoading(true);
 
-    try {
-      setError(false);
-      setLoading(true);
+        await new Promise(resolve => setTimeout(resolve, 800));
+        const response = await axios.post('http://localhost:3000/ContactUs', {
+          full_name: name,
+          email: email,
+          phone_no: phone,
+          subject: subject,
+          description: description
+        })
+        console.log(response);
+        setName('');
+        setEmail('');
+        setPhone('');
+        setSubject('');
+        setDescription('');
 
-      await new Promise(resolve => setTimeout(resolve, 800));
-      const response = await axios.post('http://localhost:3000/ContactUs', {
-        full_name: name,
-        email: email,
-        phone_no: phone,
-        subject: subject,
-        description: description
-      })
-      console.log(response);
-      alert('HEllo')
-
-      setName('');
-      setEmail('');
-      setPhone('');
-      setSubject('');
-      setDescription('');
-
-      setLoading(false);
-      navigate('/');
-    } catch (error) {
-      setError(true);
-      setLoading(false);
+        setLoading(false);
+        navigate('/');
+      } catch (error) {
+        setError(true);
+        setLoading(false);
+      }
+    } else {
+      setError(validationError);
+      setValid(isValid);
     }
-    setError(validationError);
-    setValid(isValid);
   };
 
   const contextValue = {
@@ -106,6 +115,8 @@ export const ContactFormProvider = ({ children }) => {
     setValid,
     loading,
     handleSubmit,
+    contactNumbers,
+    contactEmails,
   };
 
   return (

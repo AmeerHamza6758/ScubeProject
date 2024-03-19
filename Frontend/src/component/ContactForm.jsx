@@ -3,7 +3,6 @@ import spinner from 'assets/Images/spinner.svg'
 import EastSharpIcon from '@mui/icons-material/EastSharp';
 import pakistanFlagIcon from 'assets/Images/pkFlag-icon.png'
 import emailIcon from 'assets/SVG/emailIcon.svg'
-import { Link } from 'react-router-dom';
 import { useContactFormContext } from '../service/ContactFormContext';
 
 const ContactForm = () => {
@@ -19,9 +18,10 @@ const ContactForm = () => {
     description,
     setDescription,
     error,
-    valid,
     loading,
     handleSubmit,
+    contactNumbers,
+    contactEmails,
   } = useContactFormContext();
 
   return (
@@ -43,25 +43,30 @@ const ContactForm = () => {
           <div className='flex flex-col md:gap-3 sm:gap-2'>
             <p className='md:text-3xl sm:text-xl md:font-semibold sm:font-bold'>Contact Info:</p>
             <ul className='flex flex-col sm:justify-between leading-8'>
-              <li>
-                <a href='mailto:ib2suleman@gmail.com' title='Send Email to SCube' className='flex items-center gap-2'>
-                  <figure><img src={emailIcon} alt="Pakistan Icon" /></figure>
-                  <span>ib2suleman@gmail.com</span>
-                </a>
-              </li>
-
-              <a href='tel:+923126747241' className='flex items-center gap-2'>
-                <figure>
-                  <img className='w-6 h-5' src={pakistanFlagIcon} alt="Pakistan Icon" /> </figure>
-                <span>+923126747241</span>
-              </a>
-              <li>
-                <Link to='tel:+923027655876' title='Call Us' className='flex items-center gap-2'>
-                  <figure>
-                    <img className='w-6 h-5' src={pakistanFlagIcon} alt="Pakistan Icon" /> </figure>
-                  <span>+923027655876</span>
-                </Link>
-              </li>
+              {contactEmails.map((emailItem, index) => (
+                <React.Fragment key={index}>
+                  <li>
+                    <a href='mailto:${emailItem.emailAddress}' title='Send Email to SCube' className='flex items-center gap-2'>
+                      <figure><img src={emailIcon} alt="Email Icon" /></figure>
+                      <span>{emailItem.emailAddress}</span>
+                    </a>
+                  </li>
+                  </React.Fragment>
+                   ))
+              }
+               {contactNumbers.map((phoneItems, index) => (
+                <React.Fragment key={index}>
+                  <li>
+                    <a href='tel:+923126747241' title='Call Us' className='flex items-center gap-2'>
+                      <figure>
+                        <img className='w-6 h-5' src={pakistanFlagIcon} alt="Pakistan Flag Icon" />
+                      </figure>
+                      <span>{phoneItems.phoneNo}</span>
+                    </a>
+                  </li>
+                </React.Fragment>
+              ))
+              }
             </ul>
           </div>
         </div>
@@ -74,19 +79,19 @@ const ContactForm = () => {
               <input type='text' name='name' value={name} onChange={(e) => setName(e.target.value)} placeholder='Full Name' title='Please Enter Your Full Name Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
               {error.name && <h1 className='text-danger text-xs mb-2'>{error.name}</h1>}
 
-              <input type='email' name='email' value={email} onChange={(e) => setEmail(e.target.value)} placeholder='Email'  title='Please Enter Your Email Address Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
+              <input type='email' name='email' value={email} onChange={(e) => setEmail(e.target.value)} placeholder='Email' title='Please Enter Your Email Address Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
               {error.email && <h1 className='text-danger text-xs mb-2'>{error.email}</h1>}
 
               <input type='tel' name='phone' value={phone} onChange={(e) => setPhone(e.target.value)} pattern='^\+?[0-9\-]*' placeholder='Phone Number' autoComplete='off' title='Please enter a valid phone number (only digits allowed)' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
               {error.phone && <h1 className='text-danger text-xs mb-2'>{error.phone}</h1>}
 
-              <input type='text' name='subject' value={subject} onChange={(e) => setSubject(e.target.value)} placeholder='Subject...' title='Please Enter Subject Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none'/>
+              <input type='text' name='subject' value={subject} onChange={(e) => setSubject(e.target.value)} placeholder='Subject...' title='Please Enter Subject Here!' className='border-[1px] border-solid border-text md:h-14 sm:h-12 px-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
               {error.subject && <h1 className='text-danger text-xs mb-2'>{error.subject}</h1>}
 
 
               <textarea rows={5} name='description' onChange={(e) => setDescription(e.target.value)} value={description} placeholder='About Project text' title='Please Enter Complete Details..!' className='border-[1px] border-solid border-text p-3 w-full text-base shadow-none md:mb-4 sm:mb-3 md:rounded-xl sm:rounded-lg border-[1px] focus:border-primaryText focus:outline-none' />
               {error.description && <h1 className='text-danger text-xs mb-2'>{error.description}</h1>}
-                            
+
               <button className='bg-gradiBg bg-primaryBg hover:bg-none rounded-lg px-3 py-[10px] text-white font-semibold text-xl'>
                 {loading ?
                   <span className='flex items-center justify-center p-0 m-0'>

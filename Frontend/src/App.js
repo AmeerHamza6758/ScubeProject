@@ -22,10 +22,12 @@ import PageNotFound from './Pages/PageNotFound';
 import DedicatedTeam from './Pages/DedicatedTeam'
 import BlockChainDevelopmentService from 'Pages/BlockChainDevelopmentService';
 import Entrepreneurs from 'Pages/entrepreneurs';
+import ContactUs from 'component/ContactUs';
 function App() {
   return (
     <>
       <Routes>
+   
         <Route path='/' element={<Navbar />}>
           <Route index element={<Dashboard/>} />
           <Route path='makemoneyfromapp' element={<MakeMoneyFromAppFooter />} />
@@ -46,6 +48,7 @@ function App() {
           <Route path='privacypolicy' element={<PrivacyPolicy />} />
           <Route path='termsofservices' element={<TermsOfServices />} />
           <Route path='entrepreneurs' element={<Entrepreneurs/>}/>
+          <Route path='contactUs' element={<ContactUs/>}/>
           {/* Services Dropdown */}
           <Route path='blockchainDevelopment-service' element={<BlockChainDevelopmentService />} />
           <Route path='dedicatedTeam' element={<DedicatedTeam/>} />

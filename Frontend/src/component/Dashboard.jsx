@@ -22,27 +22,11 @@ import RotateCards from './RotateCards';
 import ChooseUsCards from './ChooseUsCards';
 import EngagementModel from 'Pages/EngagementModel';
 import EastSharpIcon from '@mui/icons-material/EastSharp';
-import spinner3 from 'assets/Images/spinner3.gif'
-import { useContactFormContext } from 'service/ContactFormContext';
+import ContactFormDashboard from './ContactFormDashboard';
 
 export default function Dashboard() {
   const [isEngagementModelOpen, setEngagementModelOpen] = useState(false);
-  const {
-    name,
-    setName,
-    email,
-    setEmail,
-    phone,
-    setPhone,
-    subject,
-    setSubject,
-    description,
-    setDescription,
-    loading,
-    handleSubmit,
-  } = useContactFormContext();
-
-
+ 
   useEffect(() => {
     AOS.init({
       duration: 1200,
@@ -57,7 +41,7 @@ export default function Dashboard() {
       <section className='bg-dashboard bg-no-repeat bg-cover relative phedo z-[1]'>
         <div className='container flex space-y-5 md:flex-row sm:flex-col md:py-16 sm:py-5 text-white relative z-[2]'>
           <div className='text-white self-center md:w-3/5 sm:text-center md:text-start' data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-            <h1 className='md:text-5xl sm:text-3xl font-bold'>
+            <h1 className='md:text-5xl sm:text-3xl tablet:text-4xl font-bold'>
               Top Software Development Company in Pakistan
             </h1> <br />
             <p className='md:text-xl sm:text-md leading-8'>
@@ -65,30 +49,7 @@ export default function Dashboard() {
             </p>
           </div>
           <div className='md:w-1.5/5 md:ml-6'>
-            <div className='backdrop-filter backdrop-blur-3xl bg-brightness-100 h-auto rounded-[2rem] px-4 py-[15px]' data-aos="zoom-in">
-              <h1 className='md:text-[47px] sm:text-[30px] sm:text-center md:text-left text-dark font-bold md:pb-[25px] sm:pb-5'>Request a Quote</h1>
-              <form onSubmit={handleSubmit} className='flex flex-column gap-3 text-black'>
-                <input className='p-[12px] rounded' type='text' name='name' value={name} onChange={(e) => setName(e.target.value)} placeholder='Full Name' />
-                <input className='p-[12px] rounded' type='email' name='email' value={email} onChange={(e) => setEmail(e.target.value)} placeholder='Email' />
-                <input className='p-[12px] rounded appearance-none' type='phone_no' value={phone} onChange={(e) => setPhone(e.target.value)} name='number' placeholder='Mobile Number' />
-                <input className='p-[12px] rounded appearance-none' type='text' name='subject' value={subject} onChange={(e) => setSubject(e.target.value)} placeholder='Subject' />
-                <textarea className='p-[12px] rounded' rows={1} value={description} onChange={(e) => setDescription(e.target.value)} placeholder='What`s your Project About' />
-                <div>
-                  <button type='submit' className='btn w-full md:mt-6 sm:mt-4 bg-gradiBg rounded'>
-                    {
-                      loading ?
-                        <span className='flex items-center justify-center gap-1 p-0 m-0'>
-                          <span>Submitting</span>
-                          <img className='h-7 w-10' src={spinner3} alt="Loading...." />
-                        </span>
-                        :
-                        <span>Get in touch</span>
-                    }
-                  </button>
-
-                </div>
-              </form>
-            </div>
+           <ContactFormDashboard/>
           </div>
         </div>
       </section>

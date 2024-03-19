@@ -8,8 +8,6 @@ export class ContactFormController {
 
     @Post()
     create(@Body() dto: ContactFormDto) {
-      
-            return this.contactFormServices.create(dto)
-        
+        return this.contactFormServices.create(dto)
     }
 }

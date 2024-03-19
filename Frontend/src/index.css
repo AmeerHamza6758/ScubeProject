@@ -227,3 +227,7 @@ input[type="number"]::-webkit-inner-spin-button {
 .zoom-in:focus::after {
   transform: scale(1.05);
 }
+
+.navIcon{
+  transform: rotate(180deg);
+}
