@@ -1,5 +1,6 @@
 const withMT = require("@material-tailwind/react/utils/withMT");
 // import bg00 from './src/assets/Images/TeamPlayer.jpg'
+// import Food from 'assets/png/blockchain development/food.jpg'
 
 /** @type {import('tailwindcss').Config} */
 module.exports = {
@@ -133,9 +134,8 @@ module.exports = {
         'hovgra': 'linear-gradient(266deg, #B4D5FF 0%, #FFE7C7 32%, #FFC7DC 69%, #B4D5FF 100%)',
         "gradientWithPurpleBlue": 'linear-gradient(100deg, #bb3bdb 0%, #4217f2 100%)',
         'gradiBgtopdown': 'linear-gradient(to top, #33B4FF 0%, #00649E 100%)',
-      },
     },
   },
   plugins: [],
 }
-
+}
