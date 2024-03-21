@@ -13,10 +13,10 @@ export default function BlockchainServiceCards() {
         <>
             <div className="container grid grid-cols-3 gap-3 pb-20 text-white">
                 {/* column 1 */}
-                    <div className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
-                        <div className=''>
+                    <div data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="500" className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
+                        <figure>
                             <img className="rounded-xl" src={Block1} alt="Block1" />
-                        </div>
+                        </figure>
                         <div className="p-3">
                             <a href="##">
                                 <h3 className="mb-2 text-[26px] font-semibold tracking-tight">Blockchain-Powered Metaverse Development</h3>
@@ -25,7 +25,8 @@ export default function BlockchainServiceCards() {
                         </div>
                     </div>
                 {/* column 2 */}
-                <div className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
+                <div data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="1400" 
+                className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
                         <div className=''>
                             <img className="rounded-xl" src={Block2} alt="Block2" />
                         </div>
@@ -37,7 +38,8 @@ export default function BlockchainServiceCards() {
                         </div>
                     </div>
                 {/* column 3 */}
-                <div className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
+                <div data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="2000" data-aos-delay="800"
+                className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
                         <div className=''>
                             <img className="rounded-xl" src={Block3} alt="Block3" />
                         </div>
@@ -49,7 +51,8 @@ export default function BlockchainServiceCards() {
                         </div>
                     </div>
                 {/* column 4 */}
-                <div className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
+                <div data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="500"
+                 className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
                         <div className=''>
                             <img className="rounded-xl" src={Block4} alt="Block4" />
                         </div>
@@ -61,7 +64,8 @@ export default function BlockchainServiceCards() {
                         </div>
                     </div>
                 {/* column 5 */}
-                <div className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
+                <div data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="1400"
+                 className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
                         <div className=''>
                             <img className="rounded-xl" src={Block5} alt="Block5" />
                         </div>
@@ -73,7 +77,8 @@ export default function BlockchainServiceCards() {
                         </div>
                     </div>
                 {/* column 6 */}
-                <div className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
+                <div data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="2000" data-aos-delay="800"
+                 className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
                         <div className=''>
                             <img className="rounded-xl" src={Block6} alt="Block6" />
                         </div>
@@ -85,7 +90,8 @@ export default function BlockchainServiceCards() {
                         </div>
                     </div>
                 {/* column 7 */}
-                <div className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
+                <div data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="500"
+                 className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
                         <div className=''>
                             <img className="rounded-xl" src={Block7} alt="Block7" />
                         </div>
@@ -97,7 +103,8 @@ export default function BlockchainServiceCards() {
                         </div>
                     </div>
                 {/* column 8 */}
-                <div className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
+                <div data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="1400"
+                 className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
                         <div className=''>
                             <img className="rounded-xl" src={Block8} alt="Block8" />
                         </div>
@@ -109,7 +116,8 @@ export default function BlockchainServiceCards() {
                         </div>
                     </div>
                 {/* column 9 */}
-                <div className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
+                <div data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="2000" data-aos-delay="800"
+                 className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
                         <div className=''>
                             <img className="rounded-xl" src={Block9} alt="Block9" />
                         </div>

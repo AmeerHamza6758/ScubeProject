@@ -162,9 +162,10 @@ const ArtificialInteligenceFooter = () => {
           </div>
         </div>
         <div className='flex'>
-          <div className='bg-gradiBg rounded-[50px] w-auto mx-auto px-4 py-3'>
-            <p className='text-xl  text-white'>View All <span className='bg-whiteBg text-black rounded-full p-[8px]'><ArrowForwardIcon fontSize='medium' /></span></p>
-          </div>
+        <Link to={'#!'} className='bg-gradiBg rounded-[50px] w-auto mx-auto px-4 py-[12px] '>
+                <p className='text-md font-bold text-white flex items-center gap-2  hover:text-end'>View All 
+                <span className='animate-bounce-horizontal hover:text-start text-end bg-whiteBg text-black rounded-full flex items-center justify-center h-8    w-8 '><ArrowForwardIcon fontSize='small' /></span></p>
+            </Link>
         </div>
 
         <div class="grid grid-cols-2 divide-x py-5 divide-Bg">
@@ -189,8 +190,8 @@ const ArtificialInteligenceFooter = () => {
               <img src={UnitedStateImage1} alt="United State" />
             </figure>
             <div>
-              <h2 className='text-2xl font-semibold'>UNITED STATES</h2>
-              <small className='font-medium'>Suite #304, 11200 Manchaca, Austin, Texas, US, 78748</small>
+              <h2 className='text-2xl font-semibold'>PAKISTAN</h2>
+              <small className='font-medium'>Jinnah Park, Office No #05, Rahimyar Khan, Pakistan</small>
             </div>
           </div>
 
@@ -199,8 +200,8 @@ const ArtificialInteligenceFooter = () => {
               <img src={UnitedStateImage2} alt="United State" />
             </figure>
             <div>
-              <h2 className='text-2xl font-semibold'>UNITED STATES</h2>
-              <small className='font-medium'>#2011, Floor 20, Burjuman Business Tower, Dubai.</small>
+              <h2 className='text-2xl font-semibold'>PAKISTAN</h2>
+              <small className='font-medium'>Hassan Colony, Apartment No #101, Rahimyar Khan, Pakistan</small>
             </div>
           </div>
         </div>

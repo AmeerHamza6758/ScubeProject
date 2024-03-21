@@ -13,6 +13,7 @@ const typeorm_1 = require("@nestjs/typeorm");
 const config_1 = require("@nestjs/config");
 const contact_entity_1 = require("./contact-form/contact.entity");
 const admin_module_1 = require("./admin/admin.module");
+const subscription_module_1 = require("./subscription/subscription.module");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
@@ -35,7 +36,8 @@ exports.AppModule = AppModule = __decorate([
                 migrations: [],
             }),
             contact_form_module_1.ContactFormModule,
-            admin_module_1.AdminModule
+            admin_module_1.AdminModule,
+            subscription_module_1.SubscriptionModule,
         ],
         controllers: [],
         providers: [],

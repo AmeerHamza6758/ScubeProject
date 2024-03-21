@@ -231,3 +231,19 @@ input[type="number"]::-webkit-inner-spin-button {
 .navIcon{
   transform: rotate(180deg);
 }
+
+
+
+/* Recent Guide footer */
+@keyframes bounce-horizontal {
+  0%, 100% {
+      transform: translateX(0);
+  }
+  50% {
+      transform: translateX(20px);
+  }
+}
+
+.animate-bounce-horizontal {
+  animation: bounce-horizontal 1s infinite;
+}

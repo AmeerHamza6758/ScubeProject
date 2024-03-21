@@ -17,6 +17,7 @@ import ScubeLogo from 'assets/nav/scubelogo.png'
 import PhoneLogo from 'assets/nav/icons8-phone-80.png'
 import MenuIcon from '@mui/icons-material/Menu';
 import { useContactFormContext } from '../service/ContactFormContext';
+import axios from 'axios';
 
 export default function Navbar() {
     const [isEngagementModelOpen, setEngagementModelOpen] = useState(false);
@@ -47,6 +48,21 @@ export default function Navbar() {
         setIsMenuOpen(!isMenuOpen);
     };
     const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+    // User Subscritioon Emails
+    const [subscriptionMails, setSubscriptionMails] = useState('')
+    const userSubscription = (e) => {
+        e.preventDefault();
+        try {
+            const response = axios.post('http://localhost:3000/subscription', {
+                userEmails: subscriptionMails,
+            })
+            console.log(response)
+            setSubscriptionMails('')
+        }
+        catch (error) {
+            console.log('Subscription Mails Error', error);
+        }
+    }
     return (
         <>
             <header className='relative sticky top-0 z-50 w-full'>
@@ -310,14 +326,15 @@ export default function Navbar() {
                                 </ul>
                             </div>
 
-                            <div >
-                                <h3 className='text-2xl font-semibold text-white leading-normal mb-3'>Subscribe US</h3>
-                                <p className='text-sm leading-normal text-white font-productsans mb-3'>Make the right business move.</p>
-                                <form className='w-full'>
-                                    <div className='bg-blue-100 h-10 turncate flex items-stretch justify-between rounded-md'>
-                                        <input className='w-full border-0 p-3 text-base bg-transparent h-full outline-none' type='email' name='email' placeholder='Email addess' required />
-                                        <input className='w-[50%] bg-primaryBg text-base font-semibold h-full rounded-r-md' type='submit' name='subscribers' value='Send' />
-                                    </div>
+                            <div>
+                                <h3 className='text-2xl font-semibold  leading-normal mb-3'>Subscribe US</h3>
+                                <p className='text-sm leading-normal  font-productsans mb-3'>Make the right business move.</p>
+                                <div className='w-full'>
+                                    <form onSubmit={userSubscription} className='bg-blue-100 h-10 turncate flex items-stretch justify-between rounded-md'>
+                                        <input className='w-full border-0 p-3 text-base text-red-500 bg-transparent h-full outline-none' title='Please Enter Your Email Address Here!' type='email' value={subscriptionMails}
+                                            onChange={(e) => setSubscriptionMails(e.target.value)} name='userEmails' placeholder='Email addess' />
+                                        <button className='w-[50%] bg-primaryBg text-base font-semibold h-full rounded-r-md' type='submit'>Send</button>
+                                    </form>
                                     <p className='text-gray-500 border-b border-gray-500-500 p-2 font-productsans text-xs'>Your email ID is confidential.</p>
                                     <ul className='flex items-center justify-between my-3 text-dark'>
                                         <li><Link to={''}><span className='hover:text-secondaryText rounded-full bg-white p-2  h-8 w-8 flex justify-center items-center'>
@@ -325,30 +342,30 @@ export default function Navbar() {
                                         </span></Link></li>
 
                                         <li>
-                                            <Link to=''><span className='hover:text-secondaryText rounded-full bg-white p-2  h-8 w-8 flex justify-center items-center'>
+                                            <Link to='#!'><span className='hover:text-secondaryText rounded-full bg-white p-2  h-8 w-8 flex justify-center items-center'>
                                                 <FacebookSharpIcon fontSize='small' />
                                             </span></Link></li>
 
                                         <li>
-                                            <Link to=''>
+                                            <Link to='#!'>
                                                 <span className='hover:text-secondaryText rounded-full p-2 bg-white h-8 w-8 flex justify-center items-center'>
                                                     <LinkedInIcon fontSize='small' />
                                                 </span>
                                             </Link>
                                         </li>
                                         <li>
-                                            <Link to=''>
+                                            <Link to='#!'>
                                                 <span className='hover:text-secondaryText rounded-full p-2 bg-white h-8 w-8 flex justify-center items-center'>
                                                     <YouTubeIcon fontSize='small' />
                                                 </span>
                                             </Link>
                                         </li>
                                         <li>
-                                            <Link to=''><span className='hover:text-secondaryText rounded-full p-2 bg-white h-8 w-8 flex justify-center items-center'>
+                                            <Link to='#!'><span className='hover:text-secondaryText rounded-full p-2 bg-white h-8 w-8 flex justify-center items-center'>
                                                 <InstagramIcon fontSize='small' />
                                             </span></Link></li>
                                     </ul>
-                                </form>
+                                </div>
                             </div>
                         </div>
                         <div className='container mx-auto'>
