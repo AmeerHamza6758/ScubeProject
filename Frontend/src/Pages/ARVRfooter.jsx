@@ -145,14 +145,14 @@ export default function ARVRfooter() {
               Get Started <span> <EastSharpIcon /></span>
             </button>
           </div>
-          <h1 className='md:text-5xl sm:text-3xl font-bold text-center lg:py-[80px] sm:py-5 text-white'>Virtual Reality App Development Services</h1>
+          {/* <h1 className='md:text-5xl sm:text-3xl font-bold text-center lg:py-[80px] sm:py-5 text-white'>Virtual Reality App Development Services</h1>
           <Swiper
             slidesPerView={3}
             spaceBetween={30}
             centeredSlides={true}
             loop={true}
             autoplay={{
-              delay: 2000,
+              delay: 200000,
               disableOnInteraction: false,
             }}
             breakpoints={{
@@ -171,7 +171,11 @@ export default function ARVRfooter() {
 
             <SwiperSlide className='flex flex-col cursor-grab active:cursor-grabbing shadow-custom-shadow'>
               <div className='h-[450px] w-full text-white '>
-                <div className=' h-[300px] hover:h-[450px]  transition-height duration-[5000] ease-in-out w-full  rounded-lg bg-cover bg-center ' style={{ backgroundImage: `url(${globalBusiness})` }}>
+                <div className=' h-[300px] hover:h-[450px] w-full flex flex-col items-center justify-center  rounded-lg bg-cover bg-center ' style={{ backgroundImage: `url(${globalBusiness})` }}>
+                <div className='space-y-3 p-3'>
+                  <h1 className='text-xl font-bold'>Presentation and Sales Tools</h1>
+                  <p className='text-sm font-medium'>Add auditory and visual flair to business presentations for sales pitch, involve VCs, or other administration processes.</p>
+                </div>
                 </div>
                 <div className='space-y-3 p-3'>
                   <h1 className='text-xl font-bold'>Presentation and Sales Tools</h1>
@@ -229,7 +233,7 @@ export default function ARVRfooter() {
               <img src={StarsBg} alt="Stars" />
             </figure>
             <h1 className='md:text-5xl sm:text-3xl font-bold'>Get Premium Access To Our Precise AR/VR Services</h1>
-          </div>
+          </div> */}
 
           <div className='w-full flex flex-wrap items-stretch justify-center gap-4 py-5'>
             <div className='md:w-[30%] bg-[#18191d] h-auto p-4 space-y-3 text-white border-[1px] rounded-xl'>

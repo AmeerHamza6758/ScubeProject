@@ -39,15 +39,13 @@ export default function ImageCarasoul() {
                 centeredSlides={true}
                 loop={true}
                 autoplay={{
-                    delay: 250990,
+                    delay: 25000,
                     disableOnInteraction: false,
                 }}
 
                 navigation={true}
                 modules={[Autoplay, Navigation]}
-                className="mySwiper" style={
-                    { paddingBottom: '10%' }
-                }
+                className="mySwiper " 
                 breakpoints={{
                     960: {
                         slidesPerView: 2.1,
@@ -57,6 +55,7 @@ export default function ImageCarasoul() {
                     },
                     350: {
                         slidesPerView: 1,
+                    
                     },
                 }}
             >
@@ -241,7 +240,7 @@ export default function ImageCarasoul() {
                             <img className='w-100' srcSet={slide7} alt='Slide-1' />
                         </span>
                         <div className='w-1/2 '>
-                            <h2 className='text-3xl font-semibold'> Fitness App</h2>
+                            <h2 className='text-3xl font-semibold'> Fitness <br/>App</h2>
                             <p className='text-sm font-semibold line-clamp-3'>This is an online health & fitness platform that offers workout instructions, exercise sessions, meal plans and more to its users.</p>
                             <div className='flex items-center gap-5 my-3'>
                                 <div className='flex flex-col'>

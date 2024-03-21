@@ -27,7 +27,7 @@ const ServicesInDubai = () => {
             {/* Android Development */}
             <div className='w-full h-full tablet:mb-[220px] sm:mb-[150px] mt-[70px]'>
                 <div className='text-center lg:m sm:my-[1rem] text-dark' data-aos="fade-up" data-aos-anchor-placement="bottom-bottom">
-                    <h1 className='lg:text-5xl sm:text-[25px] font-bold leading-tight mb-3'>SCube Mobile App Development <span className='lg:block'>Services In Dubai</span></h1>
+                    <h1 className='lg:text-5xl sm:text-[25px] font-bold leading-tight mb-3'>SCube Software Development <span className='lg:block'>Services In Pakistan</span></h1>
                     <p className='tablet:text-xl sm:text-lg font-normal mb-5'>Leverage our decade-long extensive experience of creating high-performing, digitally <span className='md:block'>transformative, and feature-packed mobile apps.</span></p>
                 </div>
                 <div className='tablet:flex sm:hidden'>

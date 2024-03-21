@@ -6,14 +6,14 @@ import { Autoplay } from 'swiper/modules';
 // Import Swiper styles
 import 'swiper/css/pagination';
 import EastSharpIcon from '@mui/icons-material/EastSharp';
-import accessTerminalImage from '../assets/Images/nft-market-place1.png'
-import FreeConsultaionImage from '../assets/Images/nft-market-place2.png'
-import coinsImage from '../assets/Images/CoinPng.png'
-import coinsImage1 from '../assets/Images/CoinPng1.png'
-import whyChooseUSImage from '../assets/Images/nft-market-place3.png'
-import ArrowWhychooseUs from '../assets/SVG/nft-market-placeArrow1.svg'
-import advancefeaturesMarketPlace from '../assets/Images/nft-market-place4.svg'
-import LaunchSecuredMarketPlace from '../assets/Images/nft-market-place5.png'
+import accessTerminalImage from 'assets/Images/nft-market-place1.png'
+import FreeConsultaionImage from 'assets/Images/nft-market-place2.png'
+import coinsImage from 'assets/Images/CoinPng.png'
+import coinsImage1 from 'assets/Images/CoinPng1.png'
+import whyChooseUSImage from 'assets/Images/nft-market-place3.png'
+import ArrowWhychooseUs from 'assets/SVG/nft-market-placeArrow1.svg'
+import advancefeaturesMarketPlace from 'assets/Images/nft-market-place4.svg'
+import LaunchSecuredMarketPlace from 'assets/Images/nft-market-place5.png'
 import EngagementModel from 'Pages/EngagementModel';
 
 import {
@@ -21,8 +21,8 @@ import {
     AccordionHeader,
     AccordionBody,
 } from "@material-tailwind/react";
-import ImageCarasoul from '../component/carousel/ImageCarasoul';
-import ContactForm from '../component/ContactForm';
+import ImageCarasoul from 'component/carousel/ImageCarasoul';
+import ContactForm from 'component/ContactForm';
 
 function Icon({ id, open }) {
     return (
@@ -64,9 +64,7 @@ const NftMarketPlace = () => {
                     </div>
                 </div>
             </div>
-            {isEngagementModelOpen && (
-                <EngagementModel onClose={() => setEngagementModelOpen()} />
-            )}
+            
             <div className='bg-blueGreyBg'>
                 <div className='container mx-auto py-[100px]  flex flex-col gap-4'>
                     <div>
@@ -101,7 +99,7 @@ const NftMarketPlace = () => {
                 <div className='container mx-auto '>
                     <div className='flex items-center w-full md:py-[90px] sm:py-6'>
                         <div className='md:w-1/2 flex flex-col space-y-5'>
-                            <h2 className='md:text-5xl sm:text-2xl leading-tight font-bold'>Are you looking for a white label NFT marketplace solution?</h2>
+                            <h2 className='md:text-5xl sm:text-2xl leading-tight font-bold'style={{lineHeight: '1.4'}}>Are you looking for a white label NFT marketplace solution?</h2>
                             <div>
                                 <button class='bg-gradiBg btn' onClick={() => setEngagementModelOpen(true)}>
                                     Get a Free Consultaion! <EastSharpIcon /></button>
@@ -117,8 +115,8 @@ const NftMarketPlace = () => {
 
             <div className='bg-transparent'>
                 <div className='container mx-auto md:py-[100px] sm:py-10'>
-                    <div>
-                        <h3 className='md:text-5xl sm:text-2xl font-bold leading-tight'>Use Cases where NFT <span className='block'>Marketplaces Excel </span></h3>
+                    <div className='flex flex-col gap-y-4'>
+                        <h3 className='md:text-5xl sm:text-2xl font-bold'>Use Cases where NFT <span className='block'>Marketplaces Excel </span></h3>
                         <p className='text-text md:text-xl leading-10'>Get to know various sectors where you can taste revenue with our NFT marketplace platforms</p>
                     </div>
                     <ul className='grid md:grid-cols-3 gap-y-10 pt-5'>
@@ -301,9 +299,11 @@ const NftMarketPlace = () => {
             <div className='bg-blackBg'>
                 <div className='flex items-center md:py-[90px] sm:py-10 container w-full'>
                     <div className='md:w-[55%] sm:flex md:block flex-col items-center justify-center'>
-                        <h1 className='text-white md:text-5xl sm:text-center md:text-start sm:text-2xl font-bold mb-4'>Launch Your Highly Secured NFT Marketplace With Experts TODAY!</h1>
+                        <h1 className='text-white md:text-5xl sm:text-center md:text-start sm:text-2xl font-bold mb-4' style={{ lineHeight: 1.4}}>Launch Your Highly Secured NFT Marketplace With Experts TODAY!</h1>
                         <div>
-                            <Link to='#!' className='btn bg-gradiBg '>Let's Connect <span><EastSharpIcon /></span></Link>
+                           <button class='bg-gradiBg btn' onClick={() => setEngagementModelOpen(true)}>
+                                Let's Connect &nbsp;<span><EastSharpIcon /></span>
+                            </button>
                         </div>
                     </div>
                     <div className='sm:hidden md:block w-[45%]'>
@@ -315,16 +315,16 @@ const NftMarketPlace = () => {
             </div>
 
             <div className="container flex flex-col items-center justify-between gap-4 py-[60px]">
-                <span className="text-3xl font-bold mb-4">Top Frequently Asked Questions</span>
+                <span className="md:text-4xl sm:text-2xl text-center font-bold mb-4">Top Frequently Asked Questions</span>
                 <Accordion className="bg-white shadow-custom rounded-lg border-[none] text-left px-5" open={open === 1} icon={<Icon id={1} open={open} />}>
-                    <AccordionHeader className=" text-2xl font-bold hover:text-primaryText" onClick={() => handleOpen(1)}>What is an NFT marketplace?</AccordionHeader>
+                    <AccordionHeader className="md:text-2xl sm:text-xl font-semibold hover:text-primaryText" onClick={() => handleOpen(1)}>What is an NFT marketplace?</AccordionHeader>
                     <AccordionBody className="text-text text-lg ">
                         NFT marketplace are the decentralized platform acting as a online web store running on a blockchain platform like etherum, used for storing & selling nft tokens
                     </AccordionBody>
                 </Accordion>
 
                 <Accordion className="bg-white shadow-custom rounded-lg border-[none] text-left px-5" open={open === 2} icon={<Icon id={2} open={open} />}>
-                    <AccordionHeader className=" text-2xl font-bold hover:text-primaryText" onClick={() => handleOpen(2)}>
+                    <AccordionHeader className=" md:text-2xl sm:text-xl font-semibold hover:text-primaryText" onClick={() => handleOpen(2)}>
                         What is the time and cost for White Label NFT Marketplace Development?
                     </AccordionHeader>
                     <AccordionBody className="text-text text-lg">
@@ -333,7 +333,7 @@ const NftMarketPlace = () => {
                 </Accordion>
 
                 <Accordion className="bg-white shadow-custom rounded-lg border-[none] text-left px-5" open={open === 3} icon={<Icon id={3} open={open} />}>
-                    <AccordionHeader className=" text-2xl font-bold hover:text-primaryText" onClick={() => handleOpen(3)}>
+                    <AccordionHeader className="md:text-2xl sm:text-xl font-semibold hover:text-primaryText" onClick={() => handleOpen(3)}>
                         What are the benefits of NFT Marketplace development?
                     </AccordionHeader>
                     <AccordionBody className="text-text text-lg">
@@ -341,13 +341,17 @@ const NftMarketPlace = () => {
                         The Smart Contract in the development of the NFT Marketplace analyses wallet transactions to ensure there are no fraudulent attempts. The NFT Marketplace with its Authentication and Verification mode traces back the seller’s identity through the platform.
                     </AccordionBody>
                 </Accordion>
-                <span className='md:text-5xl sm:text-2xl font-bold text-center mt-5'>
+                <span className='md:text-5xl sm:text-2xl font-semibold text-center mt-5'>
                     Explore Our Outstanding App Development Dubai Portfolio
                 </span>
             </div>
             <ImageCarasoul />
             {/* Form */}
             <ContactForm />
+
+            {isEngagementModelOpen && (
+                <EngagementModel onClose={() => setEngagementModelOpen()} />
+            )}
         </div>
     );
 }

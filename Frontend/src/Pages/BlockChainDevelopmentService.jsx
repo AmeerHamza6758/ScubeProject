@@ -25,7 +25,7 @@ import Transport from 'assets/png/blockchain development/transport.jpg'
 import Health from 'assets/png/blockchain development/health.jpg'
 import BlockchainCTA1 from 'assets/png/blockchain development/blkchn_cta2.png'
 import EastSharpIcon from '@mui/icons-material/EastSharp';
-import EngagementModel from 'Pages/EngagementModel';
+// import EngagementModel from 'Pages/EngagementModel';
 import Blockchain2 from 'assets/png/blockchain development/blkchn_cta3.png'
 import ChooseUsCards from 'component/ChooseUsCards';
 import ContactForm from 'component/ContactForm';

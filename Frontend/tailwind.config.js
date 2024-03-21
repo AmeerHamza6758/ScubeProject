@@ -1,6 +1,4 @@
 const withMT = require("@material-tailwind/react/utils/withMT");
-// import bg00 from './src/assets/Images/TeamPlayer.jpg'
-// import Food from 'assets/png/blockchain development/food.jpg'
 
 /** @type {import('tailwindcss').Config} */
 module.exports = {
@@ -85,6 +83,7 @@ module.exports = {
         'darkBlue': '#19394c',
         'navyBlue': "#0a2534",
         'aPrimary': '#0d6efd',
+        'grayishBlueText' : '#78828E',
         bgGradient: 'linear-gradient(270deg, var(secondary) 0%, var(primary) 100%) 0% 0%',
         // blockchain cards
         'cardPrimary':'#022d47'
@@ -102,6 +101,7 @@ module.exports = {
         'blackBg': "#101010",
         'darkBg': '#002033',
         'orangeBg': "#fd7e14",
+        'darkBlueShadeBg' :'#01142b'
       },
       backgroundImage: {
         'dashboard': "url('../src/assets/Images/background-image.jpg')",
@@ -128,6 +128,7 @@ module.exports = {
         'AVRFooterCustomerEngagement': 'url(../src/assets/Images/Ar-vr-Footer22.webp)',
         'AVRswiperImage1': 'url(../src/assets/Images/Ar-vr-Footer10.webp)',
         'DedicatedTeamNavbarBg': 'url(../src/assets/Images/TeamPlayer.jpg)',
+        'ThinkingMobileAppCardBg' : 'url(../src/assets/png/cta1.png)',
 
         'purpleGradient': 'linear-gradient(122deg, #bb3bdb 0%, #4217f2 100%)',
         "gradiBg": "linear-gradient(to left, #33B4FF 0%, #00649E 100%)",

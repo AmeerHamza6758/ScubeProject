@@ -47,7 +47,7 @@ export default function Navbar() {
     const [isDropdownOpen, setIsDropdownOpen] = useState(false);
     return (
         <>
-            <header className='relative w-full'>
+            <header className='relative w-full'style={{outline: '4px solid red'}}>
                 <div className='sticky top-0 z-50'>
                     <div className=' bg-[var(--navbg-contact-color)] pr-16 flex items-center justify-end'>
                         <ul className='flex items-center space-x-2 text-white p-1 '>
