@@ -22,7 +22,7 @@ import RotateCards from './RotateCards';
 import ChooseUsCards from './ChooseUsCards';
 import EngagementModel from 'Pages/EngagementModel';
 import EastSharpIcon from '@mui/icons-material/EastSharp';
-// import ContactFormDashboard from './ContactForm';
+import ContactFormDashboard from './ContactFormDashboard';
 
 export default function Dashboard() {
   const [isEngagementModelOpen, setEngagementModelOpen] = useState(false);
@@ -49,7 +49,7 @@ export default function Dashboard() {
             </p>
           </div>
           <div className='md:w-1.5/5 md:ml-6'>
-           {/* <ContactFormDashboard/>/ */}
+           <ContactFormDashboard/>
           </div>
         </div>
       </section>
@@ -183,8 +183,8 @@ export default function Dashboard() {
       <ImageCarasoul />
       {/* Accordions */}
       <FrequentlyQuestions />
-      {/* {/ContactForm/}
-      <ContactForm /> */}
+      {/* contact form */}
+      <ContactForm />
 
       {
         isEngagementModelOpen &&

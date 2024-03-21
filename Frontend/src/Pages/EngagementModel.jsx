@@ -4,7 +4,7 @@ import spinner from 'assets/Images/spinner.svg'
 import CloseIcon from '@mui/icons-material/Close';
 import { useContactFormContext } from '../service/ContactFormContext';
 
-export default function EngagementModel({onClose}) {
+export default function EngagementModel({ onClose }) {
 
   const {
     name,
@@ -18,9 +18,10 @@ export default function EngagementModel({onClose}) {
     description,
     setDescription,
     loading,
+    error,
     handleSubmit,
   } = useContactFormContext();
-  
+
   return (
     <div className="fixed top-0 left-0 w-full h-full flex items-center justify-center z-50 bg-dark bg-opacity-75">
       <div className="md:w-[65%] tablet:w-[55%] h-[90%] bg-formBg rounded-3xl flex justify-center m-auto">
@@ -33,50 +34,52 @@ export default function EngagementModel({onClose}) {
             <p className="text-xl">Take a Step Forward to Bring Your Ideas to Life</p>
           </div>
           <div className="tablet:w-1/2 h-full">
-            <form onSubmit={handleSubmit} className="flex flex-col gap-3 px-[20px] py-[45px]">
+            <form onSubmit={handleSubmit} className="flex flex-col gap-[11px] px-[20px] py-[45px]">
               <input
                 type="text"
                 name="name"
                 value={name}
                 placeholder="Full Name"
-                onChange={(e) => setName(e.target.value)} 
-                required
+                onChange={(e) => setName(e.target.value)}
                 className="border-[1px] border-solid border-text md:h-12 sm:h-8 px-2 w-full text-base shadow-none rounded-lg border-[1px] focus:border-primary focus:outline-none"
               />
+              {error.name && <h1 className='text-danger text-xs'>{error.name}</h1>}
               <input
                 type="email"
                 name="email"
                 value={email}
-                onChange={(e)=> setEmail(e.target.value)}
+                onChange={(e) => setEmail(e.target.value)}
                 placeholder="Email"
-                required
                 className="border-[1px] border-solid border-text md:h-12 sm:h-8 px-2 w-full text-base shadow-none rounded-lg border-[1px] focus:border-primary focus:outline-none"
               />
+              {error.email && <h1 className='text-danger text-xs'>{error.email}</h1>}
               <input type='tel'
                 name='phone'
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)} pattern='^\+?[0-9\-]*'
-                required placeholder='Phone Number' autoComplete='off'
+                placeholder='Phone Number' autoComplete='off'
                 title='Please enter a valid phone number (only digits allowed)'
                 className="border-[1px] border-solid border-text md:h-12 sm:h-8 px-2 w-full text-base shadow-none rounded-lg border-[1px] focus:border-primary focus:outline-none"
               />
+              {error.phone && <h1 className='text-danger text-xs'>{error.phone}</h1>}
               <input
                 type="text"
                 name="subject"
                 value={subject}
                 placeholder="Subject"
                 onChange={(e) => setSubject(e.target.value)}
-                required
                 className="border-[1px] border-solid border-text md:h-12 sm:h-8 px-2 w-full text-base shadow-none rounded-lg border-[1px] focus:border-primary focus:outline-none"
               />
+              {error.subject && <h1 className='text-danger text-xs '>{error.subject}</h1>}
+
               <textarea
                 rows={5}
                 placeholder="About Project text"
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
-                required
                 className="border-[1px] border-solid border-text px-2 w-full text-base shadow-none rounded-lg border-[1px] focus:border-primary focus:outline-none"
               />
+              {error.description && <h1 className='text-danger text-xs'>{error.description}</h1>}
               <div>
                 <button className="bg-gradiBg hover:bg-primary rounded-lg px-3 py-2 text-white font-semibold text-xl">
                   {loading ?
