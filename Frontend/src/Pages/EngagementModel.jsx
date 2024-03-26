@@ -24,14 +24,14 @@ export default function EngagementModel({ onClose }) {
 
   return (
     <div className="fixed top-0 left-0 w-full h-full flex items-center justify-center z-50 bg-dark bg-opacity-75">
-      <div className="md:w-[65%] tablet:w-[55%] h-[90%] bg-formBg rounded-3xl flex justify-center m-auto">
-        <button className='absolute right-[210px]  top-3 w-10 h-10 rounded-full bg-formBg hover:bg-danger hover:text-white flex items-center justify-center'
+      <div className="md:w-[65%] tablet:w-[55%] h-[90%] bg-formBg rounded-3xl mx-3 flex justify-center m-auto">
+        <button className='absolute lg:right-[215px] sm:right-2 tablet:right-[160px]  top-3 w-10 h-10 rounded-full bg-formBg hover:bg-danger hover:text-white flex items-center justify-center'
           onClick={onClose}>
           <CloseIcon /></button>
         <div className="flex sm:flex-col tablet:flex-row justify-center">
           <div className="bg-engagementModalBgImage bg-cover bg-no-repeat rounded-l-3xl text-white tablet:w-1/2  flex flex-col gap-4 px-7 py-5">
-            <p className="text-3xl font-bold ">Let’s Build Your Dream App Together!</p>
-            <p className="text-xl">Take a Step Forward to Bring Your Ideas to Life</p>
+            <p className="sm:text-2xl tablet:text-3xl md:text-4xl font-bold ">Let’s Build Your Dream App Together!</p>
+            <p className="tablet:text-xl">Take a Step Forward to Bring Your Ideas to Life</p>
           </div>
           <div className="tablet:w-1/2 h-full">
             <form onSubmit={handleSubmit} className="flex flex-col gap-[11px] px-[20px] py-[45px]">

@@ -96,7 +96,7 @@ export default function Navbar() {
                                 </figure>
                             </Link>
                             <div className='flex flex-row justify-center items-center md:hidden sm:block sm:py-3'>
-                                <a href="##" className='bg-gradiBg  rounded-lg text-white px-2 py-2 mr-3'>For Entrepreneurs</a>
+                                <button className='bg-gradiBg  rounded-lg text-white px-2 py-2 mr-3'onClick={()=> setEngagementModelOpen(true)}>For Entrepreneurs</button>
                                 <span className='md:text-5xl bg-primaryBg p-[5px] rounded-lg text-white h-12 w-10 md:flex md:items-center md:justify-center md:rounded' onClick={toggleMenu}>
                                     <MenuIcon />
                                 </span>
@@ -144,7 +144,7 @@ export default function Navbar() {
                                                     <figure>
                                                         <img className='h-7 w-7' src={Enterprisedevelopment} alt="Enterprisedevelopment" />
                                                     </figure>
-                                                    <Link to="##" className="py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</Link>
+                                                    <Link to="enterprise-softwareDevelopment" className="py-2 hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</Link>
                                                 </li>
                                                 <li className='flex items-center gap-x-2'>
                                                     <figure>

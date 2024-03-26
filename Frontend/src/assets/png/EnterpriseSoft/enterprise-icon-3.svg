@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="55" height="55" viewBox="0 0 55 55">
+    <defs>
+        <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+            <stop offset="0" stop-color="#05a5fe"></stop>
+            <stop offset="1" stop-color="#121c51"></stop>
+        </linearGradient>
+        <filter id="Rectangle_176995" x="0" y="0" width="55" height="55" filterUnits="userSpaceOnUse">
+            <feOffset dy="3" input="SourceAlpha"></feOffset>
+            <feGaussianBlur stdDeviation="3" result="blur"></feGaussianBlur>
+            <feFlood flood-opacity="0.161" result="color"></feFlood>
+            <feComposite operator="out" in="SourceGraphic" in2="blur"></feComposite>
+            <feComposite operator="in" in="color"></feComposite>
+            <feComposite operator="in" in2="SourceGraphic"></feComposite>
+        </filter>
+    </defs>
+    <g id="IT_Security_Services" data-name="IT Security Services" transform="translate(-135 -2469)">
+        <g data-type="innerShadowGroup">
+            <rect id="Rectangle_176995-2" data-name="Rectangle 176995" width="55" height="55" rx="15" transform="translate(135 2469)" fill="url(#linear-gradient)"></rect>
+            <g transform="matrix(1, 0, 0, 1, 135, 2469)" filter="url(#Rectangle_176995)">
+                <rect id="Rectangle_176995-3" data-name="Rectangle 176995" width="55" height="55" rx="15" fill="#fff"></rect>
+            </g>
+            <g id="Rectangle_176995-4" data-name="Rectangle 176995" transform="translate(135 2469)" fill="none" stroke="rgba(4,143,222,0.2)" stroke-width="2">
+                <rect width="55" height="55" rx="15" stroke="none"></rect>
+                <rect x="1" y="1" width="53" height="53" rx="14" fill="none"></rect>
+            </g>
+        </g>
+        <g id="Group_1155886" data-name="Group 1155886" transform="translate(144.33 2479.016)">
+            <g id="Artboard_40" data-name="Artboard 40" transform="translate(3 3.426)">
+                <path id="Path_1562345" data-name="Path 1562345" d="M30.173,32.5H17.619a1.046,1.046,0,0,0-1.046,1.046H31.219A1.046,1.046,0,0,0,30.173,32.5Zm-9.939-5.754V30.4a2.071,2.071,0,0,1-.291,1.046h7.9a2.071,2.071,0,0,1-.291-1.046V26.742H26.511v1.046a2.615,2.615,0,0,1-5.231,0V26.742Zm1.895-4.025a4.5,4.5,0,0,0,3.534,0c6.952-3.161,7.166-13.049,7.118-15.341A14.175,14.175,0,0,1,23.9,3.426a14.175,14.175,0,0,1-8.885,3.951C14.964,9.669,15.177,19.557,22.129,22.718ZM16.513,8.277a15.349,15.349,0,0,0,7.058-3.191.523.523,0,0,1,.65,0,15.351,15.351,0,0,0,7.058,3.191.523.523,0,0,1,.443.537c-.149,3.8-1.189,10.54-6.491,12.95a3.435,3.435,0,0,1-2.668,0c-5.3-2.409-6.344-9.146-6.492-12.949a.523.523,0,0,1,.443-.538Z" transform="translate(-8.726 -3.426)" fill="#fff"></path>
+                <path id="Path_1562346" data-name="Path 1562346" d="M8.258,8.533a.523.523,0,0,1,.523-.487A11.527,11.527,0,0,0,13.492,7H3.523A.523.523,0,0,0,3,7.523V24.785H14.864C7.538,20.386,8.224,9.037,8.258,8.533Z" transform="translate(-3 -5.13)" fill="#fff"></path>
+                <path id="Path_1562347" data-name="Path 1562347" d="M24.939,23.3a2.41,2.41,0,0,0,1.8,0c4.722-2.145,5.677-8.494,5.859-11.581A16.4,16.4,0,0,1,25.839,8.65a16.4,16.4,0,0,1-6.757,3.073C19.261,14.81,20.216,21.158,24.939,23.3Zm2.993-1.917H23.747a.523.523,0,0,1,0-1.046h4.185a.523.523,0,1,1,0,1.046Zm-4.185-2.092a.523.523,0,0,1,.523-.523h3.139a.523.523,0,0,1,0,1.046H24.27A.523.523,0,0,1,23.747,19.295ZM22.178,15.11V13.018a.523.523,0,0,1,.523-.523H24.27V10.925a.523.523,0,0,1,.523-.523h2.092a.523.523,0,0,1,.523.523v1.569h1.569a.523.523,0,0,1,.523.523V15.11a.523.523,0,0,1-.523.523H27.409V17.2a.523.523,0,0,1-.523.523H24.793a.523.523,0,0,1-.523-.523V15.633H22.7A.523.523,0,0,1,22.178,15.11Z" transform="translate(-10.67 -5.917)" fill="#fff"></path>
+                <path id="Path_1562348" data-name="Path 1562348" d="M17.647,14.323v1.569h1.046V14.323a.523.523,0,0,1,.523-.523h1.569V12.754H19.216a.523.523,0,0,1-.523-.523V10.662H17.647v1.569a.523.523,0,0,1-.523.523H15.554V13.8h1.569A.523.523,0,0,1,17.647,14.323ZM3,26.878a.523.523,0,0,0,.523.523H32.816a.523.523,0,0,0,.523-.523V25.831H3ZM32.816,7H22.848a11.527,11.527,0,0,0,4.711,1.046.523.523,0,0,1,.523.487c.035.5.72,11.853-6.606,16.252H33.339V7.523A.523.523,0,0,0,32.816,7ZM27.585,20.6h2.092a.523.523,0,1,1,0,1.046H27.585a.523.523,0,1,1,0-1.046Zm4.708,3.139H26.016a.523.523,0,0,1,0-1.046h6.277a.523.523,0,0,1,0,1.046Zm0-2.092H31.247a.523.523,0,1,1,0-1.046h1.046a.523.523,0,0,1,0,1.046Z" transform="translate(-3 -5.13)" fill="#fff"></path>
+            </g>
+        </g>
+    </g>
+</svg>

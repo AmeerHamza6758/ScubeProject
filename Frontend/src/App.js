@@ -21,8 +21,8 @@ import MobileAppDevelopment from './Pages/MobileAppDevelopment';
 import PageNotFound from './Pages/PageNotFound';
 import DedicatedTeam from './Pages/DedicatedTeam'
 import BlockChainDevelopmentService from 'Pages/BlockChainDevelopmentService';
-import Entrepreneurs from 'Pages/entrepreneurs';
 import ContactUs from 'component/ContactUs';
+import EnterpriseSoftwareDevelopment from 'Pages/EnterpriseSoftwareDevelopment';
 function App() {
   return (
     <>
@@ -47,14 +47,12 @@ function App() {
           <Route path='termsandconditions' element={<TermsAndConditions />} />
           <Route path='privacypolicy' element={<PrivacyPolicy />} />
           <Route path='termsofservices' element={<TermsOfServices />} />
-          <Route path='entrepreneurs' element={<Entrepreneurs/>}/>
           <Route path='contactUs' element={<ContactUs/>}/>
           {/* Services Dropdown */}
           <Route path='blockchainDevelopment-service' element={<BlockChainDevelopmentService />} />
           <Route path='dedicatedTeam' element={<DedicatedTeam/>} />
           <Route path='mobile-appDevelopment' element={<MobileAppDevelopment />} />
-
-
+          <Route path='enterprise-softwareDevelopment' element={<EnterpriseSoftwareDevelopment/>}/>
           <Route path='*' element={<PageNotFound/>}/>
         </Route>
       </Routes>

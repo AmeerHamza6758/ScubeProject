@@ -646,3 +646,14 @@ export default function BlockChainDevelopmentService() {
         </>
     )
 }
+
+
+
+
+
+
+
+
+<button className='absolute lg:right-[210px] sm:right-0 tablet:  top-3 w-10 h-10 rounded-full bg-formBg hover:bg-danger hover:text-white flex items-center justify-center'
+onClick={onClose}>
+<CloseIcon /></button>

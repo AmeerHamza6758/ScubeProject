@@ -11,7 +11,7 @@ import Block9 from 'assets/png/blockchain development/blksrvc-9.jpg'
 export default function BlockchainServiceCards() {
     return (
         <>
-            <div className="container grid grid-cols-3 gap-3 pb-20 text-white">
+            <div className="container mx-auto grid md:grid-cols-3 tablet:grid-cols-2 gap-3 pb-20 text-white">
                 {/* column 1 */}
                     <div data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="500" className="text-white bg-cardPrimary p-[12px] max-w-sm rounded-lg">
                         <figure>
