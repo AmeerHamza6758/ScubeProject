@@ -183,7 +183,7 @@ export default function Dashboard() {
       <ImageCarasoul />
       {/* Accordions */}
       <FrequentlyQuestions />
-      {/*ContactForm*/}
+      {/* contact form */}
       <ContactForm />
 
       {
@@ -193,4 +193,3 @@ export default function Dashboard() {
     </>
   );
 }
-
