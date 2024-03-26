@@ -2,9 +2,9 @@ import React, { useEffect, useState } from 'react'
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import Blockchain from '../assets/png/blockchain development/blkchn_cta1.jpg'
-import BlockchainServiceCards from 'component/BlockchainServiceCards';
-import blockChainDevServices from 'assets/nav/blockChainServices.webp'
-import blockcainSecurityGif from 'assets/video/web-design1.gif'
+import BlockchainServiceCards from 'component/blockchainServiceCards';
+import BlockChainDevServices from 'assets/nav/blockChainServices.webp'
+import BlockcainSecurityGif from 'assets/video/web-design1.gif'
 import 'swiper/css';
 import { Swiper, SwiperSlide } from 'swiper/react';
 // import required modules
@@ -89,7 +89,7 @@ export default function BlockChainDevelopmentService() {
                     </div>
                     <div data-aos="zoom-in" className='w-[40%]'>
                         <figure>
-                            <img src={blockcainSecurityGif} alt="blockcainSecurityGif" />
+                            <img src={BlockcainSecurityGif} alt="blockcainSecurityGif" />
                         </figure>
                     </div>
                 </div>
@@ -137,7 +137,7 @@ export default function BlockChainDevelopmentService() {
                             <div data-aos="zoom-in-right" class="flex flex-col gap-y-10 py-5 items-start justify-center">
                                 <h2 class="md:text-5xl font-black">Blockchain <span class="block">Networks We</span> Support</h2>
                                 <figure>
-                                    <img src={blockChainDevServices} alt="Blockchain Development Support" />
+                                    <img src={BlockChainDevServices} alt="Blockchain Development Support" />
                                 </figure>
                             </div>
                         </div>
