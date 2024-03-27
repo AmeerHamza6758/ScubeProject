@@ -430,7 +430,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                         </div>
                     </div>
                     {/* Starts from Here */}
-                    <div className='relative bg-darkBlueShadeBg -z-10 mt-[-100px] pb-[140px] w-full pt-32 text-white'>
+                    <div className='relative bg-darkBlueShadeBg mt-[-100px] pb-[140px] w-full pt-32 text-white'>
                         <div className='container mx-auto'>
                             <div className='flex md:flex-row sm:flex-col justify-between items-center'>
                                 <div className='w-1/2 flex items-center oject-contain'>
@@ -443,9 +443,9 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                                     <p className='font-normal md:text-xl leading-7'>
                                         Leverage our pre-launch and post-launch marketing services to generate excitement around your solution. Increase the anticipation of your users and give them more than what they want. Businesses with a pre-launch marketing strategy have 25% more chances of launching a well-rounded product.
                                     </p>
-                                    <div className='flex flex-row justify-between md:py-5'>
-                                        <button className='btn bg-gradiBg' onClick={() => setEngagementModelOpen(true)}>Grow your business &nbsp;<span><EastOutlinedIcon /></span>
-                                        </button>
+                                    <div >
+                                        <p className='btn bg-gradiBg' onClick={() => setEngagementModelOpen(true)}>Grow your business &nbsp;<span><EastOutlinedIcon /></span>
+                                        </p>
                                     </div>
                                 </div>
                             </div>

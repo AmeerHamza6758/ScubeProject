@@ -77,17 +77,17 @@ export default function Portfolio() {
     ];
     return (
         <>
-            <section className='py-24 pb-24 z-[1]'>
+            <section className='tablet:py-24 sm:py-12 container mx-auto '>
                 <div className='text-center'>
                     <div className='flex flex-row justify-center font-black md:text-5xl tablet:text-4xl sm:text-2xl leading-5'>
-                        <h1 className='text-primaryText'>Transform</h1>
-                        <h1 className='pl-3 mb-2.5sm:'>The World With Your Idea.</h1>
+                        <h1 className='pl-3 mb-2.5'> <span className='text-primaryText'>Transform </span>
+                        The World With Your Idea.</h1>
                     </div>
                     <div>
                         <p className='tablet:text-xl sm:text-base leading-6'>From dream to reality, here are some apps we are proud to be part of.</p>
                     </div>
                 </div>
-                <div className='container mx-auto flex tablet:flex-row flex-col justify-between mt-20 w-full'>
+                <div className='flex tablet:flex-row flex-col justify-between mt-20 w-full'>
                     <div className='flex flex-column gap-4 tablet:w-[20%] relative'>
                         {/* <div>
                             <input type="text" className='border-2 w-[160px] absolute' />
@@ -97,9 +97,9 @@ export default function Portfolio() {
                         </div> */}
                         <div className='w-full pt-16 sticky top-16 bottom-0'>
                         <div className='tablet:bg-[#E8F5FF] rounded-4  tablet:h-[400px] overflow-y-scroll custom-scrollbar'>
-                            <ul className='tablet:p-4 flex tablet:flex-col sm:flex-row items-stretch justify-stretch gap-4 '>
+                            <ul >
                                 {categories.map((category) => (
-                                    <li key={category}>
+                                    <li key={category} className='tablet:p-4 flex tablet:flex-col sm:flex-row gap-4'>
                                         <p className='cursor-pointer text-text font-bold sm:bg-[#E8F5FF] sm:p-3 tablet:p-0 sm:rounded-xl' onClick={() => handleCategoryClick(category)}>
                                             {category}
                                         </p>
@@ -110,11 +110,11 @@ export default function Portfolio() {
                         </div>
                     </div>
                     {/* Display filtered cards based on the selected category */}
-                    <div className='ms-12 pt-2 tablet:w-[80%]'>
+                    <div className='tablet:ms-12 pt-2 tablet:w-[80%]'>
                         <h3 className='pb-6 font-bold text-4xl text-danger'>{selectedCategory}</h3>
                         {getFilteredCards().map((card) => (
                             <div key={card.id} className='mb-12 rounded-4 bg-cover p-[20px]  tablet:h-auto' style={{ backgroundImage: `url(${card.image})` }}>
-                                <div className='flex tablet:flex-row sm:flex-col sm:items-center tablet:items-start gap-x-5 w-full'>
+                                <div className='flex tablet:flex-row sm:flex-col sm:items-center justify-center tablet:items-start tablet:gap-x-5 sm:gap-3 w-full'>
                                     <div className='flex flex-column items-stretch justify-stretch gap-y-3 tablet:w-3/4 ps-8'>
                                         <div className='flex flex-row items-center gap-x-3'>
                                             <figure className='max-w-full max-h-full'>
@@ -122,7 +122,7 @@ export default function Portfolio() {
                                             </figure>
                                             <h1 className='tablet:text-3xl sm:text-2xl font-bold' style={{ color: `${card.titleColor}`}}>{card.title}</h1>
                                         </div>
-                                        <p className='tablet:w-[400px]'>{card.description}</p>
+                                        <p className='tablet:w-[400px] sm:text-xs tablet:text-lg text-text'>{card.description}</p>
                                         <div className='flex flex-row justify-between w-[80%]'>
                                             {card.platform === "Web" && (
                                                 <div className='flex flex-row justify-between tablet:w-80'>
@@ -194,7 +194,7 @@ export default function Portfolio() {
                                         )}
 
                                     </div>
-                                    <div className='flex items-end flex-end tablet:w-[50%]'>
+                                    <div className='flex items-center justify-center tablet:w-[50%]'>
                                         <img src={card.mobileImg} alt="card" className='tablet:w-[180px] tablet:h-[350px] sm:w-[120px] sm:h-[200px]' />
                                     </div>
                                 </div>

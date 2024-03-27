@@ -1,20 +1,25 @@
 import React, { useState } from 'react';
 import SwipeRightAltIcon from '@mui/icons-material/SwipeRightAlt';
-import multiDomainEnterpriceImage from '../assets/nav/dedicatedTeam01.png'
-import ContinuousSupportImage from '../assets/nav/dedicatedTeam02.png'
-import PowerfulInfrastructureImage from '../assets/nav/dedicatedTeam03.png'
-import ActionableInsightsImage from '../assets/nav/dedicatedTeam04.png'
-import TimeZoneIndependenceImage from '../assets/nav/dedicatedTeam05.png'
-import WorldClassProjectImage from '../assets/nav/dedicatedTeam06.png'
-import DeliveryManagementImage from '../assets/nav/dedicatedTeam07.png'
-import requiredFulfilmentImage from '../assets/nav/dedicatedTeam1re.png'
-import WeConnectImage from '../assets/nav/weConnect1.png'
-import WeConnectDollarImage from '../assets/nav/weConnect2.png'
-import WeConnectTickImage from '../assets/nav/weConnectt1.png'
-import ameerImage from '../assets/nav/Ameer.jpg'
+import multiDomainEnterpriceImage from 'assets/nav/dedicatedTeam01.png'
+import ContinuousSupportImage from 'assets/nav/dedicatedTeam02.png'
+import PowerfulInfrastructureImage from 'assets/nav/dedicatedTeam03.png'
+import ActionableInsightsImage from 'assets/nav/dedicatedTeam04.png'
+import TimeZoneIndependenceImage from 'assets/nav/dedicatedTeam05.png'
+import WorldClassProjectImage from 'assets/nav/dedicatedTeam06.png'
+import DeliveryManagementImage from 'assets/nav/dedicatedTeam07.png'
+import requiredFulfilmentImage from 'assets/nav/dedicatedTeam1re.png'
+import WeConnectImage from 'assets/nav/weConnect1.png'
+import WeConnectDollarImage from 'assets/nav/weConnect2.png'
+import WeConnectTickImage from 'assets/nav/weConnectt1.png'
+// Team Images
+import ameerImage from 'assets/Team/ameerHamza.jpg'
 import bhagChand from 'assets/Team/bhagChand.jpg'
 import sohail from 'assets/Team/sohail.jpg'
-import ceo from '../assets/nav/ceo.jpg'
+import ceo from 'assets/nav/ceo.jpg'
+import usamaImage from 'assets/Team/usama tariq.jpg'
+import hamzaTariqImage from 'assets/Team/hamza tariq.jpg'
+import huzaifaImage from 'assets/Team/huzaifa.jpg'
+
 import TechnologyStack from '../component/carousel/TechnologyStack'
 import ImageCarasoul from '../component/carousel/ImageCarasoul';
 import ChooseUsCards from '../component/ChooseUsCards';
@@ -299,7 +304,7 @@ const DedicatedTeam = () => {
 								<h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
 									<a href="##">Ameer Hamza</a>
 								</h3>
-								<p>Full Stack Web developer</p>
+								<p>Web Developer(React + Nest Js)</p>
 								<ul className="flex justify-center mt-4 space-x-4">
 									<li>
 										<a href="##" className="text-[#39569c] hover:text-gray-900 dark:hover:text-white">
@@ -324,7 +329,7 @@ const DedicatedTeam = () => {
 								</ul>
 							</div>
 							<div className="text-center text-gray-500 dark:text-gray-400">
-								<img className="mx-auto mb-4 w-40 h-40 rounded-full" src={ameerImage} alt="Helene Avatar" />
+								<img className="mx-auto mb-4 w-40 h-40 rounded-full" src={huzaifaImage} alt="Helene Avatar" />
 								<h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
 									<a href="##">Muhammad Huzaifa</a>
 								</h3>
@@ -353,11 +358,11 @@ const DedicatedTeam = () => {
 								</ul>
 							</div>
 							<div className="text-center text-gray-500 dark:text-gray-400">
-								<img className="mx-auto mb-4 w-40 h-40 rounded-full" src={ameerImage} alt="Jese Avatar" />
+								<img className="mx-auto mb-4 w-40 h-40 rounded-full" src={usamaImage} alt="usama TariqImage" />
 								<h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
-									<a href="##">Jese Leos</a>
+									<a href="##">Usama Tariq</a>
 								</h3>
-								<p>Usama Tariq</p>
+								<p>Backend Developer(Django)</p>
 								<ul className="flex justify-center mt-4 space-x-4">
 									<li>
 										<a href="##" className="text-[#39569c] hover:text-gray-900 dark:hover:text-white">
@@ -411,7 +416,7 @@ const DedicatedTeam = () => {
 								</ul>
 							</div>
 							<div className="text-center text-gray-500 dark:text-gray-400">
-								<img className="mx-auto mb-4 w-40 h-40 rounded-full" src={ameerImage} alt="Sofia Avatar" />
+								<img className="mx-auto mb-4 w-40 h-40 rounded-full" src={hamzaTariqImage} alt="Sofia Avatar" />
 								<h3 className="mb-1 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
 									<a href="##">Hamza Tariq</a>
 								</h3>
