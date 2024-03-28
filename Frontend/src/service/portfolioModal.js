@@ -369,7 +369,7 @@ const PortfolioModal = [
     type:"music",
     titleImg: FloamLogo,
     title: 'Floam',
-    description: `n the symphony of online music exploration, floam.co emerges as a vibrant note, resonating with creativity and community. Like a conductor guiding an orchestra, Floam orchestrates a harmonious blend of sounds and styles, offering a platform for music enthusiasts to immerse themselves in a rich tapestry of tunes. From indie melodies to electronic beats, Floam's virtual stage is a playground where artists and listeners converge, sharing their passions and discoveries. With each click and scroll, users embark on a sonic journey, navigating through curated playlists and discovering hidden gems. `,
+    description: `In the symphony of online music exploration, floam.co emerges as a vibrant note, resonating with creativity and community. Like a conductor guiding an orchestra, Floam orchestrates a harmonious blend of sounds and styles, offering a platform for music enthusiasts to immerse themselves in a rich tapestry of tunes. From indie melodies to electronic beats, Floam's virtual stage is a playground where artists and listeners converge, sharing their passions and discoveries. With each click and scroll, users embark on a sonic journey, navigating through curated playlists and discovering hidden gems. `,
     image: Bg19,
     downloads: "",
     platform: "Web",

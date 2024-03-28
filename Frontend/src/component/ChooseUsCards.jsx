@@ -7,9 +7,9 @@ const ChooseUsCards = () => {
   return (
     <div>
       <h1 data-aos="fade-up" className='sm:text-[20px] md:text-[48px] text-center p-4 font-bold text-black'>Why Choose SCube?</h1>
-            <ul className='container w-[100%] mx-auto grid lg:grid-cols-4 tablet:grid-cols-2 md:grid-cols-3 sm:grid-cols-1  gap-3'>
+            <ul className='container w-[100%] mx-auto grid lg:grid-cols-4 tablet:grid-cols-2 md:grid-cols-3 sm:grid-cols-1 gap-3 custom-transition'>
                 {ApptunixCards.map((item, index) => (
-                    <li key={index} data-aos="fade-up" data-aos-delay="400" className='rounded-xl md:p-4 sm:p-2 sm:pb-1 tablet:pb-5 transition-colors duration-150 ease-in-out  hover:bg-hovgra shadow-md border-opacity-25 '>
+                    <li key={index} data-aos="fade-up" data-aos-delay="400" className='rounded-xl md:p-4 sm:p-2 sm:pb-1 tablet:pb-5   hover:bg-hovgra shadow-md border-opacity-25 '>
                         <figure className='flex sm:flex-row tablet:flex-col md:justify-center tablet:items-start sm:items-center sm:p-3 sm:gap-4'>
                             <img className='tablet:pb-[25px]' src={item.cardImage} alt='Technology Stack' />
                             <figcaption>

@@ -78,14 +78,14 @@ const IndustriesWeCatter = () => {
                             <div className='pb-[100px] pt-5 w-full flex justify-between before:absolute before:left-[65px] before:bottom-[0px]  before:bg-gray-500 before:bg-opacity-50 before:h-[100%] before:w-[2px] before:content-[""] z-10'>
                                 <div data-aos="fade-up" data-aos-duration="1500" className='w-[32%]'>
                                     <ul className='flex flex-col gap-4'>
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center justify-between rounded-xl ${activeItem === 1 ? 'bg-white text-[#EE386B]' : 'text-text'}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center justify-between rounded-xl custom-transition ${activeItem === 1 ? 'bg-white text-[#EE386B]' : 'text-text'}`}
                                             onMouseEnter={() => handleMouseHover(1)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>
                                                 On-demand App solution
                                             </p>
                                         </li>
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 2 ? 'bg-white text-[#00ce00]' : 'text-text '}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 2 ? 'bg-white text-[#00ce00]' : 'text-text '}`}
                                             onMouseEnter={() => handleMouseHover(2)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>
@@ -93,35 +93,35 @@ const IndustriesWeCatter = () => {
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 3 ? 'bg-white text-[#7441ff]' : 'text-text '}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 3 ? 'bg-white text-[#7441ff]' : 'text-text '}`}
                                             onMouseEnter={() => handleMouseHover(3)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>Social Networking
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 4 ? 'bg-white text-[#318cff]' : 'text-text '}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 4 ? 'bg-white text-[#318cff]' : 'text-text '}`}
                                             onMouseEnter={() => handleMouseHover(4)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>Education
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 5 ? 'bg-white text-[#ccbe00]' : 'text-text '}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 5 ? 'bg-white text-[#ccbe00]' : 'text-text '}`}
                                             onMouseEnter={() => handleMouseHover(5)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>Video Streaming
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 6 ? 'bg-white text-[#ff4a4a]' : 'text-text '}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 6 ? 'bg-white text-[#ff4a4a]' : 'text-text '}`}
                                             onMouseEnter={() => handleMouseHover(6)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'> Fitness
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 7 ? 'bg-white text-[#bd46ff]' : 'text-text '}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 7 ? 'bg-white text-[#bd46ff]' : 'text-text '}`}
                                             onMouseEnter={() => handleMouseHover(7)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>Travel
@@ -129,49 +129,49 @@ const IndustriesWeCatter = () => {
                                         </li>
 
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 8 ? 'bg-white text-[#06b5db]' : 'text-text'}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 8 ? 'bg-white text-[#06b5db]' : 'text-text'}`}
                                             onMouseEnter={() => handleMouseHover(8)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>Sports Betting
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 9 ? 'bg-white text-[#d67300]' : 'text-text'}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 9 ? 'bg-white text-[#d67300]' : 'text-text'}`}
                                             onMouseEnter={() => handleMouseHover(9)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>Dating
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 10 ? 'bg-white text-[#00ce00]' : 'text-text'}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 10 ? 'bg-white text-[#00ce00]' : 'text-text'}`}
                                             onMouseEnter={() => handleMouseHover(10)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'> E-Commerce
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 11 ? 'bg-white text-[#EE386B]' : 'text-text'}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 11 ? 'bg-white text-[#EE386B]' : 'text-text'}`}
                                             onMouseEnter={() => handleMouseHover(11)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>Logistics
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 12 ? 'bg-white text-[#00ce00]' : 'text-text'}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 12 ? 'bg-white text-[#00ce00]' : 'text-text'}`}
                                             onMouseEnter={() => handleMouseHover(12)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'> Real Estate
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 13 ? 'bg-white text-[#7441ff]' : 'text-text'}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 13 ? 'bg-white text-[#7441ff]' : 'text-text'}`}
                                             onMouseEnter={() => handleMouseHover(13)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>Fintech
                                             </p>
                                         </li>
 
-                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl ${activeItem === 14 ? 'bg-white text-[#318cff]' : 'text-text'}`}
+                                        <li className={`relative bg-tranparent py-3 px-5 h-[90px] flex items-center rounded-xl custom-transition ${activeItem === 14 ? 'bg-white text-[#318cff]' : 'text-text'}`}
                                             onMouseEnter={() => handleMouseHover(14)}>
                                             <span><CircleIcon fontSize='large' /></span>
                                             <p className='text-xl font-bold pl-10'>Construction

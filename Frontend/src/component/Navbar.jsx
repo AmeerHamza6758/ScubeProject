@@ -209,7 +209,7 @@ export default function Navbar() {
                                                     <figure>
                                                         <img className='h-6 w-6' src={Enterprisedevelopment} alt="Enterprisedevelopment" />
                                                     </figure>
-                                                    <Link to="##" className="block hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</Link>
+                                                    <Link to="enterprise-softwareDevelopment" className="block hover:bg-gray-100 dark:hover:bg-gray-600 dark:hover:text-white">Enterprise Software Development</Link>
                                                 </li>
                                                 <li className='flex items-center gap-x-1'>
                                                     <figure>

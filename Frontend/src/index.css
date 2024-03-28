@@ -250,3 +250,13 @@ input[type="number"]::-webkit-inner-spin-button {
 .animate-bounce-horizontal {
   animation: bounce-horizontal 1s infinite;
 }
+
+.custom-transition{
+  transition: all 0.3s ease;
+}
+
+/* Custom scrollbar styling */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 0px; /* Width of the entire scrollbar */
+}
+
