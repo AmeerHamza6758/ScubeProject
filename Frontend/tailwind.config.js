@@ -84,7 +84,7 @@ module.exports = {
         'navyBlue': "#0a2534",
         'aPrimary': '#0d6efd',
         'grayishBlueText' : '#78828E',
-        bgGradient: 'linear-gradient(270deg, var(secondary) 0%, var(primary) 100%) 0% 0%',
+        'bgGradient' : 'linear-gradient(270deg, var(secondary) 0%, var(primary) 100%) 0% 0%',
         // blockchain cards
         'cardPrimary':'#022d47'
       },
