@@ -8,7 +8,6 @@ import Business2 from 'assets/png/shp2.png'
 import Business3 from 'assets/png/shp3.png'
 import Business4 from 'assets/png/shp4.png'
 import Business5 from 'assets/png/shp1.png'
-import Curve from 'assets/png/cta_curve.png'
 import EastOutlinedIcon from '@mui/icons-material/EastOutlined';
 import Fly from 'assets/png/fly.png';
 import Like from 'assets/png/better_everything.png';
@@ -50,17 +49,12 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Navigation } from 'swiper/modules';
 
 export default function MobileAppDevelopment({ openEngagementModel }) {
-    const [isFlipped, setIsFlipped] = useState(false);
-    const [isEngagementModelOpen, setEngagementModelOpen] = useState(false);
+    const [EngagementModelOpen, setEngagementModelOpen] = useState(false);
 
-    const handleClick = () => {
-        // Add your button click logic here
-        console.log('Button clicked!');
-    };
     return (
         <>
             <div>
-                <section className='container mx-auto md:ps-20 mt-32 mb-36 h-3/4' >
+                <section className='container mx-auto md:ps-20 md:mt-32 sm:mt-20 md:mb-36 sm:mb-5 h-3/4' >
                     <div className='flex md:flex-row sm:flex-col w-full overflow-hidden'>
                         <div className='md:w-[46%] sm:mt-[180px] md:mt-0'>
                             <h1 className='font-bold md:text-4xl tablet:text-3xl sm:text-2xl' style={{ lineHeight: '1.4' }}>
@@ -89,7 +83,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                         <p className='md:text-xl sm:text-md leading-6'>We offer mobile app development services for the modern era that exceeds market norms and industry standards. </p>
                     </div>
                     <div className='flex md:flex-row sm:flex-col mt-8 relative '>
-                        <div className='md:w-1/2 sticky top-0'>
+                        <div className='md:w-1/2 md:sticky top-0'>
                             <figure className='-z-50'>
                                 <img className='align-middle max-w-[100%]' src="https://www.apptunix.ae/wp-content/uploads/2023/10/sec2.png" alt="android devlopment" />
                             </figure>
@@ -144,9 +138,9 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                     </div>
                 </section>
                 {/* main section for shapping digital landscape */}
-                <section className='bg-navyBlue mt-5 relative z-10 pt-5'>
+                <section className='bg-navyBlue md:mt-5 relative z-10 pt-5'>
                     <div className='container mx-auto sm:hidden md:block'>
-                        <div className='text-center text-white font-bold md:text-5xl tablet:text-3xl sm:text-2xl pt-2' style={{ lineHeight: '1.3' }}>
+                        <div className='text-center text-white font-bold md:text-5xl tablet:text-3xl sm:text-xl md:pt-2' style={{ lineHeight: '1.3' }}>
                             <h2>Shaping The Digital Landscape With</h2>
                             <span className='md:block'>Excellence & Expertise</span>
                         </div>
@@ -383,7 +377,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
 
 
                 {/* Your Vision, Our Expertise */}
-                <section className='py-5'>
+                <section className='container mx-auto py-5'>
                     <div className='text-center'>
                         <h2 className='font-black md:text-5xl sm:text-3xl'>Your Vision, Our Expertise</h2>
                         <p className='md:text-xl font-normal'>Our tech-driven custom app developers always stay on their toes to build the best mobile
@@ -411,9 +405,9 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                 </section>
                 <section>
                     {/*  */}
-                    <div className='container flex justify-between w-full sm:h-[300px]  md:rounded-3xl sm:rounded-xl overflow-hidden'style={{backgroundImage: `url(${CustomMobile})`}}>
+                    <div className='container flex justify-between w-full sm:h-[300px]  md:rounded-3xl sm:rounded-xl overflow-hidden' style={{ backgroundImage: `url(${CustomMobile})` }}>
                         <div data-aos="fade-left" className='flex flex-col gap-4 justify-center py-5 lg:pl-10 sm:p-5 lg:p-0 sm:text-center lg:text-start rounded-3xl sm:w-full lg:bg-transparent sm:bg-transparent' >
-                        <h2 className='md:text-3xl sm:text-xl relative font-semibold text-white'>
+                            <h2 className='md:text-3xl sm:text-xl relative font-semibold text-white'>
                                 Custom
                                 <span className='text-black'>Mobile App Development </span>
                                 to
@@ -459,7 +453,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                             <div className='flex md:flex-row sm:gap-y-5 sm:flex-col justify-between pt-10'>
                                 <div className='flex md:flex-row gap-y-3 sm:flex-col md:w-1/2 md:border-none sm:border border-white rounded-xl sm:p-3 md:p-0'>
                                     <figure className='md:w-1/2'>
-                                        <img className='w-14' src={Like} alt='like'/>
+                                        <img className='w-14' src={Like} alt='like' />
                                     </figure>
                                     <div>
                                         <h3 className='md:text-3xl sm:text-2xl font-medium '>
@@ -472,7 +466,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                                 </div>
                                 <div className='flex md:flex-row gap-y-3 sm:flex-col md:w-1/2 md:ps-6 md:border-none sm:border border-white rounded-xl sm:p-3 md:p-0'>
                                     <figure className='md:w-1/2'>
-                                        <img className='w-14' src={Focus} alt='like'/>
+                                        <img className='w-14' src={Focus} alt='like' />
                                     </figure>
                                     <div className='md:ps-8'>
                                         <h3 className='md:text-3xl sm:text-2xl font-medium '>
@@ -555,7 +549,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                         <p className='md:text-xl font-normal pt-3'>We have been delivering stellar mobile app development services for a decade now. As a top mobile application development company, Apptunix has architected and maintained thousands of apps for VC-backed startups, government organizations, and Fortune 500 companies worldwide.
                         </p>
                     </div>
-                    <div className=''>
+                    <div>
                         <AppCard />
                     </div>
                 </section>
@@ -606,7 +600,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                 <section>
                     <ContactForm />
                 </section>
-                {isEngagementModelOpen && (
+                {EngagementModelOpen && (
                     <EngagementModel onClose={() => setEngagementModelOpen()} />
                 )}
             </div>

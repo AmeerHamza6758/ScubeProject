@@ -19,7 +19,7 @@ const ContactFormDashboard = () => {
     } = useContactFormContext();
     return (
         <div>
-            <div className='backdrop-filter backdrop-blur-3xl bg-brightness-100 h-auto rounded-[2rem] px-4 py-[15px]' data-aos="zoom-in">
+            <div className='backdrop-filter backdrop-blur-3xl bg-brightness-200 h-auto rounded-[2rem] px-4 py-[15px]' data-aos="zoom-in">
                 <h1 className='md:text-[47px] sm:text-[30px] sm:text-center md:text-left text-dark font-bold md:pb-[25px] sm:pb-5'>Request a Quote</h1>
                 <form onSubmit={handleSubmit} className='flex flex-column gap-3 text-black'>
                     <input className='p-[12px] rounded' type='text' name='name' value={name} onChange={(e) => setName(e.target.value)} placeholder='Full Name' />

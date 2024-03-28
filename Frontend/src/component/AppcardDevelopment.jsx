@@ -11,9 +11,9 @@ import Innovative9 from 'assets/png/innovative9.png';
 
 export default function AppcardDevelopment() {
     return (
-        <div className='grid md:grid-cols-3 gap-4'>
+        <div className='grid md:grid-cols-3 gap-4 mx-auto'>
             {/* card 1 */}
-            <div className="flip-card">
+            <div className="flip-card h-[280px] md:w-[350px] sm:w-[300px]">
                 <div className="flip-card-inner" style={{ backgroundImage: `url(${Innovative1})` }}>
                     {/* card Front */}
                     <div className="flip-card-front">
@@ -23,7 +23,7 @@ export default function AppcardDevelopment() {
                     </div>
                     {/* Card Back */}
                     <div className="flip-card-back">
-                        <div className=''>
+                        <div>
                             <div className='relative text-center pt-20 px-10'>
                                 <p>
                                     As a leading education app development company, we helped investors redefine learning through an integrated set of eLearning elements, tools, and resources.
@@ -34,7 +34,7 @@ export default function AppcardDevelopment() {
                 </div>
             </div>
             {/* card 2 */}
-            <div className="flip-card">
+            <div className="flip-card h-[280px] md:w-[350px] sm:w-[300px]">
                 <div className="flip-card-inner" style={{ backgroundImage: `url(${Innovative2})` }}>
                     {/* card Front */}
                     <div className="flip-card-front">
@@ -44,7 +44,7 @@ export default function AppcardDevelopment() {
                     </div>
                     {/* Card Back */}
                     <div className="flip-card-back">
-                        <div className=''>
+                        <div>
                             <div className='relative text-center pt-20 px-10'>
                                 <p>
                                     We employ the most sophisticated technologies to help you create, market, and support your fitness solution in order to make you stand apart from your competitors.
@@ -55,7 +55,7 @@ export default function AppcardDevelopment() {
                 </div>
             </div>
             {/* card 3 */}
-            <div className="flip-card">
+            <div className="flip-card h-[280px] md:w-[350px] sm:w-[300px]">
                 <div className="flip-card-inner" style={{ backgroundImage: `url(${Innovative3})` }}>
                     {/* card Front */}
                     <div className="flip-card-front">
@@ -65,7 +65,7 @@ export default function AppcardDevelopment() {
                     </div>
                     {/* Card Back */}
                     <div className="flip-card-back">
-                        <div className=''>
+                        <div>
                             <div className='relative text-center pt-20 px-10'>
                                 <p>
                                     Simplify highly challenging and complex logistics & transport services easily through comprehensive logistics app development solutions.
@@ -76,7 +76,7 @@ export default function AppcardDevelopment() {
                 </div>
             </div>
             {/* card 4 */}
-            <div className="flip-card">
+            <div className="flip-card h-[280px] md:w-[350px] sm:w-[300px]">
                 <div className="flip-card-inner" style={{ backgroundImage: `url(${Innovative4})` }}>
                     {/* card Front */}
                     <div className="flip-card-front">
@@ -97,7 +97,7 @@ export default function AppcardDevelopment() {
                 </div>
             </div>
             {/* card 5 */}
-            <div className="flip-card">
+            <div className="flip-card h-[280px] md:w-[350px] sm:w-[300px]">
                 <div className="flip-card-inner" style={{ backgroundImage: `url(${Innovative5})` }}>
                     {/* card Front */}
                     <div className="flip-card-front">
@@ -118,7 +118,7 @@ export default function AppcardDevelopment() {
                 </div>
             </div>
             {/* card 6 */}
-            <div className="flip-card">
+            <div className="flip-card h-[280px] md:w-[350px] sm:w-[300px]">
                 <div className="flip-card-inner" style={{ backgroundImage: `url(${Innovative6})` }}>
                     {/* card Front */}
                     <div className="flip-card-front">
@@ -128,7 +128,7 @@ export default function AppcardDevelopment() {
                     </div>
                     {/* Card Back */}
                     <div className="flip-card-back">
-                        <div className=''>
+                        <div>
                             <div className='relative text-center pt-20 px-10'>
                                 <p>
                                     Simplify highly challenging and complex logistics & transport services easily through comprehensive logistics app development solutions.
@@ -139,7 +139,7 @@ export default function AppcardDevelopment() {
                 </div>
             </div>
             {/* card 7 */}
-            <div className="flip-card">
+            <div className="flip-card h-[280px] md:w-[350px] sm:w-[300px]">
                 <div className="flip-card-inner" style={{ backgroundImage: `url(${Innovative7})` }}>
                     {/* card Front */}
                     <div className="flip-card-front">
@@ -149,7 +149,7 @@ export default function AppcardDevelopment() {
                     </div>
                     {/* Card Back */}
                     <div className="flip-card-back">
-                        <div className=''>
+                        <div>
                             <div className='relative text-center pt-20 px-10'>
                                 <p>
                                     As a leading education app development company, we helped investors redefine learning through an integrated set of eLearning elements, tools, and resources.
@@ -160,7 +160,7 @@ export default function AppcardDevelopment() {
                 </div>
             </div>
             {/* card 8 */}
-            <div className="flip-card">
+            <div className="flip-card h-[280px] md:w-[350px] sm:w-[300px]">
                 <div className="flip-card-inner" style={{ backgroundImage: `url(${Innovative8})` }}>
                     {/* card Front */}
                     <div className="flip-card-front">
@@ -181,7 +181,7 @@ export default function AppcardDevelopment() {
                 </div>
             </div>
             {/* card 9 */}
-            <div className="flip-card">
+            <div className="flip-card h-[280px] md:w-[350px] sm:w-[300px]">
                 <div className="flip-card-inner" style={{ backgroundImage: `url(${Innovative9})` }}>
                     {/* card Front */}
                     <div className="flip-card-front">

@@ -50,16 +50,16 @@ const IndustriesWeCatter = () => {
             <div className='container mx-auto'>
                 <div className='relative text-white'>
                     {/* FirstImage */}
-                    <div className='absolute -top-[150px] flex w-full h-[300px] sm:bg-secondaryBg rounded-3xl z-20' >
-                        <figure data-aos="zoom-in-up" className='absolute -top-35 right-14 bottom-0'>
+                    <div className='absolute -top-[150px] flex w-full tablet:h-[300px] sm:h-[250px] bg-secondaryBg rounded-3xl z-20' >
+                        <figure data-aos="zoom-in-up" className='absolute -top-35 right-14 bottom-0 sm:hidden md:block'>
                             <img src={CTAfirstImage} alt='First' className='h-[420px] w-auto' />
                         </figure>
-                        <div className='flex flex-col gap-4 justify-center py-5 lg:pl-10 sm:p-10 lg:p-0 text-black sm:text-center lg:text-start rounded-3xl sm:w-full lg:bg-transparent sm:bg-white w-full overflow-hidden'>
-                            <h1 data-aos="fade-left" className='lg:text-4xl sm:text-3xl font-bold w-full leading-relaxed text-white' style={{ lineHeight: '1.4' }}>Hire a<span className='lg:block'> Best Software Development <span className='lg:block'>Company in Pakistan</span></span></h1>
+                        <div className='flex flex-col gap-4 justify-center py-5 lg:pl-10 sm:p-5 lg:p-0 text-black sm:text-center lg:text-start rounded-3xl sm:w-full lg:bg-transparent w-full overflow-hidden'>
+                            <h1 data-aos="fade-left" className='lg:text-4xl sm:text-2xl font-bold w-full leading-relaxed text-white' style={{ lineHeight: '1.4' }}>Hire a<span className='lg:block'> Best Software Development <span className='lg:block'>Company in <span className='text-green-400'>Pakistan.</span></span></span></h1>
                             <div>
-                                <button className='text-[20px] p-[12px] font-semibold rounded-lg bg-whiteBg hover:text-white hover:bg-primaryBg transition-all duration-500 ease-in-out'
+                                <button className=' p-[12px] font-semibold rounded-lg bg-whiteBg hover:text-white hover:bg-primaryBg transition-all duration-500 ease-in-out'
                                     onClick={() => setEngagementModelOpen(true)}>
-                                    Schedule a free consultation &nbsp;<span><EastSharpIcon /></span>
+                                    Schedule a free consultation<span><EastSharpIcon /></span>
                                 </button>
                             </div>
                         </div>
@@ -70,7 +70,7 @@ const IndustriesWeCatter = () => {
                         <div className='flex flex-col items-center justify-center'>
                             <div data-aos="fade-up" data-aos-duration="1500" className='tablet:max-w-[65%] text-center lg:mt-[240px] sm:mt-[180px]'>
                                 <h1 className='lg:text-5xl sm:text-[25px] tablet:text-2xl font-bold mb-3'>Industries We Cater To</h1>
-                                <p className='tablet:text-lg sm:text-md'>With more than 1000 Affiliate Partners, 200+ Tech Partners, and 150+ Solution Partners, we are a house to certified native and cross-platform mobile app developers, designers, and other experts in Pakistan.</p>
+                                <p className='tablet:text-lg sm:text-md'>With more than 1000 Affiliate Partners, 200+ Tech Partners, and 150+ Solution Partners, we are a house to certified native and cross-platform mobile app developers, designers, and other experts in <span className='text-green-500'>Pakistan</span>.</p>
                             </div>
                         </div>
                         {/* Scroling cards */}

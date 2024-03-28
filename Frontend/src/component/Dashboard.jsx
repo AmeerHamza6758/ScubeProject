@@ -41,11 +41,11 @@ export default function Dashboard() {
       <section className='bg-dashboard bg-no-repeat bg-cover relative phedo z-[1]'>
         <div className='container flex space-y-5 md:flex-row sm:flex-col md:py-16 sm:py-5 text-white relative z-[2]'>
           <div className='text-white self-center md:w-3/5 sm:text-center md:text-start' data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-            <h1 className='md:text-5xl sm:text-3xl tablet:text-4xl font-bold'>
-              Top Software Development Company in Pakistan
+            <h1 className='md:text-5xl sm:text-3xl tablet:text-4xl tablet:font-bold sm:font-extrabold'>
+            Top <span className='sm:text-4xl md:text-5xl'> Software</span> Development Company in <span className='text-green-500'>Pakistan.</span>
             </h1> <br />
             <p className='md:text-xl sm:text-md leading-8'>
-              SCube is an elite Spftware development company in Pakistan that offers top-notch IT solutions under a single roof. With over a decade of presence in the mobile apps development market and hands-on experience in delivering 2500+ projects to the world’s most prestigious start-ups & Fortune 500 companies, we carry the caliber to help you make a mark in the global business community.
+              SCube is an elite Software development company in Pakistan that offers top-notch IT solutions under a single roof. With over a decade of presence in the mobile apps development market and hands-on experience in delivering 2500+ projects to the world’s most prestigious start-ups & Fortune 500 companies, we carry the caliber to help you make a mark in the global business community.
             </p>
           </div>
           <div className='md:w-1.5/5 md:ml-6'>
@@ -90,7 +90,7 @@ export default function Dashboard() {
         {/* 1st column */}
         <div className='flex gap-[2.1rem] flex-wrap mt-14'>
           <div className='sm:w-[100%] md:w-[100%] lg:w-[48%] sm:text-center md:text-left' data-aos="fade-up-right">
-            <h1 className='lg:text-5xl sm:text-3xl font-bold mb-4'>Why Should You Launch a Business Mobile App in Dubai?</h1>
+            <h1 className='lg:text-5xl sm:text-3xl font-bold mb-4'>Why Should You Launch a Business Mobile App in the world?</h1>
             <p className='tablet:text-xl sm:text-lg text-dark font-semibold'>Using the latest technology and industry expertise, we built top-end Android and iOS-based applications that add value to the business and user experience.</p>
           </div>
 
@@ -164,7 +164,7 @@ export default function Dashboard() {
         <div className='tablet:py-20 sm:py-10'>
           <div className='flex justify-between w-full tablet:h-[300px] sm:h-[300px] bg-black rounded-3xl'>
             <div data-aos="fade-left" className='flex flex-col justify-between py-5 lg:pl-10 sm:p-4 lg:p-0 text-white sm:text-center lg:text-start lg:w-[55%] sm:w-full'>
-              <h1 className='lg:text-4xl sm:text-2xl font-bold leading-relaxed' style={{ lineHeight: '1.3' }}>Take Your Business to all new heights with the Top Mobile App Development Company in Dubai</h1>
+              <h1 className='lg:text-4xl sm:text-2xl font-bold leading-relaxed' style={{ lineHeight: '1.3' }}>Take Your Business to all new heights with the Top Software Development Company in Pakistan</h1>
               <div className=''>
                 <button className='btn bg-gradiBg'
                   onClick={() => setEngagementModelOpen(true)}>
@@ -177,7 +177,7 @@ export default function Dashboard() {
             </div>
           </div>
         </div>
-        <h1 data-aos="fade-up" className='md:text-5xl tablet:text-3xl sm:text-2xl text-center font-bold leading-snug pb-5'>Explore Our Outstanding App Development Dubai Portfolio</h1>
+        <h1 data-aos="fade-up" className='md:text-5xl tablet:text-3xl sm:text-2xl text-center font-bold leading-snug pb-5'>Explore Our Outstanding Software Development Portfolio</h1>
       </div>
       {/* Image Carousal */}
       <ImageCarasoul />

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="63" height="63" viewBox="0 0 63 63">
+    <g id="Group_1133813" data-name="Group 1133813" transform="translate(-1850 3919)">
+        <g id="Ellipse_50080" data-name="Ellipse 50080" transform="translate(1850 -3919)" fill="#05a5fe" stroke="rgba(255,255,255,0.2)" stroke-width="5">
+            <circle cx="31.5" cy="31.5" r="31.5" stroke="none"></circle>
+            <circle cx="31.5" cy="31.5" r="29" fill="none"></circle>
+        </g>
+        <g id="XMLID_480_" transform="translate(1866 -3903)">
+            <path id="XMLID_489_" d="M210,182.664a2.663,2.663,0,0,0,.152.888h5.022a2.664,2.664,0,1,0-5.175-.888Z" transform="translate(-197.57 -169.346)" fill="#fff"></path>
+            <path id="XMLID_488_" d="M43.318,8.879a4.443,4.443,0,0,1,4.349,5.327h8.969V10.849l-3.173-.793a10.606,10.606,0,0,0-.665-1.6l1.683-2.805L50.99,2.155,48.185,3.838a10.6,10.6,0,0,0-1.6-.665L45.787,0H40.849l-.793,3.173a10.6,10.6,0,0,0-1.6.665L35.647,2.155,32.155,5.647l1.683,2.805a10.6,10.6,0,0,0-.665,1.6L30,10.849v3.357h8.969A4.443,4.443,0,0,1,43.318,8.879Z" transform="translate(-28.224)" fill="#fff"></path>
+            <path id="XMLID_487_" d="M240.888,345H240v1.776h.888a.888.888,0,0,0,0-1.776Z" transform="translate(-225.794 -324.579)" fill="#fff"></path>
+            <path id="XMLID_486_" d="M360.888,345H360v1.776h.888a.888.888,0,0,0,0-1.776Z" transform="translate(-338.691 -324.579)" fill="#fff"></path>
+            <path id="XMLID_481_" d="M0,270v14.206H30.188V270Zm10.655,4.439H7.991v1.776H9.767v1.776H7.991v1.776h2.664v1.776H6.215v-8.879h4.439Zm7.1,4.439v2.664H15.982v-2.664a.889.889,0,0,0-.888-.888h-.888v3.551H12.43v-8.879h2.664a2.662,2.662,0,0,1,1.983,4.439A2.653,2.653,0,0,1,17.757,278.879Zm4.439-.888h-.888v3.551H19.533v-8.879H22.2a2.664,2.664,0,0,1,0,5.327Z" transform="translate(0 -254.018)" fill="#fff"></path>
+        </g>
+    </g>
+</svg>
