@@ -244,8 +244,8 @@ const DedicatedTeam = () => {
 					</div>
 				</div>
 				<div className='container mx-auto'>
-					<div className="max-w-sm w-full lg:max-w-full lg:flex mx-auto my-10">
-						<div className="h-[400px] lg:w-[40%] flex-none bg-cover  lg:rounded-xl  text-center overflow-hidden"
+					<div className="max-w-sm w-full lg:max-w-full lg:flex mx-auto tablet:my-10">
+						<div className="tablet:h-[350px] sm:h-[280px] tablet:w-[30%] sm:w-[90%] mx-auto flex-none bg-contain bg-center bg-no-repeat rounded-3xl text-center overflow-hidden"
 							style={{ backgroundImage: `url(${ceo})` }}
 							title="CEO">
 						</div>
@@ -253,7 +253,7 @@ const DedicatedTeam = () => {
 							<div>
 								<a href="##" className="text-gray-900 font-bold text-2xl mb-2 hover:text-indigo-600 transition duration-500 ease-in-out">Suleman Ali</a>
 								<p className="text-xl text-gray-600">CEO</p>
-								<p className="text-gray-500 text-base mt-4">Lorem ipsum dol00or sit amet, consectetur adipisicing elit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta quibusdam non in quos itaque dolores id ipsum eaque fugit aspernatur numquam, nesciunt blanditiis ipsam! Voluptas natus officia quam omnis temporibus.</p>
+								<p className="text-gray-500 text-base mt-4">Meet our esteemed CEO, the driving force behind SCube Software House in Pakistan, whose unwavering dedication and visionary leadership inspire our team to pursue innovation and excellence in every aspect of our work.</p>
 
 								<div className="my-4 flex">
 									<a href="##">
@@ -296,7 +296,7 @@ const DedicatedTeam = () => {
 					<div className="py-8 container mx-auto text-center">
 						<div className=" mb-8 lg:mb-16">
 							<h2 className="mb-4 text-4xl tracking-tight font-extrabold text-black dark:text-white">Our team</h2>
-							<p className="font-light text-gray-500 sm:text-xl dark:text-gray-400">Explore the whole collection of open-source web components and elements <span className='block'>built with the utility classNamees from Tailwind</span></p>
+							<p className="font-light text-gray-500 sm:text-xl dark:text-gray-400"> <span>Meet our team of dedicated professionals, each bringing a unique blend of expertise and passion to the table, working together to bring your vision to life.</span></p>
 						</div>
 						<div className="grid gap-8 lg:gap-16 sm:grid-cols-2 md:grid-cols-3">
 							<div className="text-center text-gray-500 dark:text-gray-400">
@@ -482,8 +482,8 @@ const DedicatedTeam = () => {
 				<TechnologyStack />
 
 				<div className='text-center py-5 space-y-3'>
-					<h1 className='text-[47px] font-bold'>Featured Projects</h1>
-					<p className='text-xl'>Using the latest technology and industry expertise, we built top-end Android and iOS-based applications that add value to the business and user experience.</p>
+					<h1 className='lg:text-5xl tablet:text-4xl sm:text-2xl font-bold'>Featured Projects</h1>
+					<p className='md:text-xl sm:text-base text-text'>Using the latest technology and industry expertise, we built top-end Android and iOS-based applications that add value to the business and user experience.</p>
 				</div>
 				<ImageCarasoul />
 				<ChooseUsCards />

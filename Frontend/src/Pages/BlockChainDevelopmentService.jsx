@@ -409,7 +409,7 @@ export default function BlockChainDevelopmentService() {
                             spaceBetween={30}
                             loop={true}
                             autoplay={{
-                                delay: 15000,
+                                delay: 5000,
                                 disableOnInteraction: false,
                             }}
 
@@ -623,7 +623,7 @@ export default function BlockChainDevelopmentService() {
                         centeredSlides={true}
                         loop={true}
                         autoplay={{
-                            delay: 20000,
+                            delay: 10000,
                             disableOnInteraction: false,
                         }}
 
@@ -1068,7 +1068,7 @@ export default function BlockChainDevelopmentService() {
                                     </button>
                                 </div>
                             </div>
-                            <div>
+                            <div className='sm:hidden tablet:block'>
                                 <figure data-aos="zoom-in">
                                     <img src={Blockchain2} alt="BlockchainCTA3" className='absolute right-12 bottom-0 object-contain h-[280px]' />
                                 </figure>
