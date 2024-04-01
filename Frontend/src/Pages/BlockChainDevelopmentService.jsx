@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import Blockchain from '../assets/png/blockchain development/blkchn_cta1.jpg'
-import BlockchainServiceCards from 'component/BlockchainServiceCards';
+import BlockchainServiceCards from 'component/blockchainServiceCards';
 import blockChainDevServices from 'assets/nav/blockChainServices.webp'
 import blockcainSecurityGif from 'assets/video/web-design1.gif'
 
@@ -134,7 +134,7 @@ export default function BlockChainDevelopmentService() {
             <div className='container mx-auto'>
                 <div className='flex tablet:flex-row sm:flex-col gap-x-10 py-5 h-full w-full'>
                     <div className="tablet:w-[40%]">
-                        <div style={{ position: 'sticky', top: '50px', }}>
+                        <div style={{ position: 'sticky', top: '50px' }}>
                             <div data-aos="zoom-in-right" class="flex flex-col items-start justify-center gap-y-10 py-5 ">
                                 <h2 class="md:text-5xl tablet:text-4xl sm:text-2xl font-black">Blockchain <span class="tablet:block">Networks We</span> Support</h2>
                                 <figure className='animate-pulse'>
