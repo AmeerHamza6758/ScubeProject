@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import AOS from 'aos';
 import 'aos/dist/aos.css';
-import Blockchain from '../assets/png/blockchain development/blkchn_cta1.jpg'
-import BlockchainServiceCards from 'component/blockchainServiceCards';
+import Blockchain from 'assets/png/blockchain development/blkchn_cta1.jpg'
+import BlockchainServiceCards from 'component/BlockchainServiceCards.jsx';
 import blockChainDevServices from 'assets/nav/blockChainServices.webp'
 import blockcainSecurityGif from 'assets/video/web-design1.gif'
 
