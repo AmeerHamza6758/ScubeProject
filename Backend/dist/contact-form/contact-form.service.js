@@ -15,20 +15,48 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.ContactFormServices = void 0;
 const common_1 = require("@nestjs/common");
 const typeorm_1 = require("@nestjs/typeorm");
+const typeorm_2 = require("typeorm");
 const contact_entity_1 = require("./contact.entity");
+const mailer_1 = require("@nestjs-modules/mailer");
 let ContactFormServices = class ContactFormServices {
-    constructor(contactFormRepository) {
+    constructor(contactFormRepository, mailerService) {
         this.contactFormRepository = contactFormRepository;
+        this.mailerService = mailerService;
     }
     async create(dto) {
         const data = this.contactFormRepository.create(dto);
         return await this.contactFormRepository.save(data);
+    }
+    async sendMail(dto) {
+        try {
+            return await this.mailerService.sendMail({
+                to: dto.email,
+                from: {
+                    address: process.env.DEFAULT_MAIL_FROM,
+                    name: process.env.APP_NAME,
+                },
+                cc: 'suleman.ali303@gmail.com',
+                template: './welcome',
+                subject: "Welcom To SCube",
+                context: {
+                    userFirstName: dto.full_name,
+                    message: dto.description,
+                    phoneNumber: dto.phone_no,
+                    subject: dto.subject,
+                },
+            });
+        }
+        catch (e) {
+            console.error('Error sending email:', e);
+            throw new Error('Failed to send email');
+        }
     }
 };
 exports.ContactFormServices = ContactFormServices;
 exports.ContactFormServices = ContactFormServices = __decorate([
     (0, common_1.Injectable)(),
     __param(0, (0, typeorm_1.InjectRepository)(contact_entity_1.ContactForm)),
-    __metadata("design:paramtypes", [Object])
+    __metadata("design:paramtypes", [typeorm_2.Repository,
+        mailer_1.MailerService])
 ], ContactFormServices);
 //# sourceMappingURL=contact-form.service.js.map

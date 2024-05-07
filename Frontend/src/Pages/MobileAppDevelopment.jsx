@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import AndroidVideo from '../assets/video/mobille_page.mp4'
 import Tick from '../assets/png/tick.png'
 // shapping img
@@ -40,7 +40,8 @@ import MobileAppQuestions from '../component/MobileAppQuestions';
 import ContactForm from '../component/ContactForm'
 import EngagementModel from 'Pages/EngagementModel';
 import EastSharpIcon from '@mui/icons-material/EastSharp';
-
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 import 'swiper/css';
 import 'component/carousel/Imagecarasol.css';
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -50,6 +51,15 @@ import { Autoplay, Navigation } from 'swiper/modules';
 
 export default function MobileAppDevelopment({ openEngagementModel }) {
     const [EngagementModelOpen, setEngagementModelOpen] = useState(false);
+
+    useEffect(() => {
+        AOS.init({
+          duration: 1200,
+          delay: 100,
+          once: true,
+        //   disable: 'mobile'
+        });
+      }, []);
 
     return (
         <>
@@ -76,7 +86,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                     </div>
                 </section>
                 <section className='container mx-auto'>
-                    <div className='text-center'>
+                    <div data-aos="zoom-in" className='text-center overflow-hidden'>
                         <h2 className='font-black md:text-5xl tablet:text-3xl sm:text-2xl mb-3'>Elevate User Experience With Custom <br />
                             <span className='text-primaryText sm:text-xl md:text-4xl font-bolder'>Mobile Application Development</span>
                         </h2>
@@ -92,7 +102,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                         <div className='md:w-1/2 ps-2 pt-2 pb-10' >
                             <div className='overflow-hidden'>
                                 <ul className='font-extrabold md:text-2xl  h-full'>
-                                    <div className='h-[20%] flex flex-column space-y-5 overflow-hidden'>
+                                    <div data-aos="fade-up" className='h-[20%] flex flex-column space-y-5 overflow-hidden'>
                                         <li className='flex flex-row p-6 bg-whiteBg hover:bg-gradiBgtopdown shadow rounded hover:text-white'>
                                             <figure>
                                                 <img src={Tick} alt="check-mark" />
@@ -140,7 +150,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                 {/* main section for shapping digital landscape */}
                 <section className='bg-navyBlue md:mt-5 relative z-10 pt-5'>
                     <div className='container mx-auto sm:hidden md:block'>
-                        <div className='text-center text-white font-bold md:text-5xl tablet:text-3xl sm:text-xl md:pt-2' style={{ lineHeight: '1.3' }}>
+                        <div data-aos="fade-up" className='text-center text-white font-bold md:text-5xl tablet:text-3xl sm:text-xl md:pt-2' style={{ lineHeight: '1.3' }}>
                             <h2>Shaping The Digital Landscape With</h2>
                             <span className='md:block'>Excellence & Expertise</span>
                         </div>
@@ -152,7 +162,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                         {/* for list + image */}
                         <div className='container mx-auto flex flex-row py-4'>
                             <div className="flex px-5 pt-3">
-                                <span className="border-r-[2px] h-[87%] border-white px-3"></span>
+                                <span className="border-r-[3px] h-[86%] border-white px-[10px]"></span>
                             </div>
                             <div className='flex flex-column gap-5'>
                                 {/* step 1 */}
@@ -256,7 +266,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                                 centeredSlides={true}
                                 loop={true}
                                 autoplay={{
-                                    delay: 25000,
+                                    delay: 1400,
                                     disableOnInteraction: false,
                                 }}
 
@@ -357,7 +367,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                     </div>
                     {/*think card */}
                     <div className='container flex justify-between w-full sm:h-[300px] sm:bg-blackBg md:rounded-3xl sm:rounded-xl lg:bg-ThinkingMobileAppCardBg overflow-hidden'>
-                        <div data-aos="fade-left" className='flex flex-col gap-4 justify-center py-5 lg:pl-10 sm:p-5 lg:p-0 sm:text-center lg:text-start rounded-3xl sm:w-full lg:bg-transparent sm:bg-black' >
+                        <div data-aos="fade-up" className='flex flex-col gap-4 justify-center py-5 lg:pl-10 sm:p-5 lg:p-0 sm:text-center lg:text-start rounded-3xl sm:w-full lg:bg-transparent sm:bg-black' >
                             <h1 className='md:text-3xl sm:text-xl text-white font-bold w-full leading-relaxed' style={{ lineHeight: '1.4' }}>Code Meets Creativity: Building
                                 <span className='md:block'>Apps that Inspire</span> </h1>
                             <p className='md:text-xl text-white'>Our mobile app development company is here to elevate your
@@ -405,8 +415,8 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                 </section>
                 <section>
                     {/*  */}
-                    <div className='container flex justify-between w-full sm:h-[300px]  md:rounded-3xl sm:rounded-xl overflow-hidden' style={{ backgroundImage: `url(${CustomMobile})` }}>
-                        <div data-aos="fade-left" className='flex flex-col gap-4 justify-center py-5 lg:pl-10 sm:p-5 lg:p-0 sm:text-center lg:text-start rounded-3xl sm:w-full lg:bg-transparent sm:bg-transparent' >
+                    <div className='container z-10 flex justify-between w-full sm:h-[300px]  md:rounded-3xl sm:rounded-xl' style={{ backgroundImage: `url(${CustomMobile})` }}>
+                        <div className='flex flex-col gap-4 justify-center py-5 lg:pl-10 sm:p-5 lg:p-0 sm:text-center lg:text-start rounded-3xl sm:w-full lg:bg-transparent sm:bg-transparent' >
                             <h2 className='md:text-3xl sm:text-xl relative font-semibold text-white'>
                                 Custom
                                 <span className='text-black'>Mobile App Development </span>
@@ -430,7 +440,7 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                         </div>
                     </div>
                     {/* Starts from Here */}
-                    <div className='relative bg-darkBlueShadeBg mt-[-100px] pb-[140px] w-full pt-32 text-white'>
+                    <div className='relative -z-10 bg-darkBlueShadeBg mt-[-100px] pb-[140px] w-full pt-32 text-white'>
                         <div className='container mx-auto'>
                             <div className='flex md:flex-row sm:flex-col justify-between items-center'>
                                 <div className='w-1/2 flex items-center oject-contain'>
@@ -569,11 +579,11 @@ export default function MobileAppDevelopment({ openEngagementModel }) {
                                     </div>
                                 </div>
                                 <div className='lg:w-[50%] lg:block sm:hidden bg-gradient-to-b from-secondaryText to-primaryText clip-path-polygon rounded-r-3xl'>
-                                    <img className='lg:w-full h-full pl-6' src={ScheduleMeeting} alt='Dubai_City' />
+                                    <img className='lg:w-full h-full pl-6' src={ScheduleMeeting} alt='Pakistan_City' />
                                 </div>
                             </div>
                         </div>
-                        <h1 data-aos="fade-up" className='md:text-5xl sm:text-2xl text-center md:font-bold sm:font-semibold leading-snug pb-5'>Explore Our Outstanding App Development Dubai Portfolio</h1>
+                        <h1 className='md:text-5xl sm:text-2xl text-center md:font-bold sm:font-semibold leading-snug pb-5'>Explore Our Outstanding App Development Pakistan Portfolio</h1>
                     </div>
                 </section>
                 {/* Why choose Appentix */}

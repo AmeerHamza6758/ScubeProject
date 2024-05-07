@@ -19,7 +19,7 @@ __decorate([
     __metadata("design:type", Number)
 ], Subscription.prototype, "id", void 0);
 __decorate([
-    (0, typeorm_1.Column)({ nullable: false }),
+    (0, typeorm_1.Column)(),
     __metadata("design:type", String)
 ], Subscription.prototype, "UserEmails", void 0);
 exports.Subscription = Subscription = __decorate([

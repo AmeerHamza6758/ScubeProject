@@ -98,7 +98,7 @@ const ServicesInDubai = () => {
                                     <img className=' w-full h-full brightnessFilter' src={ServicesInDubaiAndroid} alt='Andriod' />
                                 </figure>
                                 <h2 className='text-4xl font-bold mb-4'>Android Application Development</h2>
-                                <span className='text-md'>With comprehensive research and analysis, it is pretty evident that Android Application Development is leading the industry. As a #1 Android Mobile App Development Company Dubai, SCube offers top-notch & tailored native app development services for distinctive Android devices.</span>
+                                <span className='text-md'>With comprehensive research and analysis, it is pretty evident that Android Application Development is leading the industry. As a #1 Android Mobile App Development Company Pakistan, SCube offers top-notch & tailored native app development services for distinctive Android devices.</span>
                             </div>
                         </div>
 
@@ -109,7 +109,7 @@ const ServicesInDubai = () => {
                                     <img className='mb-4 w-full h-full brightnessFilter' src={ServicesInDubaiIOS} alt='IOS' />
                                 </figure>
                                 <h2 className='text-4xl font-bold mb-4'>iOS Application Development</h2>
-                                <span className='text-md'>As a leading iOS Mobile App Development Company in Dubai, SCube is building diversified iOS solutions that can not only help you lead the market but also ensure high ROI. With the latest technological upgrades, our team of technocrats knows how to uplift your business vision with an innovative solution.</span>
+                                <span className='text-md'>As a leading iOS Mobile App Development Company in Pakistan, SCube is building diversified iOS solutions that can not only help you lead the market but also ensure high ROI. With the latest technological upgrades, our team of technocrats knows how to uplift your business vision with an innovative solution.</span>
                             </div>
                         </div>
 
@@ -120,7 +120,7 @@ const ServicesInDubai = () => {
                                     <img className='mb-4 w-full h-full brightnessFilter' src={ServicesInDubaiFlutter} alt='Flutter' />
                                 </figure>
                                 <h2 className='text-4xl font-bold mb-4'>Flutter Application Development</h2>
-                                <span className='text-md'>Want to explore the perks of a future-ready Flutter Mobile App Development in Dubai? Leverage services from SCube leading experts to access the best product market and then get going with designing, developing, testing, and delivering future-ready Flutter apps as per your specific business requirements.</span>
+                                <span className='text-md'>Want to explore the perks of a future-ready Flutter Mobile App Development in Pakistan? Leverage services from SCube leading experts to access the best product market and then get going with designing, developing, testing, and delivering future-ready Flutter apps as per your specific business requirements.</span>
                             </div>
                         </div>
 
@@ -131,7 +131,7 @@ const ServicesInDubai = () => {
                                     <img className='mb-4 w-full h-full brightnessFilter' src={ServicesInDubaReact} alt='React' />
                                 </figure>
                                 <h2 className='text-4xl font-bold mb-4'>React Native Application Development</h2>
-                                <span className='text-md'>Target your potential audience with React Native Mobile App Development in Dubai. SCube can prioritize your business needs by molding the app accordingly. Our experts are highly efficient in curating excellent React native apps, be it from scratch or adding a new framework to your existing application.</span>
+                                <span className='text-md'>Target your potential audience with React Native Mobile App Development in Pakistan. SCube can prioritize your business needs by molding the app accordingly. Our experts are highly efficient in curating excellent React native apps, be it from scratch or adding a new framework to your existing application.</span>
                             </div>
                         </div>
                         {/* 5 */}
@@ -141,7 +141,7 @@ const ServicesInDubai = () => {
                                     <img className='mb-4 w-full h-full brightnessFilter' src={ServicesInDubaPwd} alt='Services in Dubai' />
                                 </figure>
                                 <h2 className='text-4xl font-bold mb-4'>Progressive Web Application Development</h2>
-                                <span className='text-md'>As a top Progressive Mobile App Development Company in Dubai, SCube can give your users the best of both web and mobile apps with extremely smooth animations and navigation. Our tech experts can develop the apps with special attention to providing the feel of a mobile application</span>
+                                <span className='text-md'>As a top Progressive Mobile App Development Company in Pakistan, SCube can give your users the best of both web and mobile apps with extremely smooth animations and navigation. Our tech experts can develop the apps with special attention to providing the feel of a mobile application</span>
                             </div>
                         </div>
                         {/* 6 */}
@@ -151,17 +151,17 @@ const ServicesInDubai = () => {
                                     <img className='mb-4 w-full h-full brightnessFilter' src={ServicesInDubaWeb} alt='Web development' />
                                 </figure>
                                 <h2 className='text-4xl font-bold mb-4'>Wearable Application Development</h2>
-                                <span className='text-md'>Get full advantage of Wearable App Development in Dubai that not only delivers excellence but also helps to retain users. We optimize the intent of the user and get going with the app development accordingly. Whether it’s ideation, development, and the deployment of service our Dubai app development.</span>
+                                <span className='text-md'>Get full advantage of Wearable App Development in Pakistan that not only delivers excellence but also helps to retain users. We optimize the intent of the user and get going with the app development accordingly. Whether it’s ideation, development, and the deployment of service our Pakistan app development.</span>
                             </div>
                         </div>
                         {/* 7 */}
                         <div id='text-7' className={`p-5 bg-dark -ml-10 rounded-3xl ${activeItem === 7 ? '' : 'hidden'}`} style={{ position: 'sticky', top: '100px' }}>
                             <div className='py-4 px-5 text-white space-y-10'>
                                 <figure className='w-[13%] '>
-                                    <img className='mb-4 w-full h-full brightnessFilter' src={ServicesInDubaWearable} alt='Services in Dubai' />
+                                    <img className='mb-4 w-full h-full brightnessFilter' src={ServicesInDubaWearable} alt='Services in Pakistan' />
                                 </figure>
                                 <h2 className='text-4xl font-bold mb-4'>Web Application Development</h2>
-                                <span className='text-md'>Increase the profitability, availability, and efficiency of your business with Web App Development in Dubai without affecting users’ app expectations. With explicit technologies and market analysis, we create web solutions that cater to cost efficiency, enhanced performance, and diversified growth potentials.</span>
+                                <span className='text-md'>Increase the profitability, availability, and efficiency of your business with Web App Development in Pakistan without affecting users’ app expectations. With explicit technologies and market analysis, we create web solutions that cater to cost efficiency, enhanced performance, and diversified growth potentials.</span>
                             </div>
                         </div>
                     </div>
@@ -174,7 +174,7 @@ const ServicesInDubai = () => {
                         centeredSlides={true}
                         loop={true}
                         autoplay={{
-                            delay: 2500,
+                            delay: 1700,
                             disableOnInteraction: false,
                         }}
                         modules={[Autoplay]}
@@ -188,7 +188,7 @@ const ServicesInDubai = () => {
                                         <img className='w-full h-full brightnessFilter' src={ServicesInDubaiAndroid} alt='Andriod' />
                                     </figure>
                                     <h2 className='text-2xl font-bold mb-3'>Android Application Development</h2>
-                                    <span className='text-md'>With comprehensive research and analysis, it is pretty evident that Android Application Development is leading the industry. As a #1 Android Mobile App Development Company Dubai, SCube offers top-notch & tailored native app development services for distinctive Android devices.</span>
+                                    <span className='text-md'>With comprehensive research and analysis, it is pretty evident that Android Application Development is leading the industry. As a #1 Android Mobile App Development Company Pakistan, SCube offers top-notch & tailored native app development services for distinctive Android devices.</span>
                                 </div>
                             </div>
                         </SwiperSlide>
@@ -200,7 +200,7 @@ const ServicesInDubai = () => {
                                         <img className='w-full h-full brightnessFilter' src={ServicesInDubaiIOS} alt='IOS' />
                                     </figure>
                                     <h2 className='text-2xl font-bold mb-3'>IOS Application Development</h2>
-                                    <span className='text-md'>As a leading iOS Mobile App Development Company in Dubai, SCube is building diversified iOS solutions that can not only help you lead the market but also ensure high ROI. With the latest technological upgrades, our team of technocrats knows how to uplift your business vision with an innovative solution.</span>
+                                    <span className='text-md'>As a leading iOS Mobile App Development Company in Pakistan, SCube is building diversified iOS solutions that can not only help you lead the market but also ensure high ROI. With the latest technological upgrades, our team of technocrats knows how to uplift your business vision with an innovative solution.</span>
                                 </div>
                             </div>
                         </SwiperSlide>
@@ -212,7 +212,7 @@ const ServicesInDubai = () => {
                                         <img className='w-full h-full brightnessFilter' src={ServicesInDubaiFlutter} alt='Flutter' />
                                     </figure>
                                     <h2 className='text-2xl font-bold mb-3'>Flutter Application Development</h2>
-                                    <span className='text-md'>Want to explore the perks of a future-ready Flutter Mobile App Development in Dubai? Leverage services from SCube leading experts to access the best product market and then get going with designing, developing, testing, and delivering future-ready Flutter apps as per your specific business requirements.</span>
+                                    <span className='text-md'>Want to explore the perks of a future-ready Flutter Mobile App Development in Pakistan? Leverage services from SCube leading experts to access the best product market and then get going with designing, developing, testing, and delivering future-ready Flutter apps as per your specific business requirements.</span>
                                 </div>
                             </div>
                         </SwiperSlide>
@@ -224,7 +224,7 @@ const ServicesInDubai = () => {
                                         <img className='w-full h-full brightnessFilter' src={ServicesInDubaReact} alt='React NAtive' />
                                     </figure>
                                     <h2 className='text-2xl font-bold mb-3'>React Native Application Development</h2>
-                                    <span className='text-md'>Target your potential audience with React Native Mobile App Development in Dubai. SCube can prioritize your business needs by molding the app accordingly. Our experts are highly efficient in curating excellent React native apps, be it from scratch or adding a new framework to your existing application.</span>
+                                    <span className='text-md'>Target your potential audience with React Native Mobile App Development in Pakistan. SCube can prioritize your business needs by molding the app accordingly. Our experts are highly efficient in curating excellent React native apps, be it from scratch or adding a new framework to your existing application.</span>
                                 </div>
                             </div>
                         </SwiperSlide>
@@ -236,7 +236,7 @@ const ServicesInDubai = () => {
                                         <img className='w-full h-full brightnessFilter' src={ServicesInDubaPwd} alt='PWD' />
                                     </figure>
                                     <h2 className='text-2xl font-bold mb-3'> Progressive Web Application Development</h2>
-                                    <span className='text-md'>As a top Progressive Mobile App Development Company in Dubai, SCube can give your users the best of both web and mobile apps with extremely smooth animations and navigation. Our tech experts can develop the apps with special attention to providing the feel of a mobile application.</span>
+                                    <span className='text-md'>As a top Progressive Mobile App Development Company in Pakistan, SCube can give your users the best of both web and mobile apps with extremely smooth animations and navigation. Our tech experts can develop the apps with special attention to providing the feel of a mobile application.</span>
                                 </div>
                             </div>
                         </SwiperSlide>
@@ -248,7 +248,7 @@ const ServicesInDubai = () => {
                                         <img className='w-full h-full brightnessFilter' src={ServicesInDubaWeb} alt='Web development' />
                                     </figure>
                                     <h2 className='text-2xl font-bold mb-3'>Wearable Application Development</h2>
-                                    <span className='text-md'>Get full advantage of Wearable App Development in Dubai that not only delivers excellence but also helps to retain users. We optimize the intent of the user and get going with the app development accordingly. Whether it’s ideation, development, and the deployment of service our Dubai app development.</span>
+                                    <span className='text-md'>Get full advantage of Wearable App Development in Pakistan that not only delivers excellence but also helps to retain users. We optimize the intent of the user and get going with the app development accordingly. Whether it’s ideation, development, and the deployment of service our Pakistan app development.</span>
                                 </div>
                             </div>
                         </SwiperSlide>
@@ -260,7 +260,7 @@ const ServicesInDubai = () => {
                                         <img className='w-full h-full brightnessFilter' src={ServicesInDubaWearable} alt='Web development' />
                                     </figure>
                                     <h2 className='text-2xl font-bold mb-3'>Web Application Development</h2>
-                                    <span className='text-md'>Increase the profitability, availability, and efficiency of your business with Web App Development in Dubai without affecting users’ app expectations. With explicit technologies and market analysis, we create web solutions that cater to cost efficiency, enhanced performance, and diversified growth potentials.</span>
+                                    <span className='text-md'>Increase the profitability, availability, and efficiency of your business with Web App Development in Pakistan without affecting users’ app expectations. With explicit technologies and market analysis, we create web solutions that cater to cost efficiency, enhanced performance, and diversified growth potentials.</span>
                                 </div>
                             </div>
                         </SwiperSlide>

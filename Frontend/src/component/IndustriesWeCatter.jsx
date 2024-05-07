@@ -402,7 +402,7 @@ const IndustriesWeCatter = () => {
                                 centeredSlides={true}
                                 loop={true}
                                 autoplay={{
-                                    delay: 250000,
+                                    delay: 1500,
                                     disableOnInteraction: false,
                                 }}
                                 modules={[Autoplay]}

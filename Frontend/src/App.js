@@ -23,13 +23,13 @@ import DedicatedTeam from './Pages/DedicatedTeam'
 import BlockChainDevelopmentService from 'Pages/BlockChainDevelopmentService';
 import ContactUs from 'component/ContactUs';
 import EnterpriseSoftwareDevelopment from 'Pages/EnterpriseSoftwareDevelopment';
+import AdminLogin from 'admin/auth/AdminLogin';
 function App() {
   return (
     <>
       <Routes>
-   
         <Route path='/' element={<Navbar />}>
-          <Route index element={<Dashboard/>} />
+          <Route index element={<Dashboard />} />
           <Route path='makemoneyfromapp' element={<MakeMoneyFromAppFooter />} />
           <Route path='electric-vehicle' element={<ElectricVehicleFooter />} />
           <Route path='enhance-theuk' element={<EnhanceTheUkFooter />} />
@@ -47,14 +47,22 @@ function App() {
           <Route path='termsandconditions' element={<TermsAndConditions />} />
           <Route path='privacypolicy' element={<PrivacyPolicy />} />
           <Route path='termsofservices' element={<TermsOfServices />} />
-          <Route path='contactUs' element={<ContactUs/>}/>
+          <Route path='contactUs' element={<ContactUs />} />
           {/* Services Dropdown */}
           <Route path='blockchainDevelopment-service' element={<BlockChainDevelopmentService />} />
-          <Route path='dedicatedTeam' element={<DedicatedTeam/>} />
+          <Route path='dedicatedTeam' element={<DedicatedTeam />} />
           <Route path='mobile-appDevelopment' element={<MobileAppDevelopment />} />
-          <Route path='enterprise-softwareDevelopment' element={<EnterpriseSoftwareDevelopment/>}/>
-          <Route path='*' element={<PageNotFound/>}/>
+          <Route path='enterprise-softwareDevelopment' element={<EnterpriseSoftwareDevelopment />} />
+          <Route path='*' element={<PageNotFound />} />
         </Route>
+
+        {/* ADMIN SERVICES ROUTES */}
+        <Route path='/admin' element={<AdminLogin/>}>
+          
+          {/* <Route path='login' element={<AdminLogin />} /> */}
+          {/* Add more admin routes */}
+        </Route>
+
       </Routes>
     </>
   );

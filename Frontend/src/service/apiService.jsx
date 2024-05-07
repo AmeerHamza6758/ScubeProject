@@ -1,5 +1,5 @@
 import axios from 'axios';
-const ApiURL = process.env.REACT_APP_BASE_URL;
+const ApiURL = process.env.APP_BASE_URL;
 
 const getHeader = () => {
     const token = localStorage.getItem("login_token");
@@ -36,7 +36,6 @@ const logout = () => {
 }
 
 const apiPostRequest = async(url,data=null) =>{
-
     try {
         const response = await api.post(url,data);
         return response.data;

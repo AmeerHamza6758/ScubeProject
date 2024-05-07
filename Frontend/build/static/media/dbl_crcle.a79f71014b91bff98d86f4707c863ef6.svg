@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="191" height="174" viewBox="0 0 191 174">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#00649e"/>
+      <stop offset="1" stop-color="#bae8ff"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_1090336" data-name="Group 1090336" transform="translate(-1327 -621)">
+    <circle id="Ellipse_50185" data-name="Ellipse 50185" cx="22.5" cy="22.5" r="22.5" transform="translate(1327 621)" fill="url(#linear-gradient)"/>
+    <circle id="Ellipse_50184" data-name="Ellipse 50184" cx="78" cy="78" r="78" transform="translate(1362 639)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

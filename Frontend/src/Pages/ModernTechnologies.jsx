@@ -199,7 +199,7 @@ export default function ModernTechnologies() {
                         centeredSlides={true}
                         loop={true}
                         autoplay={{
-                            delay: 25000,
+                            delay: 1300,
                             disableOnInteraction: false,
                         }}
 

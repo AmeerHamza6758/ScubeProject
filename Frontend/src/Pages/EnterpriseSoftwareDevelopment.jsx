@@ -76,7 +76,7 @@ const EnterpriseSoftwareDevelopment = () => {
                                             </figcaption>
                                         </figure>
                                     </div>
-                                    <p className='text-white md:text-xl tablet:text-base'>Take the realm of your sales high and streamline the entire process with CRM solutions. Get an optimized answer for all the relationship</p>
+                                    <p className='text-white md:text-lg tablet:text-base indent-20'>Take the realm of your sales high and streamline the entire process with CRM solutions. Get an optimized answer for all the relationship</p>
                                 </div>
 
                                 <div className='p-3 rounded-2xl' style={{ backgroundColor: 'rgba(255, 255, 255, 0.1)' }}>
@@ -88,7 +88,7 @@ const EnterpriseSoftwareDevelopment = () => {
                                             </figcaption>
                                         </figure>
                                     </div>
-                                    <p className='text-white md:text-xl tablet:text-base'>Our robust ERP solution maintains your business efficiency, workforce management, workflow, financial data, and other details.</p>
+                                    <p className='text-white md:text-lg tablet:text-base indent-20'>Our robust ERP solution maintains your business efficiency, workforce management, workflow, financial data, and other details.</p>
                                 </div>
 
                                 <div className='p-3 rounded-2xl' style={{ backgroundColor: 'rgba(255, 255, 255, 0.1)' }}>
@@ -100,7 +100,7 @@ const EnterpriseSoftwareDevelopment = () => {
                                             </figcaption>
                                         </figure>
                                     </div>
-                                    <p className='text-white md:text-xl tablet:text-base'>We integrate advanced Pol & GPS Tracking and ensure your business proficiency giving you an analytical eye & the ultimate authority to control your way.</p>
+                                    <p className='text-white md:text-lg tablet:text-base indent-20'>We integrate advanced Pol & GPS Tracking and ensure your business proficiency giving you an analytical eye & the ultimate authority to control your way.</p>
                                 </div>
 
                                 <div className='p-3 rounded-2xl' style={{ backgroundColor: 'rgba(255, 255, 255, 0.1)' }}>
@@ -112,7 +112,7 @@ const EnterpriseSoftwareDevelopment = () => {
                                             </figcaption>
                                         </figure>
                                     </div>
-                                    <p className='text-white md:text-xl tablet:text-base'>With Real-Time Data Processing and smart analytics, avail the maximum Concurrency, Correctness, Safety, Stability & proper Tracking altogether.</p>
+                                    <p className='text-white md:text-lg tablet:text-base indent-20'>With Real-Time Data Processing and smart analytics, avail the maximum Concurrency, Correctness, Safety, Stability & proper Tracking altogether.</p>
                                 </div>
 
                                 <div className='p-3 rounded-2xl' style={{ backgroundColor: 'rgba(255, 255, 255, 0.1)' }}>
@@ -124,7 +124,7 @@ const EnterpriseSoftwareDevelopment = () => {
                                             </figcaption>
                                         </figure>
                                     </div>
-                                    <p className='text-white md:text-xl tablet:text-base'>Our enterprise software developers build such software that gives your HR the ultimate key to managing the employee’s lifecycle & streamline your business pragmatically.</p>
+                                    <p className='text-white md:text-lg tablet:text-base indent-20'>Our enterprise software developers build such software that gives your HR the ultimate key to managing the employee’s lifecycle & streamline your business pragmatically.</p>
                                 </div>
 
                                 <div className='p-3 rounded-2xl' style={{ backgroundColor: 'rgba(255, 255, 255, 0.1)' }}>
@@ -136,7 +136,7 @@ const EnterpriseSoftwareDevelopment = () => {
                                             </figcaption>
                                         </figure>
                                     </div>
-                                    <p className='text-white md:text-xl tablet:text-base'>With Integral Service Planning, Scheduling features, Program Evaluation and Review Techniques achieve the vision of your project.</p>
+                                    <p className='text-white md:text-lg tablet:text-base indent-20'>With Integral Service Planning, Scheduling features, Program Evaluation and Review Techniques achieve the vision of your project.</p>
                                 </div>
 
                                 <div className='p-3 rounded-2xl' style={{ backgroundColor: 'rgba(255, 255, 255, 0.1)' }}>
@@ -148,7 +148,7 @@ const EnterpriseSoftwareDevelopment = () => {
                                             </figcaption>
                                         </figure>
                                     </div>
-                                    <p className='text-white md:text-xl tablet:text-base'>Accelerate your ROI with POS solutions that make paying easy and fast. Add multiple payment options to suit your business requirements.</p>
+                                    <p className='text-white md:text-lg tablet:text-base indent-20'>Accelerate your ROI with POS solutions that make paying easy and fast. Add multiple payment options to suit your business requirements.</p>
                                 </div>
 
                                 <div className='p-3 rounded-2xl' style={{ backgroundColor: 'rgba(255, 255, 255, 0.1)' }}>
@@ -160,7 +160,7 @@ const EnterpriseSoftwareDevelopment = () => {
                                             </figcaption>
                                         </figure>
                                     </div>
-                                    <p className='text-white md:text-xl tablet:text-base'>Bring the power of AI to your business and save the time/effort of your sales team helping them focus on clients & less on initial proceedings.</p>
+                                    <p className='text-white md:text-lg tablet:text-base indent-20'>Bring the power of AI to your business and save the time/effort of your sales team helping them focus on clients & less on initial proceedings.</p>
                                 </div>
 
                                 <div className='p-3 rounded-2xl' style={{ backgroundColor: 'rgba(255, 255, 255, 0.1)' }}>
@@ -172,7 +172,7 @@ const EnterpriseSoftwareDevelopment = () => {
                                             </figcaption>
                                         </figure>
                                     </div>
-                                    <p className='text-white md:text-xl tablet:text-base'>Get incredible enterprise custom software development solutions to cover your entire business, products, and services efficiently. We have solutions for all business sizes.</p>
+                                    <p className='text-white md:text-lg tablet:text-base indent-20'>Get incredible enterprise custom software development solutions to cover your entire business, products, and services efficiently. We have solutions for all business sizes.</p>
                                 </div>
                             </div>
                         </div>

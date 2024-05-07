@@ -193,7 +193,7 @@ const DedicatedTeam = () => {
 
 								<div className='rounded-lg p-4 shadow-custom-shadow hover:bg-gradiBg hover:text-white'>
 									<h1 className='text-dark text-2xl font-semibold mb-2'>ML Experts:</h1>
-									<p className='text-text'>Develop and implement machine learning models with ML experts at Apptunix. Learn and adapt according to the data and make accurate customer behavior predictions.</p>
+									<p className='text-text'>Develop and implement machine learning models with ML experts at SCube. Learn and adapt according to the data and make accurate customer behavior predictions.</p>
 								</div>
 								<div className='rounded-lg p-4 shadow-custom-shadow hover:bg-gradiBg hover:text-white'>
 									<h1 className='text-dark text-2xl font-semibold mb-2'>Game Developers:</h1>
@@ -525,10 +525,10 @@ const DedicatedTeam = () => {
 
 						<Accordion className="bg-white shadow-custom rounded-lg border-[none] text-left md:px-5 sm:px-3" open={open === 4} icon={<Icon id={4} open={open} />}>
 							<AccordionHeader className="md:text-2xl sm:text-[15px] font-bold hover:text-primaryText" onClick={() => handleOpen(4)}>
-								Why should you choose Apptunix for hiring dedicated developers?
+								Why should you choose SCube for hiring dedicated developers?
 							</AccordionHeader>
 							<AccordionBody className="text-text text-lg ">
-								<SwipeRightAltIcon /> At SCube, you have the opportunity to hire IT professionals that specialize in software and web development, allowing you to effectively achieve your business goals. By trusting Apptunix as your digital transformation partner, you will benefit from the collective knowledge and experience of our dedicated developers. They stay up-to-date with the latest industry trends and best practices, ensuring that your project is executed using cutting-edge technologies and follows industry standards.          </AccordionBody>
+								<SwipeRightAltIcon /> At SCube, you have the opportunity to hire IT professionals that specialize in software and web development, allowing you to effectively achieve your business goals. By trusting SCube as your digital transformation partner, you will benefit from the collective knowledge and experience of our dedicated developers. They stay up-to-date with the latest industry trends and best practices, ensuring that your project is executed using cutting-edge technologies and follows industry standards.          </AccordionBody>
 						</Accordion>
 					</div>
 				</div>

@@ -3,5 +3,8 @@ import { ContactFormDto } from "./contact.dto";
 export declare class ContactFormController {
     private readonly contactFormServices;
     constructor(contactFormServices: ContactFormServices);
-    create(dto: ContactFormDto): Promise<import("./contact.entity").ContactForm>;
+    handleContactRequest(dto: ContactFormDto): Promise<{
+        savedData: import("./contact.entity").ContactForm;
+        emailResult: any;
+    }>;
 }

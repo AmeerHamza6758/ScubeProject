@@ -95,7 +95,7 @@ const ContactUs = () => {
                                     {error.description && <h1 className='text-danger font-bold  text-xs'>{error.description}</h1>}
 
                                     <div>
-                                        <button type='submit' className='btn  md:mt-3 sm:mt-2 bg-gradiBg rounded-3xl'>
+                                        <button type='submit' className='btn md:mt-3 sm:mt-2 bg-gradiBg rounded-3xl'>
                                             {
                                                 loading ?
                                                     <span className='flex items-center justify-center gap-1 p-0 m-0'>

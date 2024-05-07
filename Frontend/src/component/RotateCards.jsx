@@ -18,7 +18,7 @@ const RotateCards = () => {
                     <p className='sm:text-[28px] tablet:text-[40px] font-bold'>Consultation</p>
                   </div>
                   <div className="rotate-card-back p-5  flex flex-col items-center justify-center absolute w-full h-full lg:rounded-full sm:rounded-xl border-[1px] border-gray-500 border-solid">
-                    <p className='text-xl leading-relaxed'>We understand client requirements, identify objectives, research competitors, select the right platform, and choose a monetization method.</p>
+                    <p className='md:text-xl leading-relaxed'>We understand client requirements, identify objectives, research competitors, select the right platform, and choose a monetization method.</p>
                   </div>
                   <div className="absolute left-1/2 bottom-0 transform -translate-x-1/2 translate-y-0 w-40 h-40 rounded-full bg-[#FF7D88] opacity-65 blur-2xl z-[-1]"></div>
                 </div>
@@ -31,7 +31,7 @@ const RotateCards = () => {
                     <p className='sm:text-[28px] tablet:text-[40px] font-bold'>Analysis and Planning</p>
                   </div>
                   <div className="rotate-card-back p-5 flex flex-col items-center justify-center absolute w-full h-full lg:rounded-full sm:rounded-xl border-[1px] border-gray-500 border-solid">
-                    <p className='text-xl leading-relaxed'>This is the practical phase where functional & non-functional requirements, product roadmap, & technology stack are taken into account.</p>
+                    <p className='md:text-xl leading-relaxed'>This is the practical phase where functional & non-functional requirements, product roadmap, & technology stack are taken into account.</p>
                   </div>
                   <div className="absolute left-1/2 bottom-0 transform -translate-x-1/2 translate-y-0 w-40 h-40 rounded-full bg-[#AC91FF] opacity-65 blur-2xl -z-10 "></div>
                 </div>
@@ -44,7 +44,7 @@ const RotateCards = () => {
                     <p className='sm:text-[28px] tablet:text-[40px] font-bold'>UI/UX Design</p>
                   </div>
                   <div className="rotate-card-back p-5  flex flex-col items-center justify-center absolute w-full h-full lg:rounded-full sm:rounded-xl border-[1px] border-gray-500 border-solid">
-                    <p className='text-xl leading-relaxed'>This is the designing phase where the work is done on information architecture & workflows, wireframes, style guides, mockups, and prototypes.</p>
+                    <p className='md:text-xl leading-relaxed'>This is the designing phase where the work is done on information architecture & workflows, wireframes, style guides, mockups, and prototypes.</p>
                   </div>
                   <div className="absolute left-1/2 bottom-0 transform -translate-x-1/2 translate-y-0 w-40 h-40 rounded-full bg-[#FFA585] opacity-65 blur-2xl -z-10 "></div>
                 </div>
@@ -72,7 +72,7 @@ const RotateCards = () => {
                     <p className='sm:text-[28px] tablet:text-[40px] font-bold'>App Development</p>
                   </div>
                   <div className="rotate-card-back p-5 flex flex-col items-center justify-center absolute w-full h-full lg:rounded-full sm:rounded-xl border-[1px] border-gray-500 border-solid">
-                    <p className='text-xl leading-relaxed'>When it comes to mobile app development in Dubai, we employ professional developers for both the back-end and front-end.</p>
+                    <p className='md:text-xl leading-relaxed'>When it comes to mobile app development in Pakistan, we employ professional developers for both the back-end and front-end.</p>
                   </div>
                   <div className="absolute left-1/2 bottom-0 transform -translate-x-1/2 translate-y-0 w-40 h-40 rounded-full bg-[#FF91B0] opacity-65 blur-2xl -z-10 "></div>
                 </div>
@@ -85,7 +85,7 @@ const RotateCards = () => {
                     <p className='sm:text-[28px] tablet:text-[40px] font-bold'>Quality Assurance & Testing</p>
                   </div>
                   <div className="rotate-card-back p-5 flex flex-col items-center justify-center absolute w-full h-full lg:rounded-full sm:rounded-xl border-[1px] border-gray-500 border-solid">
-                    <p className='text-xl leading-relaxed'>We understand client requirements, identify objectives, research competitors, select the right platform, and choose a monetization method.</p>
+                    <p className='md:text-xl leading-relaxed'>We understand client requirements, identify objectives, research competitors, select the right platform, and choose a monetization method.</p>
                   </div>
                   <div className="absolute left-1/2 bottom-0 transform -translate-x-1/2 translate-y-0 w-40 h-40 rounded-full bg-[#63FFC2] opacity-65 blur-2xl -z-10 "></div>
                 </div>
@@ -97,7 +97,7 @@ const RotateCards = () => {
                     <p className='sm:text-[28px] tablet:text-[40px] font-bold'>Lunch & Development</p>
                   </div>
                   <div className="rotate-card-back p-5 flex flex-col items-center justify-center absolute w-full h-full lg:rounded-full sm:rounded-xl border-[1px] border-gray-500 border-solid">
-                    <p className='text-xl leading-relaxed'>Once we are satisfied with the app, it is presented to the client. After approval, the app is finally deployed or handed over to the client.</p>
+                    <p className='md:text-xl leading-relaxed'>Once we are satisfied with the app, it is presented to the client. After approval, the app is finally deployed or handed over to the client.</p>
                   </div>
                   <div className="absolute left-1/2 bottom-0 transform -translate-x-1/2 translate-y-0 w-40 h-40 rounded-full bg-[#827BFF] opacity-65 blur-2xl -z-10 "></div>
                 </div>

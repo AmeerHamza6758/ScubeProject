@@ -20,8 +20,11 @@ let ContactFormController = class ContactFormController {
     constructor(contactFormServices) {
         this.contactFormServices = contactFormServices;
     }
-    create(dto) {
-        return this.contactFormServices.create(dto);
+    async handleContactRequest(dto) {
+        console.log("Request received");
+        const savedData = await this.contactFormServices.create(dto);
+        const emailResult = await this.contactFormServices.sendMail(dto);
+        return { savedData, emailResult };
     }
 };
 exports.ContactFormController = ContactFormController;
@@ -30,10 +33,10 @@ __decorate([
     __param(0, (0, common_1.Body)()),
     __metadata("design:type", Function),
     __metadata("design:paramtypes", [contact_dto_1.ContactFormDto]),
-    __metadata("design:returntype", void 0)
-], ContactFormController.prototype, "create", null);
+    __metadata("design:returntype", Promise)
+], ContactFormController.prototype, "handleContactRequest", null);
 exports.ContactFormController = ContactFormController = __decorate([
-    (0, common_1.Controller)('ContactUs'),
+    (0, common_1.Controller)('contactUs'),
     __metadata("design:paramtypes", [contact_form_service_1.ContactFormServices])
 ], ContactFormController);
 //# sourceMappingURL=contact-form.controller.js.map

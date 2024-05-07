@@ -409,7 +409,7 @@ export default function BlockChainDevelopmentService() {
                             spaceBetween={30}
                             loop={true}
                             autoplay={{
-                                delay: 5000,
+                                delay: 1200,
                                 disableOnInteraction: false,
                             }}
 
@@ -1060,7 +1060,7 @@ export default function BlockChainDevelopmentService() {
                         <div className='flex flex-row justify-between'>
                             <div className='p-8 space-y-6'>
                                 <h1 className='md:text-5xl tablet:text-3xl sm:text-xl font-bold w-full leading-relaxed' style={{ lineHeight: '1.4' }}>We Practice What We Preach, <span className='md:block md:text-4xl'>We Deliver What We Promise.</span></h1>
-                                <p className='md:text-xl sm:text-sm font-normal' style={{ lineHeight: '1.4' }}>Witness the Revolution with Apptunix and Innovate Your Business.</p>
+                                <p className='md:text-xl sm:text-sm font-normal' style={{ lineHeight: '1.4' }}>Witness the Revolution with SCube and Innovate Your Business.</p>
                                 <div >
                                     <button data-aos="flip-left" className='btn bg-gradiBg'
                                         onClick={() => setEngagementModelOpen(true)}>

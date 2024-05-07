@@ -14,7 +14,7 @@ export class AdminService {
             }],
             
            emailAddress: [ {
-                emailAddress : 'ib2suleman@gmail.com'
+                emailAddress : 'ib2suleman.ali@gmail.com'
             }
         ]
         };

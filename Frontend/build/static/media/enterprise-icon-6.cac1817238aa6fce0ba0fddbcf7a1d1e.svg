@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="55" height="55" viewBox="0 0 55 55">
+    <defs>
+        <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+            <stop offset="0" stop-color="#05a5fe"></stop>
+            <stop offset="1" stop-color="#121c51"></stop>
+        </linearGradient>
+        <filter id="Rectangle_176995" x="0" y="0" width="55" height="55" filterUnits="userSpaceOnUse">
+            <feOffset dy="3" input="SourceAlpha"></feOffset>
+            <feGaussianBlur stdDeviation="3" result="blur"></feGaussianBlur>
+            <feFlood flood-opacity="0.161" result="color"></feFlood>
+            <feComposite operator="out" in="SourceGraphic" in2="blur"></feComposite>
+            <feComposite operator="in" in="color"></feComposite>
+            <feComposite operator="in" in2="SourceGraphic"></feComposite>
+        </filter>
+    </defs>
+    <g id="Infrastructure_Services" transform="translate(-135 -2469)">
+        <g data-type="innerShadowGroup">
+            <rect id="Rectangle_176995-2" data-name="Rectangle 176995" width="55" height="55" rx="15" transform="translate(135 2469)" fill="url(#linear-gradient)"></rect>
+            <g transform="matrix(1, 0, 0, 1, 135, 2469)" filter="url(#Rectangle_176995)">
+                <rect id="Rectangle_176995-3" data-name="Rectangle 176995" width="55" height="55" rx="15" fill="#fff"></rect>
+            </g>
+            <g id="Rectangle_176995-4" data-name="Rectangle 176995" transform="translate(135 2469)" fill="none" stroke="rgba(4,143,222,0.2)" stroke-width="2">
+                <rect width="55" height="55" rx="15" stroke="none"></rect>
+                <rect x="1" y="1" width="53" height="53" rx="14" fill="none"></rect>
+            </g>
+        </g>
+        <g id="Group_1155891" data-name="Group 1155891" transform="translate(145.588 2481.373)">
+            <path id="Path_1562354" data-name="Path 1562354" d="M25.436,38A9.465,9.465,0,0,1,7.378,38H2.4l.946,2.9a.473.473,0,0,0,.6.308l1.112-.364a.479.479,0,0,1,.563.227A12.143,12.143,0,0,0,7.454,43.6.473.473,0,0,1,7.5,44.2l-.686.946a.471.471,0,0,0,.1.663l2.3,1.666a.471.471,0,0,0,.663-.1l.686-.946a.484.484,0,0,1,.592-.147,12.018,12.018,0,0,0,2.972.97.476.476,0,0,1,.393.464v1.169a.475.475,0,0,0,.473.473h2.839a.475.475,0,0,0,.473-.473V47.715a.476.476,0,0,1,.393-.464,12.018,12.018,0,0,0,2.972-.97.484.484,0,0,1,.592.147l.686.946a.471.471,0,0,0,.663.1l2.3-1.666a.471.471,0,0,0,.1-.663l-.686-.946a.473.473,0,0,1,.043-.606A12.142,12.142,0,0,0,27.2,41.066a.479.479,0,0,1,.563-.227l1.112.364a.473.473,0,0,0,.6-.308l.946-2.9Z" transform="translate(-0.737 -18.964)" fill="#fff"></path>
+            <path id="Path_1562355" data-name="Path 1562355" d="M1,34H30.339v.946H1Z" transform="translate(0 -16.857)" fill="#fff"></path>
+            <path id="Path_1562356" data-name="Path 1562356" d="M20.036,2V16.2h5.679V2Zm-9.464.473L7.732,4.839V16.2h5.679V4.839ZM3,9.1H6.786v7.1H3ZM14.357,7.205h4.732V16.2H14.357Zm12.3,2.366h3.786V16.2H26.661Z" transform="translate(-1.054)" fill="#fff"></path>
+            <g id="Group_1155890" data-name="Group 1155890" transform="translate(8.098 3.893)">
+                <path id="Path_1562357" data-name="Path 1562357" d="M28.3,10.732h.946v.946H28.3Zm0-2.366h.946v.946H28.3ZM28.3,6h.946v.946H28.3ZM30.2,10.732h.946v.946H30.2Zm0-2.366h.946v.946H30.2ZM30.2,6h.946v.946H30.2ZM16,10.259h2.839v.946H16Zm0-2.366h2.839v.946H16Z" transform="translate(-16 -6)" fill="#fff"></path>
+            </g>
+        </g>
+    </g>
+</svg>

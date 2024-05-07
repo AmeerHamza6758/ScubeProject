@@ -2,12 +2,19 @@ import { ContactFormServices } from './contact-form.service';
 import { Body, Controller, Post } from "@nestjs/common";
 import { ContactFormDto } from "./contact.dto";
 
-@Controller('ContactUs')
+@Controller('contactUs')
 export class ContactFormController {
     constructor(private readonly contactFormServices: ContactFormServices) { }
 
     @Post()
-    create(@Body() dto: ContactFormDto) {
-        return this.contactFormServices.create(dto)
+    async handleContactRequest(@Body() dto: ContactFormDto) {
+        console.log("Request received");
+
+        const savedData = await this.contactFormServices.create(dto);
+
+        const emailResult = await this.contactFormServices.sendMail(dto);
+
+        return { savedData, emailResult };
     }
 }
+

@@ -14,6 +14,11 @@ const config_1 = require("@nestjs/config");
 const contact_entity_1 = require("./contact-form/contact.entity");
 const admin_module_1 = require("./admin/admin.module");
 const subscription_module_1 = require("./subscription/subscription.module");
+const subscription_entity_1 = require("./subscription/entities/subscription.entity");
+const mailer_1 = require("@nestjs-modules/mailer");
+const SMTPTransport = require("nodemailer/lib/smtp-transport");
+const path = require("path");
+const handlebars_adapter_1 = require("@nestjs-modules/mailer/dist/adapters/handlebars.adapter");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
@@ -28,12 +33,40 @@ exports.AppModule = AppModule = __decorate([
                 username: process.env.DB_USERNAME,
                 password: process.env.DB_PASSWORD,
                 database: process.env.DB_NAME,
-                entities: [contact_entity_1.ContactForm],
+                entities: [contact_entity_1.ContactForm, subscription_entity_1.Subscription],
                 synchronize: true,
                 logging: true,
                 autoLoadEntities: true,
                 migrationsRun: true,
                 migrations: [],
+            }),
+            mailer_1.MailerModule.forRoot({
+                transport: new SMTPTransport({
+                    host: process.env.MAIL_HOST,
+                    port: parseInt(process.env.MAIL_PORT) ?? 587,
+                    secure: true,
+                    debug: true,
+                    logger: true,
+                    tls: {
+                        ciphers: "SSLv3"
+                    },
+                    auth: {
+                        user: process.env.MAIL_USER,
+                        pass: process.env.MAIL_PASSWORD,
+                    },
+                }),
+                defaults: {
+                    from: process.env.DEFAULT_MAIL_FROM,
+                    name: process.env.APP_NAME,
+                    replyTo: 'Suleman.ali303@gmail.com',
+                },
+                template: {
+                    dir: path.join(__dirname, '/templates'),
+                    adapter: new handlebars_adapter_1.HandlebarsAdapter(),
+                    options: {
+                        strict: true,
+                    },
+                },
             }),
             contact_form_module_1.ContactFormModule,
             admin_module_1.AdminModule,

@@ -1,6 +1,6 @@
 import React, { createContext, useState, useContext, useEffect } from 'react';
-import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
+import { apiGetRequest,apiPostRequest } from './apiService';
 const ContactFormContext = createContext();
 
 export const useContactFormContext = () => {
@@ -19,9 +19,10 @@ export const ContactFormProvider = ({ children }) => {
   const[contactNumbers, setContactNumbers]= useState([])
   const[contactEmails, setContactEmails]= useState([])
 
+  // Get Contact Info From Backend
   const getPhoneNumber= async()=>{
    try {
-     const response = await axios.get('http://localhost:3000/admin/contactNumber')
+     const response = await apiGetRequest('admin/contactNumber')
      setContactNumbers(response.data.phonesNumber);
      setContactEmails(response.data.emailAddress);
    } catch (error) {
@@ -32,6 +33,7 @@ export const ContactFormProvider = ({ children }) => {
     getPhoneNumber()  
   },[])
 
+// Submit Form
   const handleSubmit = async (event) => {
     event.preventDefault();
     let isValid = true;
@@ -73,7 +75,7 @@ export const ContactFormProvider = ({ children }) => {
         setLoading(true);
 
         await new Promise(resolve => setTimeout(resolve, 800));
-        const response = await axios.post('http://localhost:3000/ContactUs', {
+        const response = await apiPostRequest('contactUs', {
           full_name: name,
           email: email,
           phone_no: phone,

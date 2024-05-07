@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Our Platform</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #1281c1;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+
+    section {
+      padding: 20px;
+      background-color: white;
+      border-radius: 5px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin: 20px;
+    }
+
+    .useName {
+      font-weight: bold;
+    }
+
+    strong {
+      font-weight: bold;
+      color: #00649E;
+    }
+
+    p {
+      margin-bottom: 10px;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: #f4f4f4;
+      padding: 30px;
+      padding-top: 5px;
+      margin-bottom: 0px;
+    }
+
+    .footer-details a {
+      position: relative;
+      font-weight: bold;
+      font-size: smaller;
+      padding-right: 20px;
+      color: rgba(255, 0, 0, 0.854);
+    }
+
+    .last-section {
+      display: block;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h2>Welcome to Our Platform!</h2>
+  </header>
+
+  <section>
+    <p>Hello <span class="useName">{{ userFirstName }}</span>,</p>
+    <p>Thank you for submitting your details. We have received your information and will review it shortly.</p>
+    <p>Please review the details you provided:</p>
+
+    <p><strong>Subject:</strong> {{ subject }}</p>
+    <p><strong>Phone Number:</strong> {{ phoneNumber }}</p>
+    <p><strong>Message:</strong> {{ message }}</p>
+
+    <p>We will contact you shortly to discuss further details.</p>
+
+    <div class="last-section">
+      <p>Thank you for choosing SCube!</p>
+      <p>Best regards,</p>
+      <strong class="sales-team">SCube Sales Team</strong>
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      <p>If you have any questions or need assistance, feel free to <a href="www.scubepk.com/contactUs">Contact
+          us!</a></p>
+    </div>
+    <div class="footer-details">
+      <a href="www.scubepk.com/privacypolicy">Privacy Policy</a>
+      <a href="www.scubepk.com/termsandconditions">Terms & Conditions</a>
+      <a href="www.scubepk.com/termsofservices">Terms of Service</a>
+    </div>
+  </footer>
+
+</body>
+
+</html>

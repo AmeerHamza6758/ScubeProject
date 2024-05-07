@@ -20,7 +20,7 @@ useEffect(() => {
       <div className='sm:py-16 lg:py-0'>
         <div data-aos ="fade-up" className='text-center text-white mb-5 lg:pt-10'>
           <h1 className='lg:text-5xl tablet:text-4xl sm:text-2xl font-bold mb-3'>Our Recent Achievements</h1>
-          <p className='text-lg'>An opportunity in Dubai to get a competitive edge with our <span className='tablet:block'> innovation & excellence.</span>
+          <p className='text-lg'>An opportunity in Pakistan to get a competitive edge with our <span className='tablet:block'> innovation & excellence.</span>
           </p>
         </div>
 

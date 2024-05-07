@@ -20,7 +20,7 @@ let AdminService = class AdminService {
                     imageUrl: '/assets/pkFlag.png'
                 }],
             emailAddress: [{
-                    emailAddress: 'ib2suleman@gmail.com'
+                    emailAddress: 'ib2suleman.ali@gmail.com'
                 }
             ]
         };
